@@ -1,0 +1,10 @@
+{
+  "experiment": "B: SAG-Mem retrieval + Mem0 public answer prompt",
+  "mem0_commit": "ec1d7a45d3d0a11894a16cd7d05d6ba0257141f6",
+  "mem0_prompt": "ANSWER_PROMPT_ZEP",
+  "mem0_prompts_file_sha256": "cda3e779c976a7bfb214dee600047b0753bff74103f0e755d22e985b4d080f79",
+  "answer_prompt_sha256": "95b8170c30bb86f0e6819cd4846e6e3cd24c9a82030f90dbe36c880b522b92fc",
+  "reader_message_layout": "single system message, temperature 0.0",
+  "source": "/home/claude/Work/SAG/results/chain/n9/run.jsonl",
+  "judge": "unchanged (Mem0 ACCURACY_PROMPT)"
+}

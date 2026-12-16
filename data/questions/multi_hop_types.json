@@ -1,0 +1,1986 @@
+{
+ "model": "gpt-4o-mini",
+ "prompt": "You are labeling the reasoning structure of a question about a long chat between two people.\nYou get the question, its gold answer, and the gold evidence messages (with ids).\n\nChoose exactly one type:\n- \"aggregation\": the answer collects, counts or lists several facts about the SAME subject that the question names\n  (e.g. \"What activities has X done?\"). Each evidence message is about the question's subject/topic and could be\n  found by searching for the question's own words.\n- \"comparison\": the question names two or more subjects and combines facts about each (e.g. \"What do X and Y both like?\").\n- \"chain\": at least one evidence message can only be identified after reading another evidence message, because it is\n  about an intermediate entity/fact that the question does not name (e.g. \"What breed is the dog X adopted from the\n  shelter where she volunteers?\" needs the shelter's name first).\n\nFor \"chain\", list in \"bridge_dependent\" the ids of the evidence messages that are only reachable through another\nevidence message. Otherwise give an empty list.\n\nQuestion: {question}\nGold answer: {answer}\nEvidence messages:\n{evidence}\n\nReturn only JSON: {{\"type\": \"aggregation|comparison|chain\", \"bridge_dependent\": [ids], \"reason\": \"<15 words\"}}",
+ "labels": [
+  {
+   "qid": "conv-26:3",
+   "question": "What did Caroline research?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists facts about Caroline's research topic."
+  },
+  {
+   "qid": "conv-26:4",
+   "question": "What is Caroline's identity?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Caroline's identity based on her statement."
+  },
+  {
+   "qid": "conv-26:7",
+   "question": "What is Caroline's relationship status?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Caroline's relationship status from her statements."
+  },
+  {
+   "qid": "conv-26:11",
+   "question": "Where did Caroline move from 4 years ago?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer identifies Caroline's home country mentioned in the evidence."
+  },
+  {
+   "qid": "conv-26:13",
+   "question": "What career path has Caroline decided to persue?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Caroline's career interests in counseling."
+  },
+  {
+   "qid": "conv-26:15",
+   "question": "What activities does Melanie partake in?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple activities Melanie engages in."
+  },
+  {
+   "qid": "conv-26:18",
+   "question": "Where has Melanie camped?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple camping locations mentioned by Melanie."
+  },
+  {
+   "qid": "conv-26:19",
+   "question": "What do Melanie's kids like?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists what Melanie's kids like."
+  },
+  {
+   "qid": "conv-26:23",
+   "question": "What books has Melanie read?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists books read by Melanie."
+  },
+  {
+   "qid": "conv-26:24",
+   "question": "What does Melanie do to destress?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities Melanie does to destress."
+  },
+  {
+   "qid": "conv-26:32",
+   "question": "What LGBTQ+ events has Caroline participated in?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple events Caroline attended."
+  },
+  {
+   "qid": "conv-26:34",
+   "question": "What events has Caroline participated in to help children?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists events related to Caroline's participation."
+  },
+  {
+   "qid": "conv-26:37",
+   "question": "What did Melanie paint recently?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer identifies a specific subject related to the question."
+  },
+  {
+   "qid": "conv-26:38",
+   "question": "What activities has Melanie done with her family?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities Melanie did with her family."
+  },
+  {
+   "qid": "conv-26:39",
+   "question": "In what ways is Caroline participating in the LGBTQ community?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple ways Caroline participates in the community."
+  },
+  {
+   "qid": "conv-26:40",
+   "question": "How many times has Melanie gone to the beach in 2023?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The question asks for a count of beach visits by Melanie."
+  },
+  {
+   "qid": "conv-26:43",
+   "question": "What kind of art does Caroline make?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about Caroline's art style."
+  },
+  {
+   "qid": "conv-26:47",
+   "question": "Who supports Caroline when she has a negative experience?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists who supports Caroline during tough times."
+  },
+  {
+   "qid": "conv-26:48",
+   "question": "What types of pottery have Melanie and her kids made?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question involves two subjects: Melanie and her kids."
+  },
+  {
+   "qid": "conv-26:51",
+   "question": "What has Melanie painted?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple paintings by Melanie."
+  },
+  {
+   "qid": "conv-26:52",
+   "question": "What are Melanie's pets' names?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists names of Melanie's pets."
+  },
+  {
+   "qid": "conv-26:55",
+   "question": "What subject have Caroline and Melanie both painted?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares what both Caroline and Melanie have painted."
+  },
+  {
+   "qid": "conv-26:56",
+   "question": "What symbols are important to Caroline?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists symbols important to Caroline."
+  },
+  {
+   "qid": "conv-26:60",
+   "question": "What instruments does Melanie play?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists instruments played by Melanie."
+  },
+  {
+   "qid": "conv-26:61",
+   "question": "What musical artists/bands has Melanie seen?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple artists Melanie has seen."
+  },
+  {
+   "qid": "conv-26:65",
+   "question": "What are some changes Caroline has faced during her transition journey?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists changes Caroline faced during her transition."
+  },
+  {
+   "qid": "conv-26:66",
+   "question": "What does Melanie do with her family on hikes?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities Melanie does with her family."
+  },
+  {
+   "qid": "conv-26:70",
+   "question": "What transgender-specific events has Caroline attended?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists events attended by Caroline."
+  },
+  {
+   "qid": "conv-26:71",
+   "question": "What book did Melanie read from Caroline's suggestion?",
+   "type": "chain",
+   "bridge_dependent": [
+    "D17:10"
+   ],
+   "reason": "Melanie's reading is dependent on Caroline's recommendation."
+  },
+  {
+   "qid": "conv-26:75",
+   "question": "How many children does Melanie have?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of children Melanie mentions."
+  },
+  {
+   "qid": "conv-26:76",
+   "question": "When did Melanie go on a hike after the roadtrip?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer specifies a date related to Melanie's hike."
+  },
+  {
+   "qid": "conv-26:78",
+   "question": "What items has Melanie bought?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists items bought by Melanie."
+  },
+  {
+   "qid": "conv-30:3",
+   "question": "What do Jon and Gina both have in common?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "Both lost their jobs and started businesses."
+  },
+  {
+   "qid": "conv-30:5",
+   "question": "What Jon thinks the ideal dance studio should look like?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists features of Jon's ideal dance studio."
+  },
+  {
+   "qid": "conv-30:9",
+   "question": "Which city have both Jean and John visited?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares cities visited by both Jean and John."
+  },
+  {
+   "qid": "conv-30:17",
+   "question": "Why did Gina decide to start her own clothing store?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Gina's motivations for starting her store."
+  },
+  {
+   "qid": "conv-30:18",
+   "question": "Do Jon and Gina start businesses out of what they love?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares Jon and Gina's business motivations."
+  },
+  {
+   "qid": "conv-30:23",
+   "question": "How did Gina promote her clothes store?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various promotional activities by Gina."
+  },
+  {
+   "qid": "conv-30:24",
+   "question": "Which events has Jon participated in to promote his business venture?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists events Jon attended for his business."
+  },
+  {
+   "qid": "conv-30:25",
+   "question": "What does Jon's dance studio offer?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists offerings from Jon's dance studio."
+  },
+  {
+   "qid": "conv-30:27",
+   "question": "Did Jon and Gina both participate in dance competitions?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares Jon and Gina's participation in dance competitions."
+  },
+  {
+   "qid": "conv-30:29",
+   "question": "Which cities has Jon visited?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists cities Jon has visited."
+  },
+  {
+   "qid": "conv-30:31",
+   "question": "How long did it take for Jon to open his studio?",
+   "type": "chain",
+   "bridge_dependent": [
+    "D15"
+   ],
+   "reason": "Opening the studio depends on the time taken to start it."
+  },
+  {
+   "qid": "conv-41:2",
+   "question": "What martial arts has John done?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists martial arts John has practiced."
+  },
+  {
+   "qid": "conv-41:3",
+   "question": "What type of volunteering have John and Maria both done?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares volunteering experiences of John and Maria."
+  },
+  {
+   "qid": "conv-41:6",
+   "question": "Where has Maria made friends?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists places where Maria made friends."
+  },
+  {
+   "qid": "conv-41:7",
+   "question": "What items des John mention having as a child?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists items John had as a child."
+  },
+  {
+   "qid": "conv-41:9",
+   "question": "Who gave Maria's family money when she was younger and her family was going through tough times?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about Maria's aunt helping her family."
+  },
+  {
+   "qid": "conv-41:11",
+   "question": "What people has Maria met and helped while volunteering?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists people Maria met while volunteering."
+  },
+  {
+   "qid": "conv-41:12",
+   "question": "What test has John taken multiple times?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists facts about John's test attempts."
+  },
+  {
+   "qid": "conv-41:15",
+   "question": "What writing classes has Maria taken?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists classes Maria has taken."
+  },
+  {
+   "qid": "conv-41:18",
+   "question": "Who did John go to yoga with?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer identifies a single fact about John's yoga partner."
+  },
+  {
+   "qid": "conv-41:19",
+   "question": "What damages have happened to John's car?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists damages to John's car."
+  },
+  {
+   "qid": "conv-41:21",
+   "question": "What areas of the U.S. has John been to or is planning to go to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists areas John has visited or plans to visit."
+  },
+  {
+   "qid": "conv-41:23",
+   "question": "What desserts has Maria made?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists desserts made by Maria."
+  },
+  {
+   "qid": "conv-41:25",
+   "question": "What European countries has Maria been to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists countries Maria has visited."
+  },
+  {
+   "qid": "conv-41:26",
+   "question": "What has Maria done to feel closer to her faith?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists actions Maria took regarding her faith."
+  },
+  {
+   "qid": "conv-41:28",
+   "question": "What causes does John feel passionate about supporting?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple causes John supports."
+  },
+  {
+   "qid": "conv-41:29",
+   "question": "What events is Maria planning for the homeless shelter funraiser?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists events Maria is planning for the fundraiser."
+  },
+  {
+   "qid": "conv-41:30",
+   "question": "What shelters does Maria volunteer at?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists shelters where Maria volunteers."
+  },
+  {
+   "qid": "conv-41:32",
+   "question": "What outdoor activities has John done with his colleagues?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists outdoor activities John did with colleagues."
+  },
+  {
+   "qid": "conv-41:33",
+   "question": "What types of yoga has Maria practiced?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists types of yoga practiced by Maria."
+  },
+  {
+   "qid": "conv-41:35",
+   "question": "What states has Maria vacationed at?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists states where Maria vacationed."
+  },
+  {
+   "qid": "conv-41:36",
+   "question": "What music events has John attended?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists music events attended by John."
+  },
+  {
+   "qid": "conv-41:37",
+   "question": "What events for veterans has John participated in?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple events John participated in for veterans."
+  },
+  {
+   "qid": "conv-41:40",
+   "question": "What are the names of John's children?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists names of John's children."
+  },
+  {
+   "qid": "conv-41:42",
+   "question": "What area was hit by a flood?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer identifies a specific area affected by a flood."
+  },
+  {
+   "qid": "conv-41:44",
+   "question": "What activities has Maria done with her church friends?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities done with church friends."
+  },
+  {
+   "qid": "conv-41:47",
+   "question": "What exercises has John done?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists exercises John has done."
+  },
+  {
+   "qid": "conv-41:49",
+   "question": "What food item did Maria drop off at the homeless shelter?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists a specific food item related to the question."
+  },
+  {
+   "qid": "conv-41:52",
+   "question": "Who have written notes of gratitude to Maria?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The question asks for multiple individuals expressing gratitude."
+  },
+  {
+   "qid": "conv-41:57",
+   "question": "What causes has John done events for?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various causes John has supported."
+  },
+  {
+   "qid": "conv-41:60",
+   "question": "What are Maria's dogs' names?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists names of Maria's dogs."
+  },
+  {
+   "qid": "conv-41:62",
+   "question": "How many dogs has Maria adopted from the dog shelter she volunteers at?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of dogs adopted by Maria."
+  },
+  {
+   "qid": "conv-42:1",
+   "question": "What kind of interests do Joanna and Nate share?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares interests of Joanna and Nate."
+  },
+  {
+   "qid": "conv-42:5",
+   "question": "What are Joanna's hobbies?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple hobbies of Joanna."
+  },
+  {
+   "qid": "conv-42:10",
+   "question": "What emotions is Joanna feeling about  the screenplay she submitted?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple emotions Joanna feels about her screenplay."
+  },
+  {
+   "qid": "conv-42:11",
+   "question": "What is Joanna allergic to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple allergies of Joanna."
+  },
+  {
+   "qid": "conv-42:19",
+   "question": "How many times has Joanna found new hiking trails?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts instances of Joanna finding hiking trails."
+  },
+  {
+   "qid": "conv-42:23",
+   "question": "Which of Joanna's screenplay were rejected from production companies?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists specific screenplays rejected from production."
+  },
+  {
+   "qid": "conv-42:27",
+   "question": "What places has Joanna submitted her work to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists places where Joanna submitted her work."
+  },
+  {
+   "qid": "conv-42:30",
+   "question": "What kind of writings does Joanna do?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists different types of writings by Joanna."
+  },
+  {
+   "qid": "conv-42:34",
+   "question": "What book recommendations has Joanna given to Nate?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists book recommendations from Joanna to Nate."
+  },
+  {
+   "qid": "conv-42:42",
+   "question": "What movies have both Joanna and Nate seen?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares movies seen by Joanna and Nate."
+  },
+  {
+   "qid": "conv-42:46",
+   "question": "What board games has Nate played?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists games Nate has played."
+  },
+  {
+   "qid": "conv-42:47",
+   "question": "What places has Nate met new people?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists places where Nate met new people."
+  },
+  {
+   "qid": "conv-42:49",
+   "question": "How many times has Joanna's scripts been rejected?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts rejections mentioned by Joanna."
+  },
+  {
+   "qid": "conv-42:50",
+   "question": "What is something Nate gave to Joanna that brings her a lot of joy?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer identifies a specific gift from Nate to Joanna."
+  },
+  {
+   "qid": "conv-42:51",
+   "question": "When did Nate get Tilly for Joanna?",
+   "type": "chain",
+   "bridge_dependent": [
+    13
+   ],
+   "reason": "The date requires context from Nate's message."
+  },
+  {
+   "qid": "conv-42:52",
+   "question": "How many of Joanna's writing have made it to the big screen?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts Joanna's writing contributions to films."
+  },
+  {
+   "qid": "conv-42:53",
+   "question": "How many times has Nate taken his turtles on a walk?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts instances of Nate walking his turtles."
+  },
+  {
+   "qid": "conv-42:55",
+   "question": "What is Joanna inspired by?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various inspirations for Joanna."
+  },
+  {
+   "qid": "conv-42:56",
+   "question": "What animal do both Nate and Joanna like?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares Nate and Joanna's preferences for animals."
+  },
+  {
+   "qid": "conv-42:58",
+   "question": "What things has Nate reccomended to Joanna?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple recommendations from Nate to Joanna."
+  },
+  {
+   "qid": "conv-42:59",
+   "question": "What does Joanna do to remember happy memories?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple methods Joanna uses to remember memories."
+  },
+  {
+   "qid": "conv-42:61",
+   "question": "What mediums does Nate use to play games?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists different gaming mediums used by Nate."
+  },
+  {
+   "qid": "conv-42:62",
+   "question": "How many letters has Joanna recieved?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the total letters Joanna received."
+  },
+  {
+   "qid": "conv-42:63",
+   "question": "What video games does Nate play?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple video games Nate plays."
+  },
+  {
+   "qid": "conv-42:67",
+   "question": "What pets does Nate have?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple pets owned by Nate."
+  },
+  {
+   "qid": "conv-42:69",
+   "question": "How many turtles does Nate have?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of turtles Nate has."
+  },
+  {
+   "qid": "conv-42:70",
+   "question": "What activities does Nate do with his turtles?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities Nate does with his turtles."
+  },
+  {
+   "qid": "conv-42:71",
+   "question": "What do both Joanna and Nate appreciate the beauty of?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares what both Joanna and Nate appreciate."
+  },
+  {
+   "qid": "conv-42:74",
+   "question": "What recommendations has Nate received from Joanna?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple recommendations from Joanna to Nate."
+  },
+  {
+   "qid": "conv-42:75",
+   "question": "What are Nate's favorite desserts?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple favorite desserts of Nate."
+  },
+  {
+   "qid": "conv-42:76",
+   "question": "How has Nate tried to disburse his vegan ice-cream recipes?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists ways Nate shares his recipes."
+  },
+  {
+   "qid": "conv-42:78",
+   "question": "How many video game tournaments has Nate participated in?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the total tournaments Nate participated in."
+  },
+  {
+   "qid": "conv-42:79",
+   "question": "How many screenplays has Joanna written?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the total screenplays Joanna has written."
+  },
+  {
+   "qid": "conv-42:80",
+   "question": "How many tournaments has Nate won?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the total number of tournaments Nate has won."
+  },
+  {
+   "qid": "conv-42:81",
+   "question": "What recipes has Joanna made?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several recipes Joanna has made."
+  },
+  {
+   "qid": "conv-42:82",
+   "question": "What recipes has Nate made?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple recipes made by Nate."
+  },
+  {
+   "qid": "conv-42:83",
+   "question": "What are the skills that Nate has helped others learn?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists skills Nate has taught others."
+  },
+  {
+   "qid": "conv-43:0",
+   "question": "what are John's goals with regards to his basketball career?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists John's goals regarding basketball."
+  },
+  {
+   "qid": "conv-43:1",
+   "question": "What are John's goals for his career that are not related to his basketball skills?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists John's career goals unrelated to basketball skills."
+  },
+  {
+   "qid": "conv-43:2",
+   "question": "What items does John collect?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists items John collects from the evidence."
+  },
+  {
+   "qid": "conv-43:4",
+   "question": "What books has Tim read?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several books Tim has read."
+  },
+  {
+   "qid": "conv-43:7",
+   "question": "Which geographical locations has Tim been to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple locations Tim has visited."
+  },
+  {
+   "qid": "conv-43:9",
+   "question": "Which endorsement deals has John been offered?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple endorsement deals offered to John."
+  },
+  {
+   "qid": "conv-43:11",
+   "question": "What sports does John like besides basketball?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists sports John enjoys, specifically surfing."
+  },
+  {
+   "qid": "conv-43:13",
+   "question": "What does Tim do to escape reality?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities Tim does to escape reality."
+  },
+  {
+   "qid": "conv-43:14",
+   "question": "What kind of writing does Tim do?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various types of writing Tim does."
+  },
+  {
+   "qid": "conv-43:17",
+   "question": "How many games has John mentioned winning?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts multiple wins mentioned by John."
+  },
+  {
+   "qid": "conv-43:18",
+   "question": "What authors has Tim read books from?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists authors Tim has read books from."
+  },
+  {
+   "qid": "conv-43:21",
+   "question": "Which US cities does John mention visiting to Tim?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists cities John visited."
+  },
+  {
+   "qid": "conv-43:25",
+   "question": "What similar sports collectible do Tim and John own?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares collectibles owned by Tim and John."
+  },
+  {
+   "qid": "conv-43:26",
+   "question": "Which TV series does Tim mention watching?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists TV series mentioned by Tim."
+  },
+  {
+   "qid": "conv-43:29",
+   "question": "What schools did John play basketball in and how many years was he with his team during high school?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists schools and years related to basketball."
+  },
+  {
+   "qid": "conv-43:30",
+   "question": "Which cities has John been to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several cities John has visited."
+  },
+  {
+   "qid": "conv-43:35",
+   "question": "What outdoor activities does John enjoy?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple outdoor activities John enjoys."
+  },
+  {
+   "qid": "conv-43:36",
+   "question": "Who is Tim and John's favorite basketball player?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "Both Tim and John express admiration for LeBron James."
+  },
+  {
+   "qid": "conv-43:38",
+   "question": "which country has Tim visited most frequently in his travels?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about Tim's visits to the UK."
+  },
+  {
+   "qid": "conv-43:41",
+   "question": "What kind of fiction stories does Tim write?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Tim's writing style and genre."
+  },
+  {
+   "qid": "conv-43:42",
+   "question": "What has John cooked?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple dishes John has cooked."
+  },
+  {
+   "qid": "conv-43:43",
+   "question": "What does John like about Lebron James?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple aspects John likes about LeBron."
+  },
+  {
+   "qid": "conv-43:48",
+   "question": "When did John get an ankle injury in 2023?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer specifies a date related to John's injury."
+  },
+  {
+   "qid": "conv-43:49",
+   "question": "How many times has John injured his ankle?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts instances of John's ankle injuries."
+  },
+  {
+   "qid": "conv-43:50",
+   "question": "Which book was John reading during his recovery from an ankle injury?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer identifies a specific book mentioned by John."
+  },
+  {
+   "qid": "conv-43:52",
+   "question": "What does John do to supplement his basketball training?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities John does for training."
+  },
+  {
+   "qid": "conv-43:57",
+   "question": "What instruments does Tim play?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists instruments Tim plays."
+  },
+  {
+   "qid": "conv-43:59",
+   "question": "Which career-high performances did John achieve in 2023?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists John's career-high performances in 2023."
+  },
+  {
+   "qid": "conv-43:61",
+   "question": "What books has John read?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several books John has read."
+  },
+  {
+   "qid": "conv-43:62",
+   "question": "What does John do to share his knowledge?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists John's activities related to sharing knowledge."
+  },
+  {
+   "qid": "conv-43:65",
+   "question": "What fantasy movies does Tim like?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple fantasy movies Tim likes."
+  },
+  {
+   "qid": "conv-44:2",
+   "question": "What kind of indoor activities has Andrew pursued with his girlfriend?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various indoor activities Andrew did with his girlfriend."
+  },
+  {
+   "qid": "conv-44:3",
+   "question": "What kind of places have Andrew and his girlfriend checked out around the city?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various places checked out by Andrew and his girlfriend."
+  },
+  {
+   "qid": "conv-44:9",
+   "question": "What kind of classes or groups has Audrey joined to take better care of her dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various classes Audrey has joined for her dogs."
+  },
+  {
+   "qid": "conv-44:12",
+   "question": "What outdoor activities has Andrew done other than hiking in nature?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple outdoor activities by Andrew."
+  },
+  {
+   "qid": "conv-44:14",
+   "question": "What is something that Andrew really misses while working in the city?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists Andrew's feelings about nature."
+  },
+  {
+   "qid": "conv-44:15",
+   "question": "What is a shared frustration regarding dog ownership for Audrey and Andrew?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares frustrations of two individuals about dog ownership."
+  },
+  {
+   "qid": "conv-44:17",
+   "question": "How many times did Audrey and Andew plan to hike together?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts planned hikes between Audrey and Andrew."
+  },
+  {
+   "qid": "conv-44:18",
+   "question": "Where did Audrey get Pixie from?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about where Audrey got Pixie."
+  },
+  {
+   "qid": "conv-44:21",
+   "question": "What are the classes that Audrey took for her dogs to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists classes Audrey took for her dogs."
+  },
+  {
+   "qid": "conv-44:23",
+   "question": "What are some problems that Andrew faces before he adopted Toby?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists problems Andrew faces regarding dog adoption."
+  },
+  {
+   "qid": "conv-44:24",
+   "question": "Did Audrey and Andrew grow up with a pet dog?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "Both grew up with a pet dog."
+  },
+  {
+   "qid": "conv-44:26",
+   "question": "What is the biggest stressor in Andrew's life besides not being able to hike frequently?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer focuses on Andrew's work stress."
+  },
+  {
+   "qid": "conv-44:27",
+   "question": "How does Andrew feel about his current work?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Andrew's feelings about work from multiple messages."
+  },
+  {
+   "qid": "conv-44:28",
+   "question": "What is something that Audrey often dresses up her dogs with?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists a specific item related to dressing up dogs."
+  },
+  {
+   "qid": "conv-44:29",
+   "question": "What are the names of Audrey's dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists names of Audrey's dogs."
+  },
+  {
+   "qid": "conv-44:31",
+   "question": "What has Andrew done with his dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities Andrew does with his dogs."
+  },
+  {
+   "qid": "conv-44:32",
+   "question": "What kind of tattoo does Audrey have on her arm?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists facts about Audrey's tattoos."
+  },
+  {
+   "qid": "conv-44:35",
+   "question": "What are the names of Andrew's dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists names of Andrew's dogs."
+  },
+  {
+   "qid": "conv-44:36",
+   "question": "What are some foods that Audrey likes eating?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple foods Audrey likes."
+  },
+  {
+   "qid": "conv-44:39",
+   "question": "What did Audrey get wtih having so many dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes benefits of having dogs mentioned in evidence."
+  },
+  {
+   "qid": "conv-44:40",
+   "question": "What is a good place for dogs to run around freely and meet new friends?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "All evidence messages discuss the dog park as a place for dogs."
+  },
+  {
+   "qid": "conv-44:41",
+   "question": "What are the breeds of Audrey's dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists breeds of Audrey's dogs."
+  },
+  {
+   "qid": "conv-44:42",
+   "question": "What technique is Audrey using to discipline her dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes multiple facts about positive reinforcement techniques."
+  },
+  {
+   "qid": "conv-44:48",
+   "question": "What does Andrew view his pets as?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects Andrew's views on pets as family."
+  },
+  {
+   "qid": "conv-44:49",
+   "question": "What does Audrey view her pets as?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects Audrey's views about her pets."
+  },
+  {
+   "qid": "conv-44:50",
+   "question": "What is a skill that Audrey learned to take care of her dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists a specific skill related to dog care."
+  },
+  {
+   "qid": "conv-44:51",
+   "question": "What items has Audrey bought or made for her dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists items Audrey bought or made for her dogs."
+  },
+  {
+   "qid": "conv-44:54",
+   "question": "What activity do Audrey's dogs like to do in the dog park?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities of Audrey's dogs in the park."
+  },
+  {
+   "qid": "conv-44:56",
+   "question": "Has Andrew moved into a new apartment for his dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The question focuses on Andrew's apartment situation for his dogs."
+  },
+  {
+   "qid": "conv-44:60",
+   "question": "How many dogs does Andrew have?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the total number of dogs Andrew has."
+  },
+  {
+   "qid": "conv-47:2",
+   "question": "Which places or events have John and James planned to meet at?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple planned meeting places/events for John and James."
+  },
+  {
+   "qid": "conv-47:3",
+   "question": "Do both James and John have pets?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares pets owned by James and John."
+  },
+  {
+   "qid": "conv-47:5",
+   "question": "What are John and James' favorite games?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares favorite games of John and James."
+  },
+  {
+   "qid": "conv-47:8",
+   "question": "How many pets does James have?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of pets James has."
+  },
+  {
+   "qid": "conv-47:9",
+   "question": "What are the names of James's dogs?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists names of James's dogs."
+  },
+  {
+   "qid": "conv-47:18",
+   "question": "Which books has John recommended to James?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple books recommended by John."
+  },
+  {
+   "qid": "conv-47:20",
+   "question": "How many charity tournaments has John organized till date?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of tournaments organized by John."
+  },
+  {
+   "qid": "conv-47:22",
+   "question": "Who or which organizations have been the beneficiaries of John's charity tournaments?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple beneficiaries of John's charity tournaments."
+  },
+  {
+   "qid": "conv-47:24",
+   "question": "What kind of games has James tried to develop?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists types of games James has developed."
+  },
+  {
+   "qid": "conv-47:26",
+   "question": "Which countries has James visited?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists countries James has visited."
+  },
+  {
+   "qid": "conv-47:27",
+   "question": "What kind of classes has James joined?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists classes James has joined."
+  },
+  {
+   "qid": "conv-47:34",
+   "question": "Which countries did James visit in July 2022?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists countries visited by James."
+  },
+  {
+   "qid": "conv-47:38",
+   "question": "What happened to John's job situation in 2022?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes multiple aspects of John's job changes."
+  },
+  {
+   "qid": "conv-47:40",
+   "question": "What kind of tricks do James's pets know?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various tricks James's pets can perform."
+  },
+  {
+   "qid": "conv-47:45",
+   "question": "What kind of beer does McGee's bar serve?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists types of beer served at McGee's bar."
+  },
+  {
+   "qid": "conv-47:49",
+   "question": "What gaming equipments did John buy or refurbish?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple gaming equipment items John bought or refurbished."
+  },
+  {
+   "qid": "conv-47:51",
+   "question": "Which new games did John start play during the course of the conversation with James?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several games John started playing."
+  },
+  {
+   "qid": "conv-47:54",
+   "question": "What kind of programming-related events has John hosted?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists events hosted by John."
+  },
+  {
+   "qid": "conv-47:56",
+   "question": "Which of James's family members have visited him in the last year?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists family members who visited James."
+  },
+  {
+   "qid": "conv-47:60",
+   "question": "What games has John played with his friends at charity tournaments?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists games John played at tournaments."
+  },
+  {
+   "qid": "conv-48:1",
+   "question": "Which of Deborah`s family and friends have passed away?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple individuals who have passed away."
+  },
+  {
+   "qid": "conv-48:6",
+   "question": "What symbolic gifts do Deborah and Jolene have from their mothers?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares gifts from two different subjects."
+  },
+  {
+   "qid": "conv-48:8",
+   "question": "What helped Deborah find peace when grieving deaths of her loved ones?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several things that helped Deborah find peace."
+  },
+  {
+   "qid": "conv-48:13",
+   "question": "What places give Deborah peace?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several places that give Deborah peace."
+  },
+  {
+   "qid": "conv-48:14",
+   "question": "What were Deborah's mother's hobbies?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple hobbies of Deborah's mother."
+  },
+  {
+   "qid": "conv-48:19",
+   "question": "How many times has Jolene been to France?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts visits to France mentioned in the evidence."
+  },
+  {
+   "qid": "conv-48:20",
+   "question": "Which games have Jolene and her partner played together?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists games played by Jolene and her partner."
+  },
+  {
+   "qid": "conv-48:24",
+   "question": "What new yoga poses did Deborah try?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple yoga poses Deborah tried."
+  },
+  {
+   "qid": "conv-48:39",
+   "question": "What time management techniques do Deborah and Jolene use?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares techniques used by two individuals."
+  },
+  {
+   "qid": "conv-48:41",
+   "question": "What ways do Deborah and Jolene use to enhance their yoga practice?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares practices of two individuals."
+  },
+  {
+   "qid": "conv-48:73",
+   "question": "Did Jolene teach herself how to play the console?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "Both messages confirm Jolene taught herself to play."
+  },
+  {
+   "qid": "conv-48:77",
+   "question": "Where did Jolene and her partner find a cool diving spot?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about where Jolene found a diving spot."
+  },
+  {
+   "qid": "conv-48:79",
+   "question": "Has Deborah tried surfing?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer confirms a fact about Deborah's surfing experience."
+  },
+  {
+   "qid": "conv-48:80",
+   "question": "Has Jolene tried surfing?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Jolene's attempts regarding surfing."
+  },
+  {
+   "qid": "conv-48:82",
+   "question": "Which locations does Deborah practice her yoga at?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple locations where Deborah practices yoga."
+  },
+  {
+   "qid": "conv-48:83",
+   "question": "What kind of professional activities does Jolene participate in to gain more experience in her field?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple activities Jolene participates in."
+  },
+  {
+   "qid": "conv-48:84",
+   "question": "What kind of engineering projects has Jolene worked on?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various engineering projects Jolene has worked on."
+  },
+  {
+   "qid": "conv-48:85",
+   "question": "Which community activities have Deborah and Anna participated in?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question involves activities of both Deborah and Anna."
+  },
+  {
+   "qid": "conv-48:86",
+   "question": "What gifts has Deborah received?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple gifts received by Deborah."
+  },
+  {
+   "qid": "conv-48:87",
+   "question": "Which countries has Deborah traveled to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists countries Deborah has traveled to."
+  },
+  {
+   "qid": "conv-48:88",
+   "question": "What activities does Deborah pursue besides practicing and teaching yoga?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various activities Deborah engages in."
+  },
+  {
+   "qid": "conv-49:0",
+   "question": "What kind of car does Evan drive?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The question asks about one subject, Evan's car."
+  },
+  {
+   "qid": "conv-49:1",
+   "question": "What kinds of things did Evan have broken?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The question asks about broken things related to Evan."
+  },
+  {
+   "qid": "conv-49:2",
+   "question": "Where has Evan been on roadtrips with his family?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists locations from Evan's road trips."
+  },
+  {
+   "qid": "conv-49:3",
+   "question": "How many Prius has Evan owned?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of Priuses owned by Evan."
+  },
+  {
+   "qid": "conv-49:6",
+   "question": "How many roadtrips did Evan take in May 2023?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of roadtrips by Evan."
+  },
+  {
+   "qid": "conv-49:7",
+   "question": "What new hobbies did Sam consider trying?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several hobbies Sam considered trying."
+  },
+  {
+   "qid": "conv-49:8",
+   "question": "What hobby did Evan start practicing a few years ago that he enjoys?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists a hobby Evan started practicing."
+  },
+  {
+   "qid": "conv-49:11",
+   "question": "What health issue did Sam face that motivated him to change his lifestyle?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The question focuses on Sam's health issue related to weight."
+  },
+  {
+   "qid": "conv-49:14",
+   "question": "What is Evan's favorite food?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple mentions of Evan's favorite food."
+  },
+  {
+   "qid": "conv-49:15",
+   "question": "What kind of unhealthy snacks does Sam enjoy eating?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists unhealthy snacks Sam enjoys."
+  },
+  {
+   "qid": "conv-49:16",
+   "question": "What recurring issue frustrates Sam at the grocery store?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists frustrations about self-checkout machines."
+  },
+  {
+   "qid": "conv-49:18",
+   "question": "What kind of healthy food suggestions has Evan given to Sam?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various healthy food suggestions from Evan."
+  },
+  {
+   "qid": "conv-49:21",
+   "question": "How does Evan describe the woman and his feelings for her that he met in Canada?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Evan's feelings and descriptions of the woman."
+  },
+  {
+   "qid": "conv-49:26",
+   "question": "What motivates Evan to take care of his health?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple motivations for Evan's health."
+  },
+  {
+   "qid": "conv-49:28",
+   "question": "What kind of writing does Sam do to relax and cope with his health issues?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists types of writing Sam does."
+  },
+  {
+   "qid": "conv-49:29",
+   "question": "Who did Evan meet on his trip to Canada, and who did he come back from Canada with?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question asks about two different subjects: who he met and who he returned with."
+  },
+  {
+   "qid": "conv-49:32",
+   "question": "What recurring frustration does Evan experience?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Evan's recurring issue with his keys."
+  },
+  {
+   "qid": "conv-49:33",
+   "question": "What is the recurring dream that Sam keeps having?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "Both messages describe Sam's recurring dream of flying."
+  },
+  {
+   "qid": "conv-49:34",
+   "question": "What accidents has Evan's son faced lately?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple accidents involving Evan's son."
+  },
+  {
+   "qid": "conv-49:36",
+   "question": "What kind of foods or recipes has Sam recommended to Evan?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various foods recommended by Sam."
+  },
+  {
+   "qid": "conv-49:37",
+   "question": "What kind of healthy meals did Sam start eating after getting a health scare?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several healthy meals Sam started eating."
+  },
+  {
+   "qid": "conv-49:42",
+   "question": "How did Evan get into painting?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes how Evan got into painting."
+  },
+  {
+   "qid": "conv-49:44",
+   "question": "What kind of subjects does Evan enjoy painting?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists different subjects Evan enjoys painting."
+  },
+  {
+   "qid": "conv-49:48",
+   "question": "What new diet and lifestyle change did Sam adopt over time?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple aspects of Sam's lifestyle changes."
+  },
+  {
+   "qid": "conv-49:49",
+   "question": "Who was injured in Evan's family?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists injuries related to Evan's family."
+  },
+  {
+   "qid": "conv-49:50",
+   "question": "What kind of hobbies does Evan pursue?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various hobbies Evan enjoys."
+  },
+  {
+   "qid": "conv-49:54",
+   "question": "What personal health incidents does Evan face in 2023?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple health incidents faced by Evan."
+  },
+  {
+   "qid": "conv-49:55",
+   "question": "What recurring adventure does Evan have with strangers?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists recurring adventures involving helping lost tourists."
+  },
+  {
+   "qid": "conv-49:56",
+   "question": "What is Sam's persistent problem with his phone?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes Sam's phone issues from multiple messages."
+  },
+  {
+   "qid": "conv-49:62",
+   "question": "What health scares did Sam and Evan experience?",
+   "type": "comparison",
+   "bridge_dependent": [],
+   "reason": "The question compares health scares of Sam and Evan."
+  },
+  {
+   "qid": "conv-49:64",
+   "question": "Which ailment does Sam have to face due to his weight?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer identifies a specific ailment related to weight."
+  },
+  {
+   "qid": "conv-49:69",
+   "question": "Which two significant life events occur in Evan's life in December 2023 with his partner?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists two significant events in Evan's life."
+  },
+  {
+   "qid": "conv-49:72",
+   "question": "Which activity did Sam resume in December 2023 after a long time?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists facts about Sam's hiking activity."
+  },
+  {
+   "qid": "conv-49:77",
+   "question": "How does Evan spend his time with his bride after the wedding?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities Evan does with his bride."
+  },
+  {
+   "qid": "conv-49:78",
+   "question": "Who did Evan tell about his marriage?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists who Evan told about his marriage."
+  },
+  {
+   "qid": "conv-49:81",
+   "question": "What is a stress reliever for Evan?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various stress relievers for Evan."
+  },
+  {
+   "qid": "conv-49:82",
+   "question": "What is a stress reliever for Sam?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists various stress relievers for Sam."
+  },
+  {
+   "qid": "conv-50:1",
+   "question": "What items did Calvin buy in March 2023?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists items Calvin bought in March 2023."
+  },
+  {
+   "qid": "conv-50:3",
+   "question": "Which bands has Dave enjoyed listening to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists bands Dave enjoyed."
+  },
+  {
+   "qid": "conv-50:5",
+   "question": "What are Dave's dreams?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple dreams of Dave."
+  },
+  {
+   "qid": "conv-50:6",
+   "question": "Which types of cars does Dave like the most?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists types of cars Dave likes."
+  },
+  {
+   "qid": "conv-50:11",
+   "question": "What mishaps has Calvin run into?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple mishaps Calvin experienced."
+  },
+  {
+   "qid": "conv-50:15",
+   "question": "Why does Dave regularly visit parks?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes reasons for Dave's park visits."
+  },
+  {
+   "qid": "conv-50:18",
+   "question": "How many times has Calvin had to deal with insurance paperwork?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts instances of dealing with insurance paperwork."
+  },
+  {
+   "qid": "conv-50:19",
+   "question": "Which places or events has Calvin visited in Tokyo?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple places/events Calvin visited in Tokyo."
+  },
+  {
+   "qid": "conv-50:20",
+   "question": "Who inspired Dave's passion for car engineering?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about Dave's dad inspiring him."
+  },
+  {
+   "qid": "conv-50:22",
+   "question": "Does Calvin want to expand his brand?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about Calvin's brand expansion plans."
+  },
+  {
+   "qid": "conv-50:23",
+   "question": "What is Dave's main passion?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about Dave's passion for auto engineering."
+  },
+  {
+   "qid": "conv-50:24",
+   "question": "Can Dave work with engines?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The evidence discusses Dave's experience with engines."
+  },
+  {
+   "qid": "conv-50:28",
+   "question": "What does Calvin do to relax?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists several activities Calvin does to relax."
+  },
+  {
+   "qid": "conv-50:29",
+   "question": "What are Dave's hobbies other than fixing cars?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple hobbies of Dave."
+  },
+  {
+   "qid": "conv-50:30",
+   "question": "What kind of music does Dave listen to?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists types of music Dave enjoys."
+  },
+  {
+   "qid": "conv-50:32",
+   "question": "Where did Dave return from with new knowledge of different techniques of car restoration?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer collects facts about Dave's experience in San Francisco."
+  },
+  {
+   "qid": "conv-50:33",
+   "question": "What was Dave doing in San Francisco?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The question focuses on a single subject, Dave's activities."
+  },
+  {
+   "qid": "conv-50:40",
+   "question": "What was the artists Calvin used to listen to when he was a kid?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists artists Calvin listened to as a kid."
+  },
+  {
+   "qid": "conv-50:41",
+   "question": "Which of their family member do Calvin and Dave have nostalgic memories about?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "Both mention nostalgic memories about their dads."
+  },
+  {
+   "qid": "conv-50:45",
+   "question": "What shared activities do Dave and Calvin have?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The question asks about shared activities of Dave and Calvin."
+  },
+  {
+   "qid": "conv-50:46",
+   "question": "What is Dave's favorite activity?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple facts about Dave's favorite activity."
+  },
+  {
+   "qid": "conv-50:47",
+   "question": "How many car shows has Dave attended?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of car shows attended by Dave."
+  },
+  {
+   "qid": "conv-50:49",
+   "question": "When Dave was a child, what did he and his father do in the garage?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists activities done in the garage."
+  },
+  {
+   "qid": "conv-50:53",
+   "question": "Who supports Calvin in tough times?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists who supports Calvin in tough times."
+  },
+  {
+   "qid": "conv-50:54",
+   "question": "What does help Calvin stay connected to the creative process?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists ways Calvin stays connected to creativity."
+  },
+  {
+   "qid": "conv-50:56",
+   "question": "Which cities did Dave travel to in 2023?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists cities Dave traveled to in 2023."
+  },
+  {
+   "qid": "conv-50:58",
+   "question": "Which events in Dave's life inspired him to take up auto engineering?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists events that inspired Dave's auto engineering."
+  },
+  {
+   "qid": "conv-50:59",
+   "question": "How many Ferraris does Calvin own?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer counts the number of Ferraris owned by Calvin."
+  },
+  {
+   "qid": "conv-50:60",
+   "question": "What gifts has Calvin received from his artist friends?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists gifts received from artist friends."
+  },
+  {
+   "qid": "conv-50:63",
+   "question": "What style of guitars does Calvin own?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists different styles of guitars owned by Calvin."
+  },
+  {
+   "qid": "conv-50:64",
+   "question": "What activities has Dave participated in with his friends?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer lists multiple activities involving Dave and his friends."
+  },
+  {
+   "qid": "conv-50:66",
+   "question": "Do all of Dave's car restoration projects go smoothly?",
+   "type": "aggregation",
+   "bridge_dependent": [],
+   "reason": "The answer summarizes multiple car projects by Dave."
+  }
+ ]
+}

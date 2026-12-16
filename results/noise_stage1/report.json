@@ -1,0 +1,249 @@
+{
+ "n3": {
+  "multi_hop": {
+   "n": 282,
+   "J_clean": 0.7695035460992907,
+   "J_noise": 0.6631205673758865,
+   "recall_clean": 0.8346922871818745,
+   "recall_noise": 0.644842888505327,
+   "allgold_clean": 0.6294964028776978,
+   "allgold_noise": 0.420863309352518,
+   "gJ_clean": 0.75177304964539,
+   "gJ_noise": 0.6312056737588653,
+   "abstain_clean": 44,
+   "abstain_noise": 56,
+   "flips_rw": 38,
+   "flips_wr": 8,
+   "mcnemar_p": 9.24769992138863e-06
+  },
+  "aggregation": {
+   "n": 258,
+   "J_clean": 0.7713178294573644,
+   "J_noise": 0.6705426356589147,
+   "recall_clean": 0.8342113934322803,
+   "recall_noise": 0.6452929852069926,
+   "gJ_clean": 0.751937984496124,
+   "gJ_noise": 0.6395348837209303
+  },
+  "comparison": {
+   "n": 21,
+   "J_clean": 0.8095238095238095,
+   "J_noise": 0.6666666666666666,
+   "recall_clean": 0.840702947845805,
+   "recall_noise": 0.636281179138322,
+   "gJ_clean": 0.8095238095238095,
+   "gJ_noise": 0.6190476190476191
+  },
+  "chain": {
+   "n": 3,
+   "J_clean": 0.3333333333333333,
+   "J_noise": 0.0,
+   "recall_clean": 0.8333333333333334,
+   "recall_noise": 0.6666666666666666,
+   "gJ_clean": 0.3333333333333333,
+   "gJ_noise": 0.0
+  },
+  "cost_noise": {
+   "jev_tokens": 7900830,
+   "jev": 0.33183486,
+   "reader": 0.13666469999999997,
+   "judge": 0.01879905,
+   "total": 0.48729860999999997
+  },
+  "cost_clean_same_q": {
+   "jev_tokens": 7578559,
+   "jev": 0.31829947799999997,
+   "reader": 0.13645305,
+   "judge": 0.01872615,
+   "total": 0.473478678
+  },
+  "latency_median_s": 15.948127129115164
+ },
+ "n5": {
+  "multi_hop": {
+   "n": 282,
+   "J_clean": 0.7695035460992907,
+   "J_noise": 0.648936170212766,
+   "recall_clean": 0.8346922871818745,
+   "recall_noise": 0.6085661955739577,
+   "allgold_clean": 0.6294964028776978,
+   "allgold_noise": 0.3597122302158273,
+   "gJ_clean": 0.75177304964539,
+   "gJ_noise": 0.6134751773049646,
+   "abstain_clean": 44,
+   "abstain_noise": 51,
+   "flips_rw": 42,
+   "flips_wr": 8,
+   "mcnemar_p": 1.163555804595262e-06
+  },
+  "aggregation": {
+   "n": 258,
+   "J_clean": 0.7713178294573644,
+   "J_noise": 0.6550387596899225,
+   "recall_clean": 0.8342113934322803,
+   "recall_noise": 0.6036200693214784,
+   "gJ_clean": 0.751937984496124,
+   "gJ_noise": 0.6162790697674418
+  },
+  "comparison": {
+   "n": 21,
+   "J_clean": 0.8095238095238095,
+   "J_noise": 0.6666666666666666,
+   "recall_clean": 0.840702947845805,
+   "recall_noise": 0.6600907029478458,
+   "gJ_clean": 0.8095238095238095,
+   "gJ_noise": 0.6666666666666666
+  },
+  "chain": {
+   "n": 3,
+   "J_clean": 0.3333333333333333,
+   "J_noise": 0.0,
+   "recall_clean": 0.8333333333333334,
+   "recall_noise": 0.6666666666666666,
+   "gJ_clean": 0.3333333333333333,
+   "gJ_noise": 0.0
+  },
+  "cost_noise": {
+   "jev_tokens": 7911805,
+   "jev": 0.33229580999999997,
+   "reader": 0.1367853,
+   "judge": 0.0188136,
+   "total": 0.48789470999999995
+  },
+  "cost_clean_same_q": {
+   "jev_tokens": 7578559,
+   "jev": 0.31829947799999997,
+   "reader": 0.13645305,
+   "judge": 0.01872615,
+   "total": 0.473478678
+  },
+  "latency_median_s": 21.805488206911832
+ },
+ "n9": {
+  "multi_hop": {
+   "n": 282,
+   "J_clean": 0.7695035460992907,
+   "J_noise": 0.6063829787234043,
+   "recall_clean": 0.8346922871818745,
+   "recall_noise": 0.5507738785048516,
+   "allgold_clean": 0.6294964028776978,
+   "allgold_noise": 0.3057553956834532,
+   "gJ_clean": 0.75177304964539,
+   "gJ_noise": 0.5460992907801419,
+   "abstain_clean": 44,
+   "abstain_noise": 44,
+   "flips_rw": 55,
+   "flips_wr": 9,
+   "mcnemar_p": 3.542223380175076e-09
+  },
+  "aggregation": {
+   "n": 258,
+   "J_clean": 0.7713178294573644,
+   "J_noise": 0.6046511627906976,
+   "recall_clean": 0.8342113934322803,
+   "recall_noise": 0.5509969821356062,
+   "gJ_clean": 0.751937984496124,
+   "gJ_noise": 0.5426356589147286
+  },
+  "comparison": {
+   "n": 21,
+   "J_clean": 0.8095238095238095,
+   "J_noise": 0.7142857142857143,
+   "recall_clean": 0.840702947845805,
+   "recall_noise": 0.5791383219954648,
+   "gJ_clean": 0.8095238095238095,
+   "gJ_noise": 0.6666666666666666
+  },
+  "chain": {
+   "n": 3,
+   "J_clean": 0.3333333333333333,
+   "J_noise": 0.0,
+   "recall_clean": 0.8333333333333334,
+   "recall_noise": 0.3333333333333333,
+   "gJ_clean": 0.3333333333333333,
+   "gJ_noise": 0.0
+  },
+  "temporal": {
+   "n": 321,
+   "J_clean": 0.7289719626168224,
+   "J_noise": 0.6510903426791277,
+   "recall_clean": 0.9544270833333334,
+   "recall_noise": 0.8846354166666666,
+   "allgold_clean": 0.940625,
+   "allgold_noise": 0.865625,
+   "gJ_clean": 0.7165109034267912,
+   "gJ_noise": 0.6355140186915887,
+   "abstain_clean": 65,
+   "abstain_noise": 70,
+   "flips_rw": 33,
+   "flips_wr": 8,
+   "mcnemar_p": 0.00011222142620681552
+  },
+  "cost_noise": {
+   "jev_tokens": 16865687,
+   "jev": 0.708358854,
+   "reader": 0.28986075,
+   "judge": 0.03987915,
+   "total": 1.038098754
+  },
+  "cost_clean_same_q": {
+   "jev_tokens": 16171835,
+   "jev": 0.67921707,
+   "reader": 0.28829309999999997,
+   "judge": 0.039704249999999996,
+   "total": 1.00721442
+  },
+  "latency_median_s": 35.59584209602326
+ },
+ "pilot_n9": {
+  "multi_hop": {
+   "n": 20,
+   "J_clean": 0.75,
+   "J_noise": 0.7,
+   "recall_clean": 0.7541666666666667,
+   "recall_noise": 0.4125,
+   "allgold_clean": 0.6,
+   "allgold_noise": 0.25,
+   "gJ_clean": 0.7,
+   "gJ_noise": 0.55,
+   "abstain_clean": 5,
+   "abstain_noise": 3,
+   "flips_rw": 2,
+   "flips_wr": 1,
+   "mcnemar_p": 1.0
+  },
+  "aggregation": {
+   "n": 19,
+   "J_clean": 0.7368421052631579,
+   "J_noise": 0.6842105263157895,
+   "recall_clean": 0.7412280701754387,
+   "recall_noise": 0.40789473684210525,
+   "gJ_clean": 0.6842105263157895,
+   "gJ_noise": 0.5263157894736842
+  },
+  "comparison": {
+   "n": 1,
+   "J_clean": 1.0,
+   "J_noise": 1.0,
+   "recall_clean": 1.0,
+   "recall_noise": 0.5,
+   "gJ_clean": 1.0,
+   "gJ_noise": 1.0
+  },
+  "cost_noise": {
+   "jev_tokens": 556291,
+   "jev": 0.023364222,
+   "reader": 0.009658199999999999,
+   "judge": 0.00131895,
+   "total": 0.034341371999999995
+  },
+  "cost_clean_same_q": {
+   "jev_tokens": 545447,
+   "jev": 0.022908774,
+   "reader": 0.0096831,
+   "judge": 0.00129345,
+   "total": 0.033885324
+  },
+  "latency_median_s": 50.47947488282807
+ }
+}

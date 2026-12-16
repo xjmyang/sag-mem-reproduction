@@ -1,0 +1,1210 @@
+[
+ {
+  "session": "session_1",
+  "entities": [
+   {
+    "name": "Door Dash",
+    "aliases": [],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Gina lost her job at Door Dash this month.",
+      "ids": [
+       "D1:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon is starting a dance studio.",
+      "ids": [
+       "D1:4"
+      ]
+     },
+     {
+      "fact": "Jon wants to start a dance studio to teach others the joy that dancing brings him.",
+      "ids": [
+       "D1:6"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "local comp",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Jon's dance crew took home first in a local comp last year.",
+      "ids": [
+       "D1:16"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Finding Freedom",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Gina's team performed a contemporary piece called 'Finding Freedom.'",
+      "ids": [
+       "D1:19"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "festival",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Jon's group is performing at a nearby festival next month.",
+      "ids": [
+       "D1:24"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_2",
+  "entities": [
+   {
+    "name": "Gina's clothing store",
+    "aliases": [],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Gina launched an ad campaign for her clothing store in hopes of growing the business.",
+      "ids": [
+       "D2:1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Jon is on the hunt for the ideal spot for his dance studio.",
+      "ids": [
+       "D2:4"
+      ]
+     },
+     {
+      "fact": "Jon found a place with great natural light for his dance studio.",
+      "ids": [
+       "D2:4"
+      ]
+     },
+     {
+      "fact": "Jon needs a good dance floor with enough bounce for him and his students to dance safely.",
+      "ids": [
+       "D2:6"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Paris",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Jon visited Paris yesterday.",
+      "ids": [
+       "D2:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Rome",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Gina has only been to Rome once.",
+      "ids": [
+       "D2:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Marley flooring",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon is after Marley flooring, which is what dance studios usually use.",
+      "ids": [
+       "D2:8"
+      ]
+     },
+     {
+      "fact": "Marley flooring is great because it's grippy but still lets you move, plus it's tough and easy to keep clean.",
+      "ids": [
+       "D2:8"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_3",
+  "entities": [
+   {
+    "name": "Gina's clothing store",
+    "aliases": [
+     "store"
+    ],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Gina emailed some wholesalers and one replied and said yes today, allowing her to expand her clothing store.",
+      "ids": [
+       "D3:2"
+      ]
+     },
+     {
+      "fact": "Gina found the perfect spot for her store.",
+      "ids": [
+       "D3:3"
+      ]
+     },
+     {
+      "fact": "Gina designed the space to be cozy and inviting for customers.",
+      "ids": [
+       "D3:4"
+      ]
+     },
+     {
+      "fact": "Gina chose furniture that looks great and is comfy for her store.",
+      "ids": [
+       "D3:6"
+      ]
+     },
+     {
+      "fact": "Gina wants her store to feel like a cool oasis for customers.",
+      "ids": [
+       "D3:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance studio",
+    "aliases": [
+     "studio"
+    ],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Jon is searching for a place to open his dance studio.",
+      "ids": [
+       "D3:1"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_4",
+  "entities": [
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Searching for a dance studio location has been tricky.",
+      "ids": [
+       "D4:9"
+      ]
+     },
+     {
+      "fact": "Searching for the perfect dance studio's a tough job.",
+      "ids": [
+       "D4:10"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance comp",
+    "aliases": [
+     "dance competition"
+    ],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "I'm getting ready for a dance comp near me next month.",
+      "ids": [
+       "D4:13"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance fam",
+    "aliases": [],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Hopefully, get some props from the dance fam.",
+      "ids": [
+       "D4:13"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_5",
+  "entities": [
+   {
+    "name": "Gina's store",
+    "aliases": [
+     "Gina's online store"
+    ],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Gina found a cool new fashion piece for her store.",
+      "ids": [
+       "D5:1"
+      ]
+     },
+     {
+      "fact": "Gina has been working hard on her online store.",
+      "ids": [
+       "D5:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "local artist",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Gina teamed up with a local artist for some cool designs.",
+      "ids": [
+       "D5:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "tattoo",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Gina got a tattoo a few years ago that stands for freedom.",
+      "ids": [
+       "D5:15"
+      ]
+     },
+     {
+      "fact": "The tattoo is a reminder to follow her passions and express herself.",
+      "ids": [
+       "D5:15"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Jon is running his own dance studio.",
+      "ids": [
+       "D5:4"
+      ]
+     },
+     {
+      "fact": "Jon aims to turn his dancing passion into a business.",
+      "ids": [
+       "D5:10"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "festival",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Jon mentioned a festival where he had a performance.",
+      "ids": [
+       "D5:2"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "fashion magazine",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Gina got the idea for her designs from a fashion magazine.",
+      "ids": [
+       "D5:7"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_6",
+  "entities": [
+   {
+    "name": "Door Dash",
+    "aliases": [],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Gina lost her job at Door Dash.",
+      "ids": [
+       "D6:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Gina's online clothes store",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Gina's online clothes store is open.",
+      "ids": [
+       "D6:6"
+      ]
+     },
+     {
+      "fact": "Gina has been dreaming of starting the online store for a while.",
+      "ids": [
+       "D6:6"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_7",
+  "entities": [
+   {
+    "name": "Gina's online clothing store",
+    "aliases": [
+     "store"
+    ],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Gina's online clothing store has been a roller coaster but rewarding.",
+      "ids": [
+       "D7:2"
+      ]
+     },
+     {
+      "fact": "Gina is keeping up with fashion trends to offer the best pieces to customers.",
+      "ids": [
+       "D7:4"
+      ]
+     },
+     {
+      "fact": "Gina is always working on building relationships and creating a strong brand image for her store.",
+      "ids": [
+       "D7:6"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Jon's dance studio business",
+    "aliases": [
+     "dance studio"
+    ],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Seeing Jon's students succeed motivates him.",
+      "ids": [
+       "D7:6"
+      ]
+     },
+     {
+      "fact": "Jon helps his students learn and reach their goals.",
+      "ids": [
+       "D7:7"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_8",
+  "entities": [
+   {
+    "name": "Gina's online store",
+    "aliases": [
+     "store"
+    ],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Gina has new offers and promotions going on her online store to try and bring in new customers.",
+      "ids": [
+       "D8:4"
+      ]
+     },
+     {
+      "fact": "Customers love the new offers and promotions, which means Gina is seeing more sales.",
+      "ids": [
+       "D8:10"
+      ]
+     },
+     {
+      "fact": "Gina is thinking of working with some fashion bloggers and influencers to get more attention for her store.",
+      "ids": [
+       "D8:12"
+      ]
+     },
+     {
+      "fact": "Gina is focused on building her customer base and making her store a top destination for fashion fans.",
+      "ids": [
+       "D8:12"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Jon's dance studio",
+    "aliases": [
+     "dance studio"
+    ],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Jon is expanding his dance studio's social media presence and offering workshops and classes to local schools and centers.",
+      "ids": [
+       "D8:13"
+      ]
+     },
+     {
+      "fact": "Jon is hosting a dance competition next month to showcase local talent and bring more attention to his studio.",
+      "ids": [
+       "D8:13"
+      ]
+     },
+     {
+      "fact": "Jon's dance studio and some other schools are bringing their best moves for an awesome night of performances and judging.",
+      "ids": [
+       "D8:17"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance competition",
+    "aliases": [
+     "event"
+    ],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Jon is hosting a dance competition next month.",
+      "ids": [
+       "D8:13"
+      ]
+     },
+     {
+      "fact": "The event will feature performances and judging.",
+      "ids": [
+       "D8:17"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_9",
+  "entities": [
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Jon is turning his love of dance into a business at the dance studio.",
+      "ids": [
+       "D9:1"
+      ]
+     },
+     {
+      "fact": "Gina thinks the dance studio looks awesome.",
+      "ids": [
+       "D9:2"
+      ]
+     },
+     {
+      "fact": "Jon has sunk tons of time into the studio lately.",
+      "ids": [
+       "D9:1"
+      ]
+     },
+     {
+      "fact": "Jon is determined to make this studio work.",
+      "ids": [
+       "D9:3"
+      ]
+     },
+     {
+      "fact": "Jon is happy that he can still enjoy dance with his own studio.",
+      "ids": [
+       "D9:9"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance classes",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Gina remembers the dance classes and used to love spending time in the studio.",
+      "ids": [
+       "D9:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance contest trophy",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Gina shows Jon one of her trophies from a dance contest.",
+      "ids": [
+       "D9:10"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_10",
+  "entities": [
+   {
+    "name": "Gina's online clothing store",
+    "aliases": [
+     "Gina's store"
+    ],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Gina started her own online clothing store not so long ago.",
+      "ids": [
+       "D10:2"
+      ]
+     },
+     {
+      "fact": "Jon remembers Gina's store and thinks it looks great.",
+      "ids": [
+       "D10:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the fair",
+    "aliases": [
+     "business fair"
+    ],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Jon went to a fair to show off his studio.",
+      "ids": [
+       "D10:1"
+      ]
+     },
+     {
+      "fact": "The fair was both stressful and great for Jon.",
+      "ids": [
+       "D10:1"
+      ]
+     },
+     {
+      "fact": "Jon got some possible leads from the fair.",
+      "ids": [
+       "D10:1"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_11",
+  "entities": [
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon is working on opening his own dance studio.",
+      "ids": [
+       "D11:1",
+       "D11:3"
+      ]
+     },
+     {
+      "fact": "Jon wants to create a place for people to dance and express themselves.",
+      "ids": [
+       "D11:11"
+      ]
+     },
+     {
+      "fact": "Gina believes Jon's studio will make a huge difference for lots of folks.",
+      "ids": [
+       "D11:10"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "design internship",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Gina had an interview for a design internship yesterday.",
+      "ids": [
+       "D11:14"
+      ]
+     },
+     {
+      "fact": "Gina said the interview was great.",
+      "ids": [
+       "D11:16"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_12",
+  "entities": [
+   {
+    "name": "fashion internship",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Gina just got accepted for a fashion internship.",
+      "ids": [
+       "D12:1"
+      ]
+     },
+     {
+      "fact": "It's a part-time position in the fashion department of an international company.",
+      "ids": [
+       "D12:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "The Lean Startup",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Jon is currently reading 'The Lean Startup'.",
+      "ids": [
+       "D12:6"
+      ]
+     },
+     {
+      "fact": "Jon hopes it will give him tips for his biz.",
+      "ids": [
+       "D12:6"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Gina asks if the book could spark any ideas for Jon's dance studio.",
+      "ids": [
+       "D12:7"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_13",
+  "entities": [
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon is prepping for his dance studio more than ever.",
+      "ids": [
+       "D13:3"
+      ]
+     },
+     {
+      "fact": "Opening the dance studio's been a great experience.",
+      "ids": [
+       "D13:5"
+      ]
+     },
+     {
+      "fact": "Jon wants the dance studio to be a place of support and encouragement for all dancers.",
+      "ids": [
+       "D13:5"
+      ]
+     },
+     {
+      "fact": "Jon is offering dance classes and workshops at the dance studio.",
+      "ids": [
+       "D13:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "young dancers",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Jon finds it inspiring to work with young dancers, seeing their passion and commitment.",
+      "ids": [
+       "D13:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "video presentation",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Gina has developed a video presentation to teach how to style her fashion pieces.",
+      "ids": [
+       "D13:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "whiteboard",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon uses a whiteboard to stay on track, visualize goals, and tokenize successes.",
+      "ids": [
+       "D13:13"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "color-coding",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon color-codes achievements to easily track his progress and stay motivated.",
+      "ids": [
+       "D13:15"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_14",
+  "entities": [
+   {
+    "name": "Gina's online clothing store",
+    "aliases": [
+     "Gina's store"
+    ],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Gina opened an online clothing store.",
+      "ids": [
+       "D14:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Jon's dance videos",
+    "aliases": [
+     "dance vids"
+    ],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon posted some of his dance videos online.",
+      "ids": [
+       "D14:5"
+      ]
+     },
+     {
+      "fact": "Jon's dance videos are creating a bit of a stir.",
+      "ids": [
+       "D14:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Gina's dancing picture",
+    "aliases": [
+     "pic from when I was dancing"
+    ],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Gina shared a picture from when she was dancing.",
+      "ids": [
+       "D14:14"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_15",
+  "entities": [
+   {
+    "name": "Rome",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Jon took a short trip last week to Rome to clear his mind.",
+      "ids": [
+       "D15:1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon is still working on opening a dance studio.",
+      "ids": [
+       "D15:3"
+      ]
+     },
+     {
+      "fact": "The official opening night is tomorrow.",
+      "ids": [
+       "D15:5"
+      ]
+     },
+     {
+      "fact": "Gina thinks the studio looks amazing.",
+      "ids": [
+       "D15:6"
+      ]
+     },
+     {
+      "fact": "Gina is excited to make memories at Jon's dance studio.",
+      "ids": [
+       "D15:14"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "grand opening",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Tomorrow's grand opening will be so much fun.",
+      "ids": [
+       "D15:19"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_16",
+  "entities": [
+   {
+    "name": "Gina's store",
+    "aliases": [],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Gina has acquired some new unique pieces for her store.",
+      "ids": [
+       "D16:1"
+      ]
+     },
+     {
+      "fact": "Jon congratulates Gina on her store.",
+      "ids": [
+       "D16:2"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Gina's limited edition line",
+    "aliases": [
+     "limited edition line"
+    ],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Gina made a limited edition line last week to show off her style and creativity.",
+      "ids": [
+       "D16:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "networking events",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Jon chose to go to networking events to make things happen.",
+      "ids": [
+       "D16:6"
+      ]
+     },
+     {
+      "fact": "Gina acknowledges that attending networking events takes guts and drive.",
+      "ids": [
+       "D16:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Jon's job",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon lost his job.",
+      "ids": [
+       "D16:8"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_17",
+  "entities": [
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Jon is excited about his dance studio.",
+      "ids": [
+       "D17:2"
+      ]
+     },
+     {
+      "fact": "Jon is going to guide and mentor aspiring dancers at his dance studio.",
+      "ids": [
+       "D17:6"
+      ]
+     },
+     {
+      "fact": "Gina believes Jon's positivity and determination will make his dance studio a hit.",
+      "ids": [
+       "D17:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "fashion editors",
+    "aliases": [],
+    "type": "people",
+    "facts": [
+     {
+      "fact": "Gina got noticed by fashion editors.",
+      "ids": [
+       "D17:1"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_18",
+  "entities": [
+   {
+    "name": "dance studio",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "The dance studio is on tenuous grounds right now.",
+      "ids": [
+       "D18:2"
+      ]
+     },
+     {
+      "fact": "Jon is working on an online platform to show off the dance studio's stuff.",
+      "ids": [
+       "D18:10"
+      ]
+     },
+     {
+      "fact": "Marketing is key for getting the dance studio noticed.",
+      "ids": [
+       "D18:12"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "networking event",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Jon met some investors and got some good advice at the event.",
+      "ids": [
+       "D18:8"
+      ]
+     },
+     {
+      "fact": "The energy at the event was really motivating.",
+      "ids": [
+       "D18:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Instagram",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Instagram can help reach a younger crowd.",
+      "ids": [
+       "D18:13"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "TikTok",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "TikTok can help reach a younger crowd.",
+      "ids": [
+       "D18:13"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_19",
+  "entities": [
+   {
+    "name": "Shia Labeouf",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Gina quotes him with the phrase 'just do it'.",
+      "ids": [
+       "D19:2",
+       "D19:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dance class",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Gina attended a dance class last Friday with a group of friends.",
+      "ids": [
+       "D19:6"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

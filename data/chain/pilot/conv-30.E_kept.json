@@ -1,0 +1,28 @@
+[
+ {
+  "question": "What did Jon say about the performance he had at the event?",
+  "answer": "it was awesome",
+  "hop1_ids": [
+   "D1:24"
+  ],
+  "hop2_ids": [
+   "D5:2"
+  ],
+  "entity": "festival",
+  "aliases": [
+   "festival"
+  ],
+  "full_context_answer": "It was awesome - many people complimented his dance moves.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": true
+  },
+  "keep": true,
+  "rank_hop1": 101,
+  "rank_hop2": 1,
+  "corpus_chunks": 132
+ }
+]

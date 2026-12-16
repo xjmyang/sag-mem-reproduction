@@ -1,0 +1,36 @@
+gate: {'hop0': 0, 'hop1': 0, 'checked': 601}
+noise 0: 601 questions
+noise 1: 601 questions
+noise 3: 601 questions
+noise 5: 601 questions
+noise 9: 601 questions
+aggregation
+  +0 convs  chunks~  209  hop0 recall 0.626  all-gold-q 0.350  | oracle+hop1 0.825  all-gold-q 0.638  | rank med 25 p75 95
+  +1 convs  chunks~  413  hop0 recall 0.556  all-gold-q 0.300  | oracle+hop1 0.731  all-gold-q 0.521  | rank med 35 p75 174
+  +3 convs  chunks~  822  hop0 recall 0.499  all-gold-q 0.245  | oracle+hop1 0.622  all-gold-q 0.397  | rank med 51 p75 350
+  +5 convs  chunks~ 1237  hop0 recall 0.464  all-gold-q 0.214  | oracle+hop1 0.581  all-gold-q 0.350  | rank med 72 p75 522
+  +9 convs  chunks~ 2058  hop0 recall 0.423  all-gold-q 0.187  | oracle+hop1 0.536  all-gold-q 0.300  | rank med 104 p75 856
+chain
+  +0 convs  chunks~  166  hop0 recall 0.500  all-gold-q 0.333  | oracle+hop1 1.000  all-gold-q 1.000  | rank med 54 p75 90
+  +1 convs  chunks~  366  hop0 recall 0.500  all-gold-q 0.333  | oracle+hop1 0.833  all-gold-q 0.667  | rank med 91 p75 157
+  +3 convs  chunks~  830  hop0 recall 0.333  all-gold-q 0.000  | oracle+hop1 0.500  all-gold-q 0.333  | rank med 169 p75 345
+  +5 convs  chunks~ 1285  hop0 recall 0.333  all-gold-q 0.000  | oracle+hop1 0.500  all-gold-q 0.000  | rank med 265 p75 551
+  +9 convs  chunks~ 2058  hop0 recall 0.000  all-gold-q 0.000  | oracle+hop1 0.167  all-gold-q 0.000  | rank med 455 p75 1019
+comparison
+  +0 convs  chunks~  199  hop0 recall 0.604  all-gold-q 0.381  | oracle+hop1 0.755  all-gold-q 0.571  | rank med 21 p75 115
+  +1 convs  chunks~  410  hop0 recall 0.566  all-gold-q 0.381  | oracle+hop1 0.679  all-gold-q 0.476  | rank med 41 p75 265
+  +3 convs  chunks~  824  hop0 recall 0.528  all-gold-q 0.333  | oracle+hop1 0.660  all-gold-q 0.476  | rank med 49 p75 556
+  +5 convs  chunks~ 1235  hop0 recall 0.509  all-gold-q 0.333  | oracle+hop1 0.604  all-gold-q 0.429  | rank med 49 p75 844
+  +9 convs  chunks~ 2058  hop0 recall 0.453  all-gold-q 0.238  | oracle+hop1 0.585  all-gold-q 0.381  | rank med 77 p75 1448
+multi_hop_all
+  +0 convs  chunks~  208  hop0 recall 0.624  all-gold-q 0.352  | oracle+hop1 0.822  all-gold-q 0.637  | rank med 25 p75 96
+  +1 convs  chunks~  412  hop0 recall 0.556  all-gold-q 0.306  | oracle+hop1 0.728  all-gold-q 0.520  | rank med 35 p75 175
+  +3 convs  chunks~  823  hop0 recall 0.500  all-gold-q 0.249  | oracle+hop1 0.624  all-gold-q 0.402  | rank med 51 p75 352
+  +5 convs  chunks~ 1238  hop0 recall 0.466  all-gold-q 0.221  | oracle+hop1 0.582  all-gold-q 0.352  | rank med 72 p75 534
+  +9 convs  chunks~ 2058  hop0 recall 0.422  all-gold-q 0.189  | oracle+hop1 0.537  all-gold-q 0.302  | rank med 104 p75 860
+temporal
+  +0 convs  chunks~  206  hop0 recall 0.901  all-gold-q 0.894  | oracle+hop1 0.970  all-gold-q 0.966  | rank med 2 p75 10
+  +1 convs  chunks~  409  hop0 recall 0.847  all-gold-q 0.844  | oracle+hop1 0.945  all-gold-q 0.941  | rank med 2 p75 13
+  +3 convs  chunks~  817  hop0 recall 0.816  all-gold-q 0.816  | oracle+hop1 0.882  all-gold-q 0.878  | rank med 2 p75 18
+  +5 convs  chunks~ 1227  hop0 recall 0.805  all-gold-q 0.803  | oracle+hop1 0.855  all-gold-q 0.856  | rank med 2 p75 22
+  +9 convs  chunks~ 2058  hop0 recall 0.778  all-gold-q 0.775  | oracle+hop1 0.830  all-gold-q 0.828  | rank med 3 p75 29

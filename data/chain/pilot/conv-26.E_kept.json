@@ -1,0 +1,81 @@
+[
+ {
+  "question": "What does Melanie's family enjoy doing at the location Caroline visited last week?",
+  "answer": "camping",
+  "hop1_ids": [
+   "D14:7"
+  ],
+  "hop2_ids": [
+   "D6:16"
+  ],
+  "entity": "the beach",
+  "aliases": [
+   "the beach"
+  ],
+  "full_context_answer": "Camping and exploring nature.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": true
+  },
+  "keep": true,
+  "rank_hop1": 1,
+  "rank_hop2": 35,
+  "corpus_chunks": 144
+ },
+ {
+  "question": "What did he hide in Melanie's slipper?",
+  "answer": "his bone",
+  "hop1_ids": [
+   "D7:18"
+  ],
+  "hop2_ids": [
+   "D13:6"
+  ],
+  "entity": "Oliver",
+  "aliases": [
+   "my cat",
+   "oliver"
+  ],
+  "full_context_answer": "A bone.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": true
+  },
+  "keep": true,
+  "rank_hop1": 46,
+  "rank_hop2": 1,
+  "corpus_chunks": 144
+ },
+ {
+  "question": "What does Caroline believe her art helps create?",
+  "answer": "a more loving world",
+  "hop1_ids": [
+   "D11:8"
+  ],
+  "hop2_ids": [
+   "D16:5"
+  ],
+  "entity": "LGBTQ+ community",
+  "aliases": [
+   "lgbtq+ community"
+  ],
+  "full_context_answer": "A safe, loving space.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": true
+  },
+  "keep": true,
+  "rank_hop1": 23,
+  "rank_hop2": 4,
+  "corpus_chunks": 144
+ }
+]

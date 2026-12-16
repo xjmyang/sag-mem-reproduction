@@ -1,0 +1,59 @@
+{
+ "n0/direct": {
+  "n": 46,
+  "J": 46,
+  "abstain": 0
+ },
+ "n0/chain": {
+  "n": 46,
+  "J": 41,
+  "abstain": 1
+ },
+ "n0/chain_easy": 25,
+ "n0/chain_hard": 16,
+ "n0/paired": {
+  "direct_only": 5,
+  "chain_only": 0,
+  "p": 0.0625
+ },
+ "n3/direct": {
+  "n": 46,
+  "J": 46,
+  "abstain": 0
+ },
+ "n3/chain": {
+  "n": 46,
+  "J": 43,
+  "abstain": 0
+ },
+ "n3/chain_easy": 26,
+ "n3/chain_hard": 17,
+ "n3/paired": {
+  "direct_only": 3,
+  "chain_only": 0,
+  "p": 0.25
+ },
+ "n9/direct": {
+  "n": 46,
+  "J": 45,
+  "abstain": 0
+ },
+ "n9/chain": {
+  "n": 46,
+  "J": 41,
+  "abstain": 0
+ },
+ "n9/chain_easy": 25,
+ "n9/chain_hard": 16,
+ "n9/paired": {
+  "direct_only": 5,
+  "chain_only": 1,
+  "p": 0.21875
+ },
+ "chain_n0_to_n9": {
+  "rw": 0,
+  "wr": 0,
+  "p": 1.0
+ },
+ "cost_usd": 0.1589
+}

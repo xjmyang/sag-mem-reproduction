@@ -1,0 +1,110 @@
+{
+ "conv-26": {
+  "planned": 15,
+  "kept": 7,
+  "first_failure": {
+   "hop2_isolated": 1,
+   "gold_correct": 3,
+   "hop1_alone_wrong": 1,
+   "quality_review": 3
+  }
+ },
+ "conv-30": {
+  "planned": 15,
+  "kept": 6,
+  "first_failure": {
+   "gold_correct": 4,
+   "hop1_alone_wrong": 2,
+   "hop2_isolated": 2,
+   "quality_review": 1
+  }
+ },
+ "conv-41": {
+  "planned": 15,
+  "kept": 5,
+  "first_failure": {
+   "gold_correct": 4,
+   "hop2_isolated": 4,
+   "hop1_alone_wrong": 1,
+   "full_context_correct": 1
+  }
+ },
+ "conv-42": {
+  "planned": 15,
+  "kept": 5,
+  "first_failure": {
+   "gold_correct": 2,
+   "quality_review": 1,
+   "hop1_alone_wrong": 2,
+   "hop2_isolated": 4,
+   "full_context_correct": 1
+  }
+ },
+ "conv-43": {
+  "planned": 15,
+  "kept": 3,
+  "first_failure": {
+   "hop2_isolated": 6,
+   "hop1_alone_wrong": 3,
+   "gold_correct": 2,
+   "full_context_correct": 1
+  }
+ },
+ "conv-44": {
+  "planned": 15,
+  "kept": 4,
+  "first_failure": {
+   "full_context_correct": 3,
+   "hop2_isolated": 4,
+   "hop1_alone_wrong": 3,
+   "gold_correct": 1
+  }
+ },
+ "conv-47": {
+  "planned": 15,
+  "kept": 3,
+  "first_failure": {
+   "hop2_isolated": 2,
+   "full_context_correct": 4,
+   "gold_correct": 3,
+   "hop1_alone_wrong": 2,
+   "quality_review": 1
+  }
+ },
+ "conv-48": {
+  "planned": 15,
+  "kept": 5,
+  "first_failure": {
+   "hop2_isolated": 5,
+   "gold_correct": 1,
+   "full_context_correct": 2,
+   "hop1_alone_wrong": 2
+  }
+ },
+ "conv-49": {
+  "planned": 15,
+  "kept": 5,
+  "first_failure": {
+   "hop1_alone_wrong": 4,
+   "hop2_isolated": 2,
+   "full_context_correct": 2,
+   "quality_review": 1,
+   "gold_correct": 1
+  }
+ },
+ "conv-50": {
+  "planned": 15,
+  "kept": 3,
+  "first_failure": {
+   "gold_correct": 2,
+   "answer_words_in_hop2": 2,
+   "hop1_alone_wrong": 2,
+   "hop2_isolated": 3,
+   "full_context_correct": 3
+  }
+ },
+ "cost_usd": {
+  "quality": 0.0033
+ },
+ "cost_total_usd": 0.0033
+}

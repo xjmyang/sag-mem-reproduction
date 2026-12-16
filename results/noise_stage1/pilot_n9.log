@@ -1,0 +1,26 @@
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:44: SyntaxWarning: invalid escape sequence '\.'
+  re_han_default = re.compile("([\u4E00-\u9FD5a-zA-Z0-9+#&\._%\-]+)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:46: SyntaxWarning: invalid escape sequence '\s'
+  re_skip_default = re.compile("(\r\n|\s)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/finalseg/__init__.py:78: SyntaxWarning: invalid escape sequence '\.'
+  re_skip = re.compile("([a-zA-Z0-9]+(?:\.\d+)?%?)")
+{"completed": 1, "total": 20, "question_id": "conv-26:18", "status": "succeeded", "error": null}
+{"completed": 2, "total": 20, "question_id": "conv-26:3", "status": "succeeded", "error": null}
+{"completed": 3, "total": 20, "question_id": "conv-41:18", "status": "succeeded", "error": null}
+{"completed": 4, "total": 20, "question_id": "conv-26:15", "status": "succeeded", "error": null}
+{"completed": 5, "total": 20, "question_id": "conv-41:7", "status": "succeeded", "error": null}
+{"completed": 6, "total": 20, "question_id": "conv-26:7", "status": "succeeded", "error": null}
+{"completed": 7, "total": 20, "question_id": "conv-41:3", "status": "succeeded", "error": null}
+{"completed": 8, "total": 20, "question_id": "conv-26:11", "status": "succeeded", "error": null}
+{"completed": 9, "total": 20, "question_id": "conv-41:9", "status": "succeeded", "error": null}
+{"completed": 10, "total": 20, "question_id": "conv-26:24", "status": "succeeded", "error": null}
+{"completed": 11, "total": 20, "question_id": "conv-41:12", "status": "succeeded", "error": null}
+{"completed": 12, "total": 20, "question_id": "conv-41:2", "status": "succeeded", "error": null}
+{"completed": 13, "total": 20, "question_id": "conv-41:19", "status": "succeeded", "error": null}
+{"completed": 14, "total": 20, "question_id": "conv-26:13", "status": "succeeded", "error": null}
+{"completed": 15, "total": 20, "question_id": "conv-41:15", "status": "succeeded", "error": null}
+{"completed": 16, "total": 20, "question_id": "conv-41:6", "status": "succeeded", "error": null}
+{"completed": 17, "total": 20, "question_id": "conv-26:23", "status": "succeeded", "error": null}
+{"completed": 18, "total": 20, "question_id": "conv-26:4", "status": "succeeded", "error": null}
+{"completed": 19, "total": 20, "question_id": "conv-41:11", "status": "succeeded", "error": null}
+{"completed": 20, "total": 20, "question_id": "conv-26:19", "status": "succeeded", "error": null}

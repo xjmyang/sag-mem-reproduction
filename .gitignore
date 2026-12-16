@@ -1,0 +1,21 @@
+# secrets
+.env
+*.env
+.env.*
+
+# environment / third-party clones (see README "上游代码与版本")
+.venv/
+upstream/
+baselines/
+
+# raw LoCoMo + regenerable noise datasets (scripts/make_noise_data.py)
+data/locomo10.json
+data/noise/
+
+# rebuildable SQLite indexes / caches
+results/indexes/
+__pycache__/
+*.pyc
+
+# large per-question run files are committed gzipped as run.jsonl.gz
+results/**/run.jsonl

@@ -1,0 +1,279 @@
+[
+ {
+  "question": "What did Melanie do to celebrate her kids' smiles?",
+  "answer": "celebrated my daughter's birthday",
+  "hop1_ids": [
+   "D3:14"
+  ],
+  "hop2_ids": [
+   "D11:1"
+  ],
+  "entity": "Melanie's kids",
+  "aliases": [
+   "melanie's daughter",
+   "melanie's kids"
+  ],
+  "full_context_answer": "She celebrated with a concert.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": false
+  },
+  "keep": false
+ },
+ {
+  "question": "What did Melanie make in the activity she signed up for?",
+  "answer": "a plate",
+  "hop1_ids": [
+   "D5:4"
+  ],
+  "hop2_ids": [
+   "D14:4"
+  ],
+  "entity": "pottery class",
+  "aliases": [
+   "pottery class"
+  ],
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": false
+  },
+  "keep": false
+ },
+ {
+  "question": "What did Caroline do after visiting the place where Melanie's family went camping?",
+  "answer": "painted a picture",
+  "hop1_ids": [
+   "D6:16"
+  ],
+  "hop2_ids": [
+   "D14:7"
+  ],
+  "entity": "the beach",
+  "aliases": [
+   "the beach"
+  ],
+  "full_context_answer": "No information available.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": false
+  },
+  "keep": false
+ },
+ {
+  "question": "What does Melanie's family enjoy doing at the location Caroline visited last week?",
+  "answer": "camping",
+  "hop1_ids": [
+   "D14:7"
+  ],
+  "hop2_ids": [
+   "D6:16"
+  ],
+  "entity": "the beach",
+  "aliases": [
+   "the beach"
+  ],
+  "full_context_answer": "Camping and exploring nature.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": true
+  },
+  "keep": true
+ },
+ {
+  "question": "What did he hide in Melanie's slipper?",
+  "answer": "his bone",
+  "hop1_ids": [
+   "D7:18"
+  ],
+  "hop2_ids": [
+   "D13:6"
+  ],
+  "entity": "Oliver",
+  "aliases": [
+   "my cat",
+   "oliver"
+  ],
+  "full_context_answer": "A bone.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": true
+  },
+  "keep": true
+ },
+ {
+  "question": "What did Melanie say about him being playful?",
+  "answer": "sweet and playful",
+  "hop1_ids": [
+   "D7:18"
+  ],
+  "hop2_ids": [
+   "D13:6"
+  ],
+  "entity": "Oliver",
+  "aliases": [
+   "my cat",
+   "oliver"
+  ],
+  "full_context_answer": "No information available.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": false
+  },
+  "keep": false
+ },
+ {
+  "question": "What was the atmosphere like at the event Caroline attended last Friday?",
+  "answer": "awesome with a lot of energy and love",
+  "hop1_ids": [
+   "D11:4"
+  ],
+  "hop2_ids": [
+   "D11:4"
+  ],
+  "entity": "pride parade",
+  "aliases": [
+   "pride parade"
+  ],
+  "checks": {
+   "no_leak": true,
+   "hops_valid": false
+  },
+  "keep": false
+ },
+ {
+  "question": "What did Caroline miss last weekend in her city?",
+  "answer": "a pride parade",
+  "hop1_ids": [
+   "D10:7"
+  ],
+  "hop2_ids": [
+   "D10:7"
+  ],
+  "entity": "pride parade",
+  "aliases": [
+   "pride parade"
+  ],
+  "checks": {
+   "no_leak": true,
+   "hops_valid": false
+  },
+  "keep": false
+ },
+ {
+  "question": "What is Caroline going to show at the event next month?",
+  "answer": "my paintings",
+  "hop1_ids": [
+   "session_9"
+  ],
+  "hop2_ids": [
+   "session_14"
+  ],
+  "entity": "LGBTQ art show",
+  "aliases": [
+   "lgbtq art show"
+  ],
+  "checks": {
+   "no_leak": true,
+   "hops_valid": false
+  },
+  "keep": false
+ },
+ {
+  "question": "What does Caroline feel inspired by regarding her work?",
+  "answer": "seeing my work make a difference for the LGBTQ+ community",
+  "hop1_ids": [
+   "D11:8"
+  ],
+  "hop2_ids": [
+   "D16:5"
+  ],
+  "entity": "LGBTQ+ community",
+  "aliases": [
+   "lgbtq+ community"
+  ],
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": false
+  },
+  "keep": false
+ },
+ {
+  "question": "What does Caroline believe her art helps create?",
+  "answer": "a more loving world",
+  "hop1_ids": [
+   "D11:8"
+  ],
+  "hop2_ids": [
+   "D16:5"
+  ],
+  "entity": "LGBTQ+ community",
+  "aliases": [
+   "lgbtq+ community"
+  ],
+  "full_context_answer": "A safe, loving space.",
+  "checks": {
+   "no_leak": true,
+   "hops_valid": true,
+   "gold_correct": true,
+   "hop1_alone_wrong": true,
+   "full_context_correct": true
+  },
+  "keep": true
+ },
+ {
+  "question": "What does Melanie use for self-expression and peace?",
+  "answer": "pottery",
+  "hop1_ids": [
+   "D17:8"
+  ],
+  "hop2_ids": [
+   "D17:8"
+  ],
+  "entity": "pottery",
+  "aliases": [
+   "pottery"
+  ],
+  "checks": {
+   "no_leak": true,
+   "hops_valid": false
+  },
+  "keep": false
+ },
+ {
+  "question": "How long has Melanie been into her calming hobby?",
+  "answer": "seven years",
+  "hop1_ids": [
+   "D16:8"
+  ],
+  "hop2_ids": [
+   "D16:8"
+  ],
+  "entity": "pottery",
+  "aliases": [
+   "pottery"
+  ],
+  "checks": {
+   "no_leak": true,
+   "hops_valid": false
+  },
+  "keep": false
+ }
+]

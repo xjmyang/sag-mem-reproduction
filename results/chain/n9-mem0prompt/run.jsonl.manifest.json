@@ -1,0 +1,3340 @@
+{
+  "run_id": "e0aaa67eeb1a8ebe6bc6ff43910d6f88b1228f47e584da1e3c1f759a94a80b33",
+  "identity": {
+    "version": 1,
+    "config": {
+      "dataset": "locomo",
+      "split": "s",
+      "data_path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+      "backend": "sag-mem",
+      "protocol": "locomo",
+      "plugins": [],
+      "backend_options": {
+        "candidate_k": 50,
+        "max_hops": 1,
+        "messages_per_chunk": 3
+      },
+      "text_mode": "text",
+      "history_prefix": null,
+      "question_date_text": true,
+      "time_filter": "none",
+      "top_k": 20,
+      "graph_limit": 20,
+      "strategy": "pruned_expand_llm",
+      "return_type": "chunk",
+      "evidence_mode": "chunk",
+      "extraction_profile": "relaxed.en",
+      "reader_model": "gpt-4o-mini",
+      "judge_model": "gpt-4o-mini",
+      "context_tokens": null,
+      "model_timeout": 240.0,
+      "limit": 0,
+      "start": 0,
+      "questions": [
+        "conv-26:199",
+        "conv-26:201",
+        "conv-26:203",
+        "conv-26:205",
+        "conv-26:207",
+        "conv-26:209",
+        "conv-26:211",
+        "conv-30:105",
+        "conv-30:107",
+        "conv-30:109",
+        "conv-30:111",
+        "conv-30:113",
+        "conv-30:115",
+        "conv-41:193",
+        "conv-41:195",
+        "conv-41:197",
+        "conv-41:199",
+        "conv-41:201",
+        "conv-42:260",
+        "conv-42:262",
+        "conv-42:264",
+        "conv-42:266",
+        "conv-42:268",
+        "conv-43:242",
+        "conv-43:244",
+        "conv-43:246",
+        "conv-44:158",
+        "conv-44:160",
+        "conv-44:162",
+        "conv-44:164",
+        "conv-47:190",
+        "conv-47:192",
+        "conv-47:194",
+        "conv-48:239",
+        "conv-48:241",
+        "conv-48:243",
+        "conv-48:245",
+        "conv-48:247",
+        "conv-49:196",
+        "conv-49:198",
+        "conv-49:200",
+        "conv-49:202",
+        "conv-49:204",
+        "conv-50:204",
+        "conv-50:206",
+        "conv-50:208",
+        "conv-26:200",
+        "conv-26:202",
+        "conv-26:204",
+        "conv-26:206",
+        "conv-26:208",
+        "conv-26:210",
+        "conv-26:212",
+        "conv-30:106",
+        "conv-30:108",
+        "conv-30:110",
+        "conv-30:112",
+        "conv-30:114",
+        "conv-30:116",
+        "conv-41:194",
+        "conv-41:196",
+        "conv-41:198",
+        "conv-41:200",
+        "conv-41:202",
+        "conv-42:261",
+        "conv-42:263",
+        "conv-42:265",
+        "conv-42:267",
+        "conv-42:269",
+        "conv-43:243",
+        "conv-43:245",
+        "conv-43:247",
+        "conv-44:159",
+        "conv-44:161",
+        "conv-44:163",
+        "conv-44:165",
+        "conv-47:191",
+        "conv-47:193",
+        "conv-47:195",
+        "conv-48:240",
+        "conv-48:242",
+        "conv-48:244",
+        "conv-48:246",
+        "conv-48:248",
+        "conv-49:197",
+        "conv-49:199",
+        "conv-49:201",
+        "conv-49:203",
+        "conv-49:205",
+        "conv-50:205",
+        "conv-50:207",
+        "conv-50:209"
+      ],
+      "question_types": [],
+      "stratified": 0,
+      "seed": 42,
+      "namespace": "sag-mem",
+      "index_root": "/dev/shm/sag_chain_idx/n9",
+      "reuse_builds_from": null,
+      "retrieval_only": false,
+      "cache_root": "/dev/shm/sag_chain_idx/n9/cache",
+      "method": "sag-mem",
+      "embedding_profile": "qwen3",
+      "embedding_overflow": "error"
+    },
+    "build_dependencies": {
+      "family": "sag2",
+      "version": 1,
+      "source": {
+        "package": "zleap-sag2",
+        "version": "0.4.0",
+        "sha256": {
+          "zleap/sag2/__about__.py": "e364931a8afff672985ee99f795e6d8b20ff33c55d71d757ec211ec6689b3c19",
+          "zleap/sag2/__init__.py": "547260d7b8e2050098b21b99fb89c9406375ec18356ec929f08c35f50867e79f",
+          "zleap/sag2/_algorithm.py": "0334f38b2e2e634c271f8dc355cd2175ff2fa7a68d6a451d955c28bed8b82bae",
+          "zleap/sag2/_arithmetic.py": "3b8f891acb203f7bcc5f58747f0429a1e1332c5c08775aa38babdfb5b2526999",
+          "zleap/sag2/_assets/o200k_base.tiktoken": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+          "zleap/sag2/_commands.py": "cbd89448c91829cd4240347df585044451ae2824fa4b52dd7c0be22e5421ec4b",
+          "zleap/sag2/_decision_encoding.py": "4ba8ce00788a31a8299962a2f913876658883f9c80bfede77ab845884d80fa10",
+          "zleap/sag2/_jev_score.py": "e72bbe6ebe05d7e77df529348ee977973c1fe563ab93a6fd72c928a25c34fed8",
+          "zleap/sag2/_lexical_rules.py": "3be2682d3c15002a0d3bc415a560ce1a7505ad1de2e3b217d6f0b8cd8d0df945",
+          "zleap/sag2/_safe_error.py": "725f9e11d06976f14478f31e665fe72fda956e31748800d58b780e2371e16021",
+          "zleap/sag2/_sag1.py": "f269c502d8223f051a3ece6c48b3fea9e254688f37451a0928151b3c56a0fc32",
+          "zleap/sag2/_search_snapshot.py": "d014c8a208e4ed8f601d51e3a75d48a1661dae8dc680fc987ef0337fe88eba40",
+          "zleap/sag2/_search_store.py": "ef4457d28f15fce04cbc769ab1476b97d95583c6e5a6638341488fb82f17be70",
+          "zleap/sag2/_unicode61.py": "35bd879ac06c0692ead5d9f1c81796b49043540ececf08f25d1a7b56b9d7f00a",
+          "zleap/sag2/benchmark.py": "a16db0348227344565aa124db14c7a7dc7db524ee5e90479373477695053c739",
+          "zleap/sag2/config.py": "8da1b70832d014a60aba63cd20c5f0633cc4217c9c39d06de1c4862c7fc2e02a",
+          "zleap/sag2/engine.py": "e8eabc1ef2f719e2f8e89b069a24c379c85ee40379c9f170c7a52436166543b5",
+          "zleap/sag2/exceptions.py": "ed4adf5ce1ab06adb1e6ee063a600764807e11b7cc33177656642b11c2a9f078",
+          "zleap/sag2/jev.py": "35e44aa3266a58360d175d5657b09da9db67760af392145a1fad19d53f9ff0f6",
+          "zleap/sag2/lance.py": "f9473130acd4e96f4d66f9a730625e64b7b8eb10e39d2634e5f9c9d587e70687",
+          "zleap/sag2/legacy_index.py": "847f807cd1b01cce51ae15adb1f9a9ccdb9c325ea70f129feaf4f7ce27d3c2b8",
+          "zleap/sag2/lexical.py": "fa67ce2ff629867eca69859b44a532191cb42f1775b79f417c6d7fd6b7a4fb64",
+          "zleap/sag2/maintenance.py": "08419d19d5cbd42023b76b6b6368402c9462c166d85c2dccfdcadc2ac2287b0c",
+          "zleap/sag2/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "zleap/sag2/modules/load/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "zleap/sag2/modules/load/chunking/__init__.py": "56a8be5f80918dc60fa6639e3a2c959bc4a8ab309763823d389efc8354795b0b",
+          "zleap/sag2/modules/load/chunking/assembler/__init__.py": "c3e95fef479e59a19de21554eda4a07915346cdaab2a4fdb47de48d9e707a64f",
+          "zleap/sag2/modules/load/chunking/assembler/generic.py": "b975d64bd1c9701f56225e3bc781528b001c72831ade8091aabcf6659be6c059",
+          "zleap/sag2/modules/load/chunking/base.py": "3563aa6240064c0fc68c491db358a614eaa2a9690ed4918ff78d9817b6700a0a",
+          "zleap/sag2/modules/load/chunking/chunker/__init__.py": "3cb315d2130e109e5e734b8b5575295cd265e4c7f109a4f5b65cf4d35dcb2d23",
+          "zleap/sag2/modules/load/chunking/chunker/base.py": "bf96f3c349520ec5dad2817f0f4eea5f70cf0afb3f31bf35e6f73300800f59d4",
+          "zleap/sag2/modules/load/chunking/chunker/code.py": "cb810e6e63f5f5bec2d7f3da64c18ded08abd3bbc47212ed0c0b393faf8cc3bd",
+          "zleap/sag2/modules/load/chunking/chunker/formula.py": "8e24b306c35180dbea58c76f98b6fb418183292a870092ce7109a173f87fc8bd",
+          "zleap/sag2/modules/load/chunking/chunker/heading.py": "930530bbae2a2a96e9aeed1043a66e3c48f68fffdae21b004440034d39872de4",
+          "zleap/sag2/modules/load/chunking/chunker/image.py": "c5d0dd023dd048d196f5a753ecc019d00a9557a521ef29e6ec80cb634888b6bd",
+          "zleap/sag2/modules/load/chunking/chunker/markdown.py": "594be8fd2d461862d670390866491aa701c9518ec4a895eef44de6ff78e9d1d0",
+          "zleap/sag2/modules/load/chunking/chunker/router.py": "d3c4d9460d412f7e067b78eb56b0298bfe01614cce51c31a4e9d65e2cd9d10a2",
+          "zleap/sag2/modules/load/chunking/chunker/table.py": "53c1eee3ace6b1d1b7be57cf883c79467f8015438e894561e8b1a3a8140e54ba",
+          "zleap/sag2/modules/load/chunking/chunker/text.py": "fcabb1ea2ab426e69697f061ed0bb526cd8e9047e9a34e5bf11d4d7d9964ec96",
+          "zleap/sag2/modules/load/chunking/parser/__init__.py": "7166cb51f39aca41365ed631aaec477cb4309689784c1802f8745cdb6226ef53",
+          "zleap/sag2/modules/load/chunking/parser/html_table.py": "daa3b7b66f4a025f88873856a534ecc51d1f8f19bb1da4440c7bd6b29fe225a4",
+          "zleap/sag2/modules/load/chunking/parser/markdown.py": "03468f4be06f0b0711e1ae0f7ec3f0e090f808628aab78e2067be85d35a5ae7d",
+          "zleap/sag2/modules/load/chunking/pipeline.py": "3e77f7d6cd9d57c6adc882c427b13f058df6e15505479f7988fcebead3d16760",
+          "zleap/sag2/modules/load/chunking/tabular.py": "8b60d1759c0b4d3a397f57aabe67d278b78077b0287a7c820489f3e32bfab34b",
+          "zleap/sag2/modules/load/chunking/tokenizer/__init__.py": "90fd9ae8108a131214dcc2bcae03f03ff4b8249ec06eccb95b936adafa205e33",
+          "zleap/sag2/modules/load/chunking/tokenizer/assets/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "zleap/sag2/modules/load/chunking/tokenizer/estimator.py": "d6317fbf57881046b0a61acb7694b9a7b8076b7fdc8e2202a5ea1db25540e572",
+          "zleap/sag2/modules/load/chunking/types.py": "0cf7ae007e713c7a8fefbc8ddb6c311df3a053000e482031594be2102d139963",
+          "zleap/sag2/observability.py": "855713ee60dcb9b9eaac03366733429931b7e8c7503ffcfaa6a01a5068e3be86",
+          "zleap/sag2/operations.py": "022aed78dfb402498105b69ff37ae592a2ac2857fb4765bc3f88f81f64ec6f95",
+          "zleap/sag2/persistent.py": "ccf0066428b0f282f06be382526be8cf1c24e237fc07baf7b227d2f0ecb6c78a",
+          "zleap/sag2/pipeline/__init__.py": "019c62501b84793d7cdcfa2799d9e9559ce24fc554b3c39a57e85b347b58aa81",
+          "zleap/sag2/pipeline/_utils.py": "347eaf36894851cbe0b360aacb337eda2cfc905692418bd6ad8b345d48a3c0f9",
+          "zleap/sag2/pipeline/chunk.py": "420a21bff5cc29117799520a63dc1d9509bd68427c7c12cbebbab3b3cb9726e7",
+          "zleap/sag2/pipeline/context.py": "ffcd3e40ed23ce69fbc3773de0aae315f3f74aa06f27aaf18256f55eed8d574a",
+          "zleap/sag2/pipeline/contracts.py": "2442dee55f026281aaedc053e750f0060effaec2be2f985f35b4f27b12e8c8e9",
+          "zleap/sag2/pipeline/converters/__init__.py": "4c449956acb496c1d900e5d50412c31b68deef06eceac8574f88b3df4e93df60",
+          "zleap/sag2/pipeline/converters/markitdown.py": "75df132a0258a3a6df7bb677810017421f4306e709a593a984260fe273f6a26f",
+          "zleap/sag2/pipeline/errors.py": "be9f39ed12a58b185a79a82aacdc223d459ddfbe636cfa1637f0693b51af78f0",
+          "zleap/sag2/pipeline/events.py": "544ee97480aebc1a2f70261bc7b23a8705cbd72a02a94fc8cb16851287bff2e2",
+          "zleap/sag2/pipeline/index.py": "cf895573dca49e351e5c92922319642d03064e871b3e351b60fd3d5b5994b9ca",
+          "zleap/sag2/pipeline/options.py": "4aae9f5e31089cae7c956ebeedbe39bbde92ca75b147805db58bf5c6ea38e5fc",
+          "zleap/sag2/pipeline/parse.py": "78321d95c9fe0fba8259adf0f236ff4afb79e9777979dd7e447e8ec9b7ad4b14",
+          "zleap/sag2/pipeline/ports.py": "eaca1d691cc20668ba3a9072f7d0695b451b9347944761d55408774bc23e05ba",
+          "zleap/sag2/pipeline/search.py": "fb54a636742149572d8f2aa8a0d31e4c87ba6cc9d494c927164a063fc7e96630",
+          "zleap/sag2/pipeline/spreadsheets/__init__.py": "ddd90873cbee39aa0053ecd35bda5c9cb1ee941b9d4af599bc16ffe21b68746e",
+          "zleap/sag2/pipeline/spreadsheets/alignment.py": "65d3c2b5abd6592d49a6a155348388a41c7736657a446e7c723fc87cbd36817e",
+          "zleap/sag2/pipeline/spreadsheets/contracts.py": "ac830cdb6b8404c97472851fbb8467e490dfba71fe01f8feed9168e74a922282",
+          "zleap/sag2/pipeline/spreadsheets/reader.py": "d47a7f318f6bfdffbe3dda95c5306cc43a3eee12a5ffe57878c9304fff44763e",
+          "zleap/sag2/pipeline/spreadsheets/structure.py": "5313e9cb1e48368e182b56f473ac29b0b3e51e706c18e1aa0c486475b86db1dc",
+          "zleap/sag2/queries.py": "2fc7372715d471892027744a28d3fbf3cff16e64b0da65f880110a17214be0de",
+          "zleap/sag2/records.py": "40484897931cf465340beb4fe81c6b97daf8e4e515c14898efe1280e1eba1fda",
+          "zleap/sag2/sqlite.py": "43e3113c918a500ed73e8f6792f54a5b84f10004c7d78c0e521dee8bf851cccc",
+          "zleap/sag2/status.py": "dccad354850c6506f2fd7d452bcdb7e628a6c026c8e9f5bc6a12388aab3420b7",
+          "zleap/sag2/storage.py": "6dfa98abd4f28474ed76af6a7f7c9cfccb9084e25233d95bd232c1cee769bd41",
+          "zleap/sag2/unicode61.json": "cff891357cb25a13c692ddcceecae4a08a05292c54f65c94457025d9ca280de8",
+          "zleap/sag2/utils/__init__.py": "14d2b975e356bfc12b9da8a83e9e0759d7f37fc4c2b41231823c85dd2e2d7d38",
+          "zleap/sag2/utils/text.py": "a0b5899474d52f29f59b0b3dde757cf2a77c72933c8291f7c4bfe00a6232679a",
+          "zleap/sag2/validation.py": "e998470ad61125ffc2b023609b1853495ba2257935160e3f575de28c924743dc"
+        }
+      },
+      "chunking": {
+        "tokens": 512,
+        "policy": "3_messages_soft512_atomic_v1",
+        "budget": "soft",
+        "overlap_tokens": 0,
+        "oversized_message": "standalone_full_text",
+        "tokenizer": {
+          "model": "BAAI/bge-large-en-v1.5",
+          "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+          "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+          "limit": 512,
+          "includes_special_tokens": true,
+          "implementation": "989d02a9e8e86753913cd7f28433fad5f4af086d357e19c8a9a104a526d26ae5"
+        },
+        "messages_per_chunk": 3,
+        "implementation_sha256": "d381927cd83405c43f884a4635e1060a87ac98e10db2d51ed6a32647b9eafb0f"
+      },
+      "storage": "sqlite_persistent_postings_package_bm25",
+      "title": "Conversation",
+      "duplicate_policy": "merge_sources",
+      "packages": {
+        "jieba": "0.42.1",
+        "pyuca": "1.2",
+        "regex": "2026.12.10",
+        "tiktoken": "0.14.0"
+      },
+      "implementation": {
+        "sag2_adapter.py": "4bd8f23a694b6570efa75695fc00fd9586b25504e6b505669145522183955a10",
+        "sag2_package.py": "d7bbe6ddb62a16312e0f852abe23ca3ef509e04303baa94763e2bc2d9162d47a",
+        "sag2_relational.py": "32012dae75e3f37cb5d39df2c6bba863f9fb1d4ed7218585131aca5f057323b3",
+        "raw_chunks.py": "3b6766659a846a89ac8643df509fc29fe3e94d8f4486e3e2e7451d7316120f2a"
+      }
+    },
+    "questions": [
+      {
+        "id": "conv-26:199",
+        "query": {
+          "text": "What does Caroline's new club for music lovers focus on?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "local artists",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_12",
+            "session_15"
+          ],
+          "message_ids": [
+            "P0a:session_12",
+            "P0b:session_15"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:200",
+        "query": {
+          "text": "What does Cezar focus on?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "local artists",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_15"
+          ],
+          "message_ids": [
+            "P0b:session_15"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:201",
+        "query": {
+          "text": "What does Melanie's therapist who helps with anxiety give her?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a self-care journal",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_11",
+            "session_18"
+          ],
+          "message_ids": [
+            "P1a:session_11",
+            "P1b:session_18"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:202",
+        "query": {
+          "text": "What does Melanie's therapist Liora give her?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a self-care journal",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_18"
+          ],
+          "message_ids": [
+            "P1b:session_18"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:203",
+        "query": {
+          "text": "What happened to the new therapist Melanie is seeing?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "had a car accident",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_4",
+            "session_17"
+          ],
+          "message_ids": [
+            "P3a:session_4",
+            "P3b:session_17"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:204",
+        "query": {
+          "text": "What happened to Ravina?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "had a car accident",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_17"
+          ],
+          "message_ids": [
+            "P3b:session_17"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:205",
+        "query": {
+          "text": "What does Caroline's new therapist who specializes in art therapy have?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a calming presence",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_16",
+            "session_19"
+          ],
+          "message_ids": [
+            "P4a:session_16",
+            "P4b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:206",
+        "query": {
+          "text": "What does Caroline's therapist Viggo have?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a calming presence",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_19"
+          ],
+          "message_ids": [
+            "P4b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:207",
+        "query": {
+          "text": "What does Caroline's friend who paints landscapes do every spring?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "exhibits her work",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_13",
+            "session_17"
+          ],
+          "message_ids": [
+            "P6a:session_13",
+            "P6b:session_17"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:208",
+        "query": {
+          "text": "What does Zorina do every spring?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "exhibits her work",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_17"
+          ],
+          "message_ids": [
+            "P6b:session_17"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:209",
+        "query": {
+          "text": "What does Melanie's local art club that promotes creativity do every Thursday?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "art sessions",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_16",
+            "session_19"
+          ],
+          "message_ids": [
+            "P9a:session_16",
+            "P9b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:210",
+        "query": {
+          "text": "What does Melanie's local art club Umberto do every Thursday?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "art sessions",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_19"
+          ],
+          "message_ids": [
+            "P9b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:211",
+        "query": {
+          "text": "What problem did Caroline's new shop that sells unique home decor have recently?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "had a plumbing issue",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_2",
+            "session_17"
+          ],
+          "message_ids": [
+            "P12a:session_2",
+            "P12b:session_17"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-26:212",
+        "query": {
+          "text": "What problem did Dorian have recently?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "had a plumbing issue",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_17"
+          ],
+          "message_ids": [
+            "P12b:session_17"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 0,
+          "text_mode": "text"
+        },
+        "history_digest": "f3cf9b7daa820e4a74ff7aa06d7012ee239f56cd148737def5cc8558cf5a57d7",
+        "corpus_id": "conv-26",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:105",
+        "query": {
+          "text": "What did Gina's cousin who loves painting receive for his birthday?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a set of brushes",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_12",
+            "session_19"
+          ],
+          "message_ids": [
+            "P1a:session_12",
+            "P1b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:106",
+        "query": {
+          "text": "What did Lazare receive for his birthday?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a set of brushes",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_19"
+          ],
+          "message_ids": [
+            "P1b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:107",
+        "query": {
+          "text": "What does Jon's new coworker who loves to bake make?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "chocolate chip cookies",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_1",
+            "session_17"
+          ],
+          "message_ids": [
+            "P2a:session_1",
+            "P2b:session_17"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:108",
+        "query": {
+          "text": "What does Jon's new coworker Rafaela make?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "chocolate chip cookies",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_17"
+          ],
+          "message_ids": [
+            "P2b:session_17"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:109",
+        "query": {
+          "text": "What does Gina's new dance coach look like?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "bright red hair",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_16",
+            "session_19"
+          ],
+          "message_ids": [
+            "P7a:session_16",
+            "P7b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:110",
+        "query": {
+          "text": "What does Gina's new dance coach Ariadne look like?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "bright red hair",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_19"
+          ],
+          "message_ids": [
+            "P7b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:111",
+        "query": {
+          "text": "What style does Jon's new dance coach at the studio teach?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "hip-hop classes",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_5",
+            "session_14"
+          ],
+          "message_ids": [
+            "P10a:session_5",
+            "P10b:session_14"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:112",
+        "query": {
+          "text": "What style does Nerina teach?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "hip-hop classes",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_14"
+          ],
+          "message_ids": [
+            "P10b:session_14"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:113",
+        "query": {
+          "text": "What does Jon's new dance coach create for him?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a personalized routine",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_4",
+            "session_16"
+          ],
+          "message_ids": [
+            "P12a:session_4",
+            "P12b:session_16"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:114",
+        "query": {
+          "text": "What does Jon's new dance coach Alaric create for him?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a personalized routine",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_16"
+          ],
+          "message_ids": [
+            "P12b:session_16"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:115",
+        "query": {
+          "text": "What does Gina's new coworker who loves painting use in her artwork?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "vibrant colors",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_9",
+            "session_13"
+          ],
+          "message_ids": [
+            "P13a:session_9",
+            "P13b:session_13"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-30:116",
+        "query": {
+          "text": "What does Eirian use in her artwork?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "vibrant colors",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_13"
+          ],
+          "message_ids": [
+            "P13b:session_13"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 1,
+          "text_mode": "text"
+        },
+        "history_digest": "c62d3652b3baceb17f0e0192012d46f0ce5ebe28758e68d29dd982cb5b887ee3",
+        "corpus_id": "conv-30",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:193",
+        "query": {
+          "text": "What does Maria's artist who paints murals love to eat?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "spicy food",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_17",
+            "session_25"
+          ],
+          "message_ids": [
+            "P1a:session_17",
+            "P1b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:194",
+        "query": {
+          "text": "What does Kiran love to eat?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "spicy food",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_25"
+          ],
+          "message_ids": [
+            "P1b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:195",
+        "query": {
+          "text": "Where does John's new pet cat live?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "in my apartment",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_19",
+            "session_24"
+          ],
+          "message_ids": [
+            "P2a:session_19",
+            "P2b:session_24"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:196",
+        "query": {
+          "text": "Where does Mafalda live?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "in my apartment",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_24"
+          ],
+          "message_ids": [
+            "P2b:session_24"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:197",
+        "query": {
+          "text": "What does Maria's new coach at the gym have that makes everyone feel welcome?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a bright smile",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_11",
+            "session_32"
+          ],
+          "message_ids": [
+            "P3a:session_11",
+            "P3b:session_32"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:198",
+        "query": {
+          "text": "What does Ulises have that makes everyone feel welcome?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a bright smile",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_32"
+          ],
+          "message_ids": [
+            "P3b:session_32"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:199",
+        "query": {
+          "text": "What does Maria's new coach at the gym provide her?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a personalized workout plan",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_22",
+            "session_32"
+          ],
+          "message_ids": [
+            "P9a:session_22",
+            "P9b:session_32"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:200",
+        "query": {
+          "text": "What does Ffion provide Maria?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a personalized workout plan",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_32"
+          ],
+          "message_ids": [
+            "P9b:session_32"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:201",
+        "query": {
+          "text": "What does John's new electric vehicle have that makes it special?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "eco-friendly design",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_29",
+            "session_32"
+          ],
+          "message_ids": [
+            "P12a:session_29",
+            "P12b:session_32"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-41:202",
+        "query": {
+          "text": "What does John's vehicle Umay have that makes it special?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "eco-friendly design",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_32"
+          ],
+          "message_ids": [
+            "P12b:session_32"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 2,
+          "text_mode": "text"
+        },
+        "history_digest": "e2c71aab95c49ff29957e7ff27d323279ebb4d177b01a637de24a184df53ece4",
+        "corpus_id": "conv-41",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:260",
+        "query": {
+          "text": "What does Nate's new electric vehicle do for charging?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "charges at home",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_25",
+            "session_29"
+          ],
+          "message_ids": [
+            "P1a:session_25",
+            "P1b:session_29"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:261",
+        "query": {
+          "text": "What does Jendayi do for charging?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "charges at home",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_29"
+          ],
+          "message_ids": [
+            "P1b:session_29"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:262",
+        "query": {
+          "text": "What color is Nate's new electric scooter?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "bright blue color",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_15",
+            "session_28"
+          ],
+          "message_ids": [
+            "P5a:session_15",
+            "P5b:session_28"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:263",
+        "query": {
+          "text": "What color is Jasmina?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "bright blue color",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_28"
+          ],
+          "message_ids": [
+            "P5b:session_28"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:264",
+        "query": {
+          "text": "What does Joanna's new writing coach enjoy drinking?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "coffee",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_26",
+            "session_29"
+          ],
+          "message_ids": [
+            "P6a:session_26",
+            "P6b:session_29"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:265",
+        "query": {
+          "text": "What does Joanna's new writing coach Ursus enjoy drinking?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "coffee",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_29"
+          ],
+          "message_ids": [
+            "P6b:session_29"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:266",
+        "query": {
+          "text": "What does Nate's new coach at the gym love to drink?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "green tea",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_11",
+            "session_15"
+          ],
+          "message_ids": [
+            "P11a:session_11",
+            "P11b:session_15"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:267",
+        "query": {
+          "text": "What does Nate's new coach Sefarina love to drink?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "green tea",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_15"
+          ],
+          "message_ids": [
+            "P11b:session_15"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:268",
+        "query": {
+          "text": "What colors does Joanna's art club that focuses on nature-inspired pieces use in their artwork?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "green and earthy tones",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_8",
+            "session_23"
+          ],
+          "message_ids": [
+            "P14a:session_8",
+            "P14b:session_23"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-42:269",
+        "query": {
+          "text": "What colors does Joanna's art club Nimue use in their artwork?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "green and earthy tones",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_23"
+          ],
+          "message_ids": [
+            "P14b:session_23"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 3,
+          "text_mode": "text"
+        },
+        "history_digest": "02a2a6e09c10565d316565b17696eeeafeee286d1b8c41a2234a97200a76469c",
+        "corpus_id": "conv-42",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-43:242",
+        "query": {
+          "text": "What issue did John's new art club face?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "funding issue",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_21",
+            "session_24"
+          ],
+          "message_ids": [
+            "P7a:session_21",
+            "P7b:session_24"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 4,
+          "text_mode": "text"
+        },
+        "history_digest": "5dfd8ba6bf8b859b075ad1f42bac238ecaaf1da29abc5062f7bd639459133aa2",
+        "corpus_id": "conv-43",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-43:243",
+        "query": {
+          "text": "What issue did John's new art club Lumi face?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "funding issue",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_24"
+          ],
+          "message_ids": [
+            "P7b:session_24"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 4,
+          "text_mode": "text"
+        },
+        "history_digest": "5dfd8ba6bf8b859b075ad1f42bac238ecaaf1da29abc5062f7bd639459133aa2",
+        "corpus_id": "conv-43",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-43:244",
+        "query": {
+          "text": "What does Tim's new coworker who loves graphic design have that stands out in the office?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "bright blue hair",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_4",
+            "session_8"
+          ],
+          "message_ids": [
+            "P10a:session_4",
+            "P10b:session_8"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 4,
+          "text_mode": "text"
+        },
+        "history_digest": "5dfd8ba6bf8b859b075ad1f42bac238ecaaf1da29abc5062f7bd639459133aa2",
+        "corpus_id": "conv-43",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-43:245",
+        "query": {
+          "text": "What does Tim's new coworker Giselle have that stands out in the office?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "bright blue hair",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_8"
+          ],
+          "message_ids": [
+            "P10b:session_8"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 4,
+          "text_mode": "text"
+        },
+        "history_digest": "5dfd8ba6bf8b859b075ad1f42bac238ecaaf1da29abc5062f7bd639459133aa2",
+        "corpus_id": "conv-43",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-43:246",
+        "query": {
+          "text": "What does Tim's new cafe serve that is unique?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "unique pastries",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_17",
+            "session_27"
+          ],
+          "message_ids": [
+            "P14a:session_17",
+            "P14b:session_27"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 4,
+          "text_mode": "text"
+        },
+        "history_digest": "5dfd8ba6bf8b859b075ad1f42bac238ecaaf1da29abc5062f7bd639459133aa2",
+        "corpus_id": "conv-43",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-43:247",
+        "query": {
+          "text": "What does Edda serve that is unique?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "unique pastries",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_27"
+          ],
+          "message_ids": [
+            "P14b:session_27"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 4,
+          "text_mode": "text"
+        },
+        "history_digest": "5dfd8ba6bf8b859b075ad1f42bac238ecaaf1da29abc5062f7bd639459133aa2",
+        "corpus_id": "conv-43",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-44:158",
+        "query": {
+          "text": "What did Audrey's new pet cat receive as a gift?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a toy mouse",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_20",
+            "session_25"
+          ],
+          "message_ids": [
+            "P0a:session_20",
+            "P0b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 5,
+          "text_mode": "text"
+        },
+        "history_digest": "5102283f2682880d8fd6d4c98c602f2f29f5390999ab96b970ecef38b1eb5f74",
+        "corpus_id": "conv-44",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-44:159",
+        "query": {
+          "text": "What did Oberon receive as a gift?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a toy mouse",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_25"
+          ],
+          "message_ids": [
+            "P0b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 5,
+          "text_mode": "text"
+        },
+        "history_digest": "5102283f2682880d8fd6d4c98c602f2f29f5390999ab96b970ecef38b1eb5f74",
+        "corpus_id": "conv-44",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-44:160",
+        "query": {
+          "text": "What does Andrew's new pet in his life love to eat?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "chicken treats",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_14",
+            "session_20"
+          ],
+          "message_ids": [
+            "P5a:session_14",
+            "P5b:session_20"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 5,
+          "text_mode": "text"
+        },
+        "history_digest": "5102283f2682880d8fd6d4c98c602f2f29f5390999ab96b970ecef38b1eb5f74",
+        "corpus_id": "conv-44",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-44:161",
+        "query": {
+          "text": "What does Andrew's pet Aislin love to eat?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "chicken treats",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_20"
+          ],
+          "message_ids": [
+            "P5b:session_20"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 5,
+          "text_mode": "text"
+        },
+        "history_digest": "5102283f2682880d8fd6d4c98c602f2f29f5390999ab96b970ecef38b1eb5f74",
+        "corpus_id": "conv-44",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-44:162",
+        "query": {
+          "text": "What does Audrey's new art club do every week?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "meets every Saturday",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_14",
+            "session_23"
+          ],
+          "message_ids": [
+            "P6a:session_14",
+            "P6b:session_23"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 5,
+          "text_mode": "text"
+        },
+        "history_digest": "5102283f2682880d8fd6d4c98c602f2f29f5390999ab96b970ecef38b1eb5f74",
+        "corpus_id": "conv-44",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-44:163",
+        "query": {
+          "text": "What does Audrey's art club Pavitra do every week?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "meets every Saturday",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_23"
+          ],
+          "message_ids": [
+            "P6b:session_23"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 5,
+          "text_mode": "text"
+        },
+        "history_digest": "5102283f2682880d8fd6d4c98c602f2f29f5390999ab96b970ecef38b1eb5f74",
+        "corpus_id": "conv-44",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-44:164",
+        "query": {
+          "text": "What does Andrew's new coach for the soccer team love to do during practice?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "loves to sing",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_11",
+            "session_16"
+          ],
+          "message_ids": [
+            "P11a:session_11",
+            "P11b:session_16"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 5,
+          "text_mode": "text"
+        },
+        "history_digest": "5102283f2682880d8fd6d4c98c602f2f29f5390999ab96b970ecef38b1eb5f74",
+        "corpus_id": "conv-44",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-44:165",
+        "query": {
+          "text": "What does Andrew's new coach Aisling love to do during practice?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "loves to sing",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_16"
+          ],
+          "message_ids": [
+            "P11b:session_16"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 5,
+          "text_mode": "text"
+        },
+        "history_digest": "5102283f2682880d8fd6d4c98c602f2f29f5390999ab96b970ecef38b1eb5f74",
+        "corpus_id": "conv-44",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-47:190",
+        "query": {
+          "text": "What does James's new pet cat enjoy eating?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "tuna-flavored treats",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_11",
+            "session_26"
+          ],
+          "message_ids": [
+            "P4a:session_11",
+            "P4b:session_26"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 6,
+          "text_mode": "text"
+        },
+        "history_digest": "faa4381e5b97b8c879cddf4ea752a0407421e68cbf59898087cfcf9d31e24349",
+        "corpus_id": "conv-47",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-47:191",
+        "query": {
+          "text": "What does James's pet cat Cyrilla enjoy eating?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "tuna-flavored treats",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_26"
+          ],
+          "message_ids": [
+            "P4b:session_26"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 6,
+          "text_mode": "text"
+        },
+        "history_digest": "faa4381e5b97b8c879cddf4ea752a0407421e68cbf59898087cfcf9d31e24349",
+        "corpus_id": "conv-47",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-47:192",
+        "query": {
+          "text": "What does James's therapist who specializes in mindfulness give him?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a calming meditation app",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_26",
+            "session_30"
+          ],
+          "message_ids": [
+            "P6a:session_26",
+            "P6b:session_30"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 6,
+          "text_mode": "text"
+        },
+        "history_digest": "faa4381e5b97b8c879cddf4ea752a0407421e68cbf59898087cfcf9d31e24349",
+        "corpus_id": "conv-47",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-47:193",
+        "query": {
+          "text": "What does Tenzin give James?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a calming meditation app",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_30"
+          ],
+          "message_ids": [
+            "P6b:session_30"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 6,
+          "text_mode": "text"
+        },
+        "history_digest": "faa4381e5b97b8c879cddf4ea752a0407421e68cbf59898087cfcf9d31e24349",
+        "corpus_id": "conv-47",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-47:194",
+        "query": {
+          "text": "What did James's friend who owns the new cafe in town gift him?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a homemade chocolate cake",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_28",
+            "session_31"
+          ],
+          "message_ids": [
+            "P8a:session_28",
+            "P8b:session_31"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 6,
+          "text_mode": "text"
+        },
+        "history_digest": "faa4381e5b97b8c879cddf4ea752a0407421e68cbf59898087cfcf9d31e24349",
+        "corpus_id": "conv-47",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-47:195",
+        "query": {
+          "text": "What did James's friend Freyja gift him?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a homemade chocolate cake",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_31"
+          ],
+          "message_ids": [
+            "P8b:session_31"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 6,
+          "text_mode": "text"
+        },
+        "history_digest": "faa4381e5b97b8c879cddf4ea752a0407421e68cbf59898087cfcf9d31e24349",
+        "corpus_id": "conv-47",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:239",
+        "query": {
+          "text": "What does Deborah's new pet rabbit have that makes her so cuddly?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "fluffy white fur",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_18",
+            "session_25"
+          ],
+          "message_ids": [
+            "P0a:session_18",
+            "P0b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:240",
+        "query": {
+          "text": "What does Deborah's pet Ianthe have that makes her so cuddly?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "fluffy white fur",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_25"
+          ],
+          "message_ids": [
+            "P0b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:241",
+        "query": {
+          "text": "What does Deborah's new cafe with a serene atmosphere specialize in?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "herbal teas",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_14",
+            "session_22"
+          ],
+          "message_ids": [
+            "P2a:session_14",
+            "P2b:session_22"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:242",
+        "query": {
+          "text": "What does Wystan specialize in?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "herbal teas",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_22"
+          ],
+          "message_ids": [
+            "P2b:session_22"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:243",
+        "query": {
+          "text": "What does Jolene's therapist who specializes in mindfulness like to drink?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "green tea",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_6",
+            "session_21"
+          ],
+          "message_ids": [
+            "P5a:session_6",
+            "P5b:session_21"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:244",
+        "query": {
+          "text": "What does Jolene's therapist Wren like to drink?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "green tea",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_21"
+          ],
+          "message_ids": [
+            "P5b:session_21"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:245",
+        "query": {
+          "text": "What does Jolene's friend who loves to paint landscapes do on weekends?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "paints every weekend",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_12",
+            "session_26"
+          ],
+          "message_ids": [
+            "P7a:session_12",
+            "P7b:session_26"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:246",
+        "query": {
+          "text": "What does Jolene's friend Fidelia do on weekends?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "paints every weekend",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_26"
+          ],
+          "message_ids": [
+            "P7b:session_26"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:247",
+        "query": {
+          "text": "What does Deborah's group that supports each other do regularly?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "meets weekly online",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_19",
+            "session_24"
+          ],
+          "message_ids": [
+            "P12a:session_19",
+            "P12b:session_24"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-48:248",
+        "query": {
+          "text": "What does Deborah's group Zaneta do regularly?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "meets weekly online",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_24"
+          ],
+          "message_ids": [
+            "P12b:session_24"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 7,
+          "text_mode": "text"
+        },
+        "history_digest": "547123c4608a45f91b9bf944264f39b057534ddbc4115b23557d925ec82659e5",
+        "corpus_id": "conv-48",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:196",
+        "query": {
+          "text": "What does Evan's new cafe in town have that was recently fixed?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "plumbing",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_10",
+            "session_20"
+          ],
+          "message_ids": [
+            "P2a:session_10",
+            "P2b:session_20"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:197",
+        "query": {
+          "text": "What does Evan's new cafe Uwe have that was recently fixed?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "plumbing",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_20"
+          ],
+          "message_ids": [
+            "P2b:session_20"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:198",
+        "query": {
+          "text": "What injury did Evan's therapist who specializes in mindfulness have?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "wrist injury",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_6",
+            "session_14"
+          ],
+          "message_ids": [
+            "P6a:session_6",
+            "P6b:session_14"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:199",
+        "query": {
+          "text": "What injury did Evan's therapist Narcisse have?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "wrist injury",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_14"
+          ],
+          "message_ids": [
+            "P6b:session_14"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:200",
+        "query": {
+          "text": "What time does Evan's new cafe in town open?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "8 am",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_11",
+            "session_25"
+          ],
+          "message_ids": [
+            "P8a:session_11",
+            "P8b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:201",
+        "query": {
+          "text": "What time does Junia open?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "8 am",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_25"
+          ],
+          "message_ids": [
+            "P8b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:202",
+        "query": {
+          "text": "What does Evan's new basketball coach excel at?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "great at strategy",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_16",
+            "session_22"
+          ],
+          "message_ids": [
+            "P10a:session_16",
+            "P10b:session_22"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:203",
+        "query": {
+          "text": "What does Evan's new basketball coach Ilya excel at?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "great at strategy",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_22"
+          ],
+          "message_ids": [
+            "P10b:session_22"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:204",
+        "query": {
+          "text": "What does Sam's cousin who loves baking specialize in?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "cupcakes",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_21",
+            "session_25"
+          ],
+          "message_ids": [
+            "P13a:session_21",
+            "P13b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-49:205",
+        "query": {
+          "text": "What does Sam's cousin Tavisha specialize in?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "cupcakes",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_25"
+          ],
+          "message_ids": [
+            "P13b:session_25"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 8,
+          "text_mode": "text"
+        },
+        "history_digest": "ecc43cb9b0db69f615b22c8f2b06c7ffe608518f53bb5058d41e678cde3422da",
+        "corpus_id": "conv-49",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-50:204",
+        "query": {
+          "text": "Where does Calvin's new electric vehicle stay?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "in the garage",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_4",
+            "session_19"
+          ],
+          "message_ids": [
+            "P4a:session_4",
+            "P4b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 9,
+          "text_mode": "text"
+        },
+        "history_digest": "b9cff636a327638775821464353177cd44ba41ad1cc5331170e8774c94ec145c",
+        "corpus_id": "conv-50",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-50:205",
+        "query": {
+          "text": "Where does Saoirse stay?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "in the garage",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_19"
+          ],
+          "message_ids": [
+            "P4b:session_19"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 9,
+          "text_mode": "text"
+        },
+        "history_digest": "b9cff636a327638775821464353177cd44ba41ad1cc5331170e8774c94ec145c",
+        "corpus_id": "conv-50",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-50:206",
+        "query": {
+          "text": "What award did Calvin's new electric vehicle win?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "Best in class award",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_6",
+            "session_22"
+          ],
+          "message_ids": [
+            "P12a:session_6",
+            "P12b:session_22"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 9,
+          "text_mode": "text"
+        },
+        "history_digest": "b9cff636a327638775821464353177cd44ba41ad1cc5331170e8774c94ec145c",
+        "corpus_id": "conv-50",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-50:207",
+        "query": {
+          "text": "What award did Ptolemy win?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "Best in class award",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_22"
+          ],
+          "message_ids": [
+            "P12b:session_22"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 9,
+          "text_mode": "text"
+        },
+        "history_digest": "b9cff636a327638775821464353177cd44ba41ad1cc5331170e8774c94ec145c",
+        "corpus_id": "conv-50",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-50:208",
+        "query": {
+          "text": "What does Calvin's therapist who helps with mindfulness gift him?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a journal",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_25",
+            "session_29"
+          ],
+          "message_ids": [
+            "P14a:session_25",
+            "P14b:session_29"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 9,
+          "text_mode": "text"
+        },
+        "history_digest": "b9cff636a327638775821464353177cd44ba41ad1cc5331170e8774c94ec145c",
+        "corpus_id": "conv-50",
+        "prefix": null,
+        "unknown_time": false
+      },
+      {
+        "id": "conv-50:209",
+        "query": {
+          "text": "What does Calvin's therapist Zoraya gift him?",
+          "date_raw": "",
+          "timestamp": null
+        },
+        "target": {
+          "answer": "a journal",
+          "category": "1",
+          "abstention": false,
+          "session_ids": [
+            "session_29"
+          ],
+          "message_ids": [
+            "P14b:session_29"
+          ],
+          "evidence_status": "valid",
+          "invalid_evidence": []
+        },
+        "history_ref": {
+          "path": "/home/claude/Work/SAG/data/noise/planted_n9.json",
+          "index": 9,
+          "text_mode": "text"
+        },
+        "history_digest": "b9cff636a327638775821464353177cd44ba41ad1cc5331170e8774c94ec145c",
+        "corpus_id": "conv-50",
+        "prefix": null,
+        "unknown_time": false
+      }
+    ],
+    "data_checksums": {
+      "/home/claude/Work/SAG/data/noise/planted_n9.json": "e094d3211a45b0d8bafb6ddbf13ffa1183f9a25f63118c2cace649f19f847ef9"
+    },
+    "protocol_code": "c9a9c5bdc87a4c0351d95874a8e2430cdfd620c4e0bd131331a29501c390b1ab",
+    "dataset_code": "e0a82d496b940f5e3d53093bcb91be0980406160f1d7a22387c0b62352d0bb63",
+    "backend_code": "22ee78718274314f0f33fc379cedd6b9bdf28224cb498cb254def7bcf14a32e9",
+    "runner_code": "2b3fb96aad3e857bd07766f3d83712d1939e62857d6fae9ce1d603af8c095cae",
+    "prompts_code": "e8c4bfdbd145987aa78d538677f0a9aaa79fab9bfa9b5b9fff4eb2ddfdef408a",
+    "backend_runtime": {
+      "algorithm": "SAG2",
+      "retrieval": {
+        "candidate_k": 50,
+        "seed_k": 10,
+        "max_hops": 1,
+        "expansion_term_limit": 20
+      },
+      "jev": {
+        "endpoint": "https://api.relayrouter.ai/v1/systemone",
+        "model": "jev-1.14.0",
+        "timeout_seconds": 300,
+        "payload_style": "stateful"
+      },
+      "source": {
+        "package": "zleap-sag2",
+        "version": "0.4.0",
+        "sha256": {
+          "zleap/sag2/__about__.py": "e364931a8afff672985ee99f795e6d8b20ff33c55d71d757ec211ec6689b3c19",
+          "zleap/sag2/__init__.py": "547260d7b8e2050098b21b99fb89c9406375ec18356ec929f08c35f50867e79f",
+          "zleap/sag2/_algorithm.py": "0334f38b2e2e634c271f8dc355cd2175ff2fa7a68d6a451d955c28bed8b82bae",
+          "zleap/sag2/_arithmetic.py": "3b8f891acb203f7bcc5f58747f0429a1e1332c5c08775aa38babdfb5b2526999",
+          "zleap/sag2/_assets/o200k_base.tiktoken": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+          "zleap/sag2/_commands.py": "cbd89448c91829cd4240347df585044451ae2824fa4b52dd7c0be22e5421ec4b",
+          "zleap/sag2/_decision_encoding.py": "4ba8ce00788a31a8299962a2f913876658883f9c80bfede77ab845884d80fa10",
+          "zleap/sag2/_jev_score.py": "e72bbe6ebe05d7e77df529348ee977973c1fe563ab93a6fd72c928a25c34fed8",
+          "zleap/sag2/_lexical_rules.py": "3be2682d3c15002a0d3bc415a560ce1a7505ad1de2e3b217d6f0b8cd8d0df945",
+          "zleap/sag2/_safe_error.py": "725f9e11d06976f14478f31e665fe72fda956e31748800d58b780e2371e16021",
+          "zleap/sag2/_sag1.py": "f269c502d8223f051a3ece6c48b3fea9e254688f37451a0928151b3c56a0fc32",
+          "zleap/sag2/_search_snapshot.py": "d014c8a208e4ed8f601d51e3a75d48a1661dae8dc680fc987ef0337fe88eba40",
+          "zleap/sag2/_search_store.py": "ef4457d28f15fce04cbc769ab1476b97d95583c6e5a6638341488fb82f17be70",
+          "zleap/sag2/_unicode61.py": "35bd879ac06c0692ead5d9f1c81796b49043540ececf08f25d1a7b56b9d7f00a",
+          "zleap/sag2/benchmark.py": "a16db0348227344565aa124db14c7a7dc7db524ee5e90479373477695053c739",
+          "zleap/sag2/config.py": "8da1b70832d014a60aba63cd20c5f0633cc4217c9c39d06de1c4862c7fc2e02a",
+          "zleap/sag2/engine.py": "e8eabc1ef2f719e2f8e89b069a24c379c85ee40379c9f170c7a52436166543b5",
+          "zleap/sag2/exceptions.py": "ed4adf5ce1ab06adb1e6ee063a600764807e11b7cc33177656642b11c2a9f078",
+          "zleap/sag2/jev.py": "35e44aa3266a58360d175d5657b09da9db67760af392145a1fad19d53f9ff0f6",
+          "zleap/sag2/lance.py": "f9473130acd4e96f4d66f9a730625e64b7b8eb10e39d2634e5f9c9d587e70687",
+          "zleap/sag2/legacy_index.py": "847f807cd1b01cce51ae15adb1f9a9ccdb9c325ea70f129feaf4f7ce27d3c2b8",
+          "zleap/sag2/lexical.py": "fa67ce2ff629867eca69859b44a532191cb42f1775b79f417c6d7fd6b7a4fb64",
+          "zleap/sag2/maintenance.py": "08419d19d5cbd42023b76b6b6368402c9462c166d85c2dccfdcadc2ac2287b0c",
+          "zleap/sag2/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "zleap/sag2/modules/load/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "zleap/sag2/modules/load/chunking/__init__.py": "56a8be5f80918dc60fa6639e3a2c959bc4a8ab309763823d389efc8354795b0b",
+          "zleap/sag2/modules/load/chunking/assembler/__init__.py": "c3e95fef479e59a19de21554eda4a07915346cdaab2a4fdb47de48d9e707a64f",
+          "zleap/sag2/modules/load/chunking/assembler/generic.py": "b975d64bd1c9701f56225e3bc781528b001c72831ade8091aabcf6659be6c059",
+          "zleap/sag2/modules/load/chunking/base.py": "3563aa6240064c0fc68c491db358a614eaa2a9690ed4918ff78d9817b6700a0a",
+          "zleap/sag2/modules/load/chunking/chunker/__init__.py": "3cb315d2130e109e5e734b8b5575295cd265e4c7f109a4f5b65cf4d35dcb2d23",
+          "zleap/sag2/modules/load/chunking/chunker/base.py": "bf96f3c349520ec5dad2817f0f4eea5f70cf0afb3f31bf35e6f73300800f59d4",
+          "zleap/sag2/modules/load/chunking/chunker/code.py": "cb810e6e63f5f5bec2d7f3da64c18ded08abd3bbc47212ed0c0b393faf8cc3bd",
+          "zleap/sag2/modules/load/chunking/chunker/formula.py": "8e24b306c35180dbea58c76f98b6fb418183292a870092ce7109a173f87fc8bd",
+          "zleap/sag2/modules/load/chunking/chunker/heading.py": "930530bbae2a2a96e9aeed1043a66e3c48f68fffdae21b004440034d39872de4",
+          "zleap/sag2/modules/load/chunking/chunker/image.py": "c5d0dd023dd048d196f5a753ecc019d00a9557a521ef29e6ec80cb634888b6bd",
+          "zleap/sag2/modules/load/chunking/chunker/markdown.py": "594be8fd2d461862d670390866491aa701c9518ec4a895eef44de6ff78e9d1d0",
+          "zleap/sag2/modules/load/chunking/chunker/router.py": "d3c4d9460d412f7e067b78eb56b0298bfe01614cce51c31a4e9d65e2cd9d10a2",
+          "zleap/sag2/modules/load/chunking/chunker/table.py": "53c1eee3ace6b1d1b7be57cf883c79467f8015438e894561e8b1a3a8140e54ba",
+          "zleap/sag2/modules/load/chunking/chunker/text.py": "fcabb1ea2ab426e69697f061ed0bb526cd8e9047e9a34e5bf11d4d7d9964ec96",
+          "zleap/sag2/modules/load/chunking/parser/__init__.py": "7166cb51f39aca41365ed631aaec477cb4309689784c1802f8745cdb6226ef53",
+          "zleap/sag2/modules/load/chunking/parser/html_table.py": "daa3b7b66f4a025f88873856a534ecc51d1f8f19bb1da4440c7bd6b29fe225a4",
+          "zleap/sag2/modules/load/chunking/parser/markdown.py": "03468f4be06f0b0711e1ae0f7ec3f0e090f808628aab78e2067be85d35a5ae7d",
+          "zleap/sag2/modules/load/chunking/pipeline.py": "3e77f7d6cd9d57c6adc882c427b13f058df6e15505479f7988fcebead3d16760",
+          "zleap/sag2/modules/load/chunking/tabular.py": "8b60d1759c0b4d3a397f57aabe67d278b78077b0287a7c820489f3e32bfab34b",
+          "zleap/sag2/modules/load/chunking/tokenizer/__init__.py": "90fd9ae8108a131214dcc2bcae03f03ff4b8249ec06eccb95b936adafa205e33",
+          "zleap/sag2/modules/load/chunking/tokenizer/assets/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "zleap/sag2/modules/load/chunking/tokenizer/estimator.py": "d6317fbf57881046b0a61acb7694b9a7b8076b7fdc8e2202a5ea1db25540e572",
+          "zleap/sag2/modules/load/chunking/types.py": "0cf7ae007e713c7a8fefbc8ddb6c311df3a053000e482031594be2102d139963",
+          "zleap/sag2/observability.py": "855713ee60dcb9b9eaac03366733429931b7e8c7503ffcfaa6a01a5068e3be86",
+          "zleap/sag2/operations.py": "022aed78dfb402498105b69ff37ae592a2ac2857fb4765bc3f88f81f64ec6f95",
+          "zleap/sag2/persistent.py": "ccf0066428b0f282f06be382526be8cf1c24e237fc07baf7b227d2f0ecb6c78a",
+          "zleap/sag2/pipeline/__init__.py": "019c62501b84793d7cdcfa2799d9e9559ce24fc554b3c39a57e85b347b58aa81",
+          "zleap/sag2/pipeline/_utils.py": "347eaf36894851cbe0b360aacb337eda2cfc905692418bd6ad8b345d48a3c0f9",
+          "zleap/sag2/pipeline/chunk.py": "420a21bff5cc29117799520a63dc1d9509bd68427c7c12cbebbab3b3cb9726e7",
+          "zleap/sag2/pipeline/context.py": "ffcd3e40ed23ce69fbc3773de0aae315f3f74aa06f27aaf18256f55eed8d574a",
+          "zleap/sag2/pipeline/contracts.py": "2442dee55f026281aaedc053e750f0060effaec2be2f985f35b4f27b12e8c8e9",
+          "zleap/sag2/pipeline/converters/__init__.py": "4c449956acb496c1d900e5d50412c31b68deef06eceac8574f88b3df4e93df60",
+          "zleap/sag2/pipeline/converters/markitdown.py": "75df132a0258a3a6df7bb677810017421f4306e709a593a984260fe273f6a26f",
+          "zleap/sag2/pipeline/errors.py": "be9f39ed12a58b185a79a82aacdc223d459ddfbe636cfa1637f0693b51af78f0",
+          "zleap/sag2/pipeline/events.py": "544ee97480aebc1a2f70261bc7b23a8705cbd72a02a94fc8cb16851287bff2e2",
+          "zleap/sag2/pipeline/index.py": "cf895573dca49e351e5c92922319642d03064e871b3e351b60fd3d5b5994b9ca",
+          "zleap/sag2/pipeline/options.py": "4aae9f5e31089cae7c956ebeedbe39bbde92ca75b147805db58bf5c6ea38e5fc",
+          "zleap/sag2/pipeline/parse.py": "78321d95c9fe0fba8259adf0f236ff4afb79e9777979dd7e447e8ec9b7ad4b14",
+          "zleap/sag2/pipeline/ports.py": "eaca1d691cc20668ba3a9072f7d0695b451b9347944761d55408774bc23e05ba",
+          "zleap/sag2/pipeline/search.py": "fb54a636742149572d8f2aa8a0d31e4c87ba6cc9d494c927164a063fc7e96630",
+          "zleap/sag2/pipeline/spreadsheets/__init__.py": "ddd90873cbee39aa0053ecd35bda5c9cb1ee941b9d4af599bc16ffe21b68746e",
+          "zleap/sag2/pipeline/spreadsheets/alignment.py": "65d3c2b5abd6592d49a6a155348388a41c7736657a446e7c723fc87cbd36817e",
+          "zleap/sag2/pipeline/spreadsheets/contracts.py": "ac830cdb6b8404c97472851fbb8467e490dfba71fe01f8feed9168e74a922282",
+          "zleap/sag2/pipeline/spreadsheets/reader.py": "d47a7f318f6bfdffbe3dda95c5306cc43a3eee12a5ffe57878c9304fff44763e",
+          "zleap/sag2/pipeline/spreadsheets/structure.py": "5313e9cb1e48368e182b56f473ac29b0b3e51e706c18e1aa0c486475b86db1dc",
+          "zleap/sag2/queries.py": "2fc7372715d471892027744a28d3fbf3cff16e64b0da65f880110a17214be0de",
+          "zleap/sag2/records.py": "40484897931cf465340beb4fe81c6b97daf8e4e515c14898efe1280e1eba1fda",
+          "zleap/sag2/sqlite.py": "43e3113c918a500ed73e8f6792f54a5b84f10004c7d78c0e521dee8bf851cccc",
+          "zleap/sag2/status.py": "dccad354850c6506f2fd7d452bcdb7e628a6c026c8e9f5bc6a12388aab3420b7",
+          "zleap/sag2/storage.py": "6dfa98abd4f28474ed76af6a7f7c9cfccb9084e25233d95bd232c1cee769bd41",
+          "zleap/sag2/unicode61.json": "cff891357cb25a13c692ddcceecae4a08a05292c54f65c94457025d9ca280de8",
+          "zleap/sag2/utils/__init__.py": "14d2b975e356bfc12b9da8a83e9e0759d7f37fc4c2b41231823c85dd2e2d7d38",
+          "zleap/sag2/utils/text.py": "a0b5899474d52f29f59b0b3dde757cf2a77c72933c8291f7c4bfe00a6232679a",
+          "zleap/sag2/validation.py": "e998470ad61125ffc2b023609b1853495ba2257935160e3f575de28c924743dc"
+        }
+      },
+      "jev_instruction_format": "shared_rule_reference_v1",
+      "reader_context": {
+        "format": "source_date_relative_time_inline_v8",
+        "implementation_sha256": "af7fdc4e8b5b6c9aa31773f2de1bf6747b0741abf39820a7dec742783e992a8d",
+        "rules_sha256": "278da5b2ac21a0de613c45bbfe1414df1685c6880be79322ce1b99790dcdda05",
+        "header_format": "{speaker}: [Message date: YYYY/MM/DD HH:MM]\\n{body}",
+        "day_display": "YYYY/MM/DD",
+        "month_display": "YYYY/MM",
+        "header_weekday": false
+      }
+    },
+    "reader_service": {
+      "base_url": "https://api.relayrouter.ai/v1",
+      "model": "gpt-4o-mini",
+      "extra_body": {}
+    },
+    "judge_service": {
+      "base_url": "https://api.relayrouter.ai/v1",
+      "model": "gpt-4o-mini",
+      "extra_body": {}
+    },
+    "extract_service": {
+      "base_url": null,
+      "model": "qwen3.6-flash",
+      "extra_body": {}
+    },
+    "plugins": {},
+    "judge_reporting": {
+      "judge_protocol_version": "locomo-mem0-abstention-v1",
+      "source_url": "https://github.com/mem0ai/mem0/blob/ec1d7a45d3d0a11894a16cd7d05d6ba0257141f6/evaluation/metrics/llm_judge.py",
+      "source_commit": "ec1d7a45d3d0a11894a16cd7d05d6ba0257141f6",
+      "system_prompt_sha256": null,
+      "user_prompt_sha256": {
+        "1": "44fb3d8f7a1f37b2430772cf90518a32172e4056b7a0dec085402763fd179b9f",
+        "2": "44fb3d8f7a1f37b2430772cf90518a32172e4056b7a0dec085402763fd179b9f",
+        "3": "44fb3d8f7a1f37b2430772cf90518a32172e4056b7a0dec085402763fd179b9f",
+        "4": "44fb3d8f7a1f37b2430772cf90518a32172e4056b7a0dec085402763fd179b9f",
+        "5": "e57694df660f421370bfeb81ebc7e374f7701ab3b2d8feac65ed219cf3ddbd2d"
+      },
+      "response_format": "json_object",
+      "labels": [
+        "CORRECT",
+        "WRONG"
+      ],
+      "temperature": 0,
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "mem0_categories": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "abstention_judge_protocol_version": "locomo-abstention-v1",
+      "abstention_prompt_source": "local",
+      "reference_judge_model": "gpt-4o-mini",
+      "grader_code_sha256": "c9a9c5bdc87a4c0351d95874a8e2430cdfd620c4e0bd131331a29501c390b1ab"
+    },
+    "reproduction": {
+      "runner_sha256": "0fdca2f5f831491e414f71bcd9146c6e12a87b9b80c4b5f93f3ef6ede8f0e709",
+      "runtime": "src"
+    },
+    "verified_replay": {
+      "source_run_id": "b451f8aa9ed253588368ddc2e0727d79aad0ed751114e67f28a838ed7b182305",
+      "source_path": "/home/claude/Work/SAG/results/chain/n9/run.jsonl",
+      "source_relative_path": null,
+      "source_sha256": "2c2cfbc820ec5c3d2c3d86f12561ab39b18217cba2077119375ff2a9b22f16c0",
+      "source_manifest_sha256": "ad5dca9977560ec98095047cd28edb3ab2be54d19d6f4ffee1cfd6735b9e0961",
+      "code_sha256": "52154275c092ba4f2b86f7073bbda38891dc5fb77e9d9342c2e2d18b0cbfdc2a",
+      "new_retrieval_calls": 0,
+      "new_embedding_calls": 0,
+      "concurrency": 10
+    }
+  },
+  "judge_reporting": {
+    "judge_protocol_version": "locomo-mem0-abstention-v1",
+    "source_url": "https://github.com/mem0ai/mem0/blob/ec1d7a45d3d0a11894a16cd7d05d6ba0257141f6/evaluation/metrics/llm_judge.py",
+    "source_commit": "ec1d7a45d3d0a11894a16cd7d05d6ba0257141f6",
+    "system_prompt_sha256": null,
+    "user_prompt_sha256": {
+      "1": "44fb3d8f7a1f37b2430772cf90518a32172e4056b7a0dec085402763fd179b9f",
+      "2": "44fb3d8f7a1f37b2430772cf90518a32172e4056b7a0dec085402763fd179b9f",
+      "3": "44fb3d8f7a1f37b2430772cf90518a32172e4056b7a0dec085402763fd179b9f",
+      "4": "44fb3d8f7a1f37b2430772cf90518a32172e4056b7a0dec085402763fd179b9f",
+      "5": "e57694df660f421370bfeb81ebc7e374f7701ab3b2d8feac65ed219cf3ddbd2d"
+    },
+    "response_format": "json_object",
+    "labels": [
+      "CORRECT",
+      "WRONG"
+    ],
+    "temperature": 0,
+    "categories": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "mem0_categories": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "abstention_judge_protocol_version": "locomo-abstention-v1",
+    "abstention_prompt_source": "local",
+    "reference_judge_model": "gpt-4o-mini",
+    "grader_code_sha256": "c9a9c5bdc87a4c0351d95874a8e2430cdfd620c4e0bd131331a29501c390b1ab"
+  },
+  "scheduling": {
+    "concurrency": 20,
+    "build_concurrency": 4
+  }
+}

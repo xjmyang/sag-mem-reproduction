@@ -1,0 +1,1427 @@
+[
+ {
+  "session": "session_1",
+  "entities": [
+   {
+    "name": "LGBTQ support group",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline went to a LGBTQ support group yesterday and it was so powerful.",
+      "ids": [
+       "D1:3"
+      ]
+     },
+     {
+      "fact": "The support group has made Caroline feel accepted and given her courage to embrace herself.",
+      "ids": [
+       "D1:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Melanie's painting",
+    "aliases": [
+     "lake sunrise"
+    ],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Melanie painted that lake sunrise last year and it's special to her.",
+      "ids": [
+       "D1:14"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_2",
+  "entities": [
+   {
+    "name": "charity race for mental health",
+    "aliases": [
+     "the event"
+    ],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Melanie ran a charity race for mental health last Saturday.",
+      "ids": [
+       "D2:1"
+      ]
+     },
+     {
+      "fact": "The event was really thought-provoking.",
+      "ids": [
+       "D2:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "summer break",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Melanie's kids are excited about summer break.",
+      "ids": [
+       "D2:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "adoption agencies",
+    "aliases": [],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Caroline is researching adoption agencies.",
+      "ids": [
+       "D2:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LGBTQ+ adoption agency",
+    "aliases": [
+     "the agency"
+    ],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Caroline chose an agency because they help LGBTQ+ folks with adoption.",
+      "ids": [
+       "D2:12"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_3",
+  "entities": [
+   {
+    "name": "LGBTQ community",
+    "aliases": [],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Caroline encouraged students to get involved in the LGBTQ community.",
+      "ids": [
+       "D3:1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Caroline's friends",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Caroline has known her friends for 4 years since she moved from her home country.",
+      "ids": [
+       "D3:13"
+      ]
+     },
+     {
+      "fact": "Caroline's friends have been a source of love and help, especially after a tough breakup.",
+      "ids": [
+       "D3:13"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Melanie's husband",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Melanie has been married for 5 years.",
+      "ids": [
+       "D3:16"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Melanie's kids",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Melanie's kids keep her motivated.",
+      "ids": [
+       "D3:14"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Melanie's wedding day",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Melanie felt like it was just yesterday when she put on her wedding dress.",
+      "ids": [
+       "D3:16"
+      ]
+     },
+     {
+      "fact": "Caroline congratulated Melanie and mentioned they looked great on their wedding day.",
+      "ids": [
+       "D3:17"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_4",
+  "entities": [
+   {
+    "name": "Sweden",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Caroline's home country.",
+      "ids": [
+       "D4:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Caroline's grandma",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Gave Caroline the necklace when she was young.",
+      "ids": [
+       "D4:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "hand-painted bowl",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "A friend made it for Caroline's 18th birthday ten years ago.",
+      "ids": [
+       "D4:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LGBTQ+ counseling workshop",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline attended it last Friday and found it enlightening.",
+      "ids": [
+       "D4:13"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_5",
+  "entities": [
+   {
+    "name": "LGBTQ+ pride parade",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline attended an LGBTQ+ pride parade last week.",
+      "ids": [
+       "D5:1"
+      ]
+     },
+     {
+      "fact": "The parade made Caroline feel like she belonged and showed her how much the community has grown.",
+      "ids": [
+       "D5:1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pottery class",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Melanie signed up for a pottery class yesterday.",
+      "ids": [
+       "D5:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "piano",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Caroline is learning the piano.",
+      "ids": [
+       "D5:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "bowl",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Melanie made a bowl in her pottery class.",
+      "ids": [
+       "D5:8"
+      ]
+     },
+     {
+      "fact": "The bowl has a black and white design.",
+      "ids": [
+       "D5:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "transgender conference",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline is going to a transgender conference this month.",
+      "ids": [
+       "D5:13"
+      ]
+     },
+     {
+      "fact": "Caroline is excited to meet other people in the community and learn more about advocacy at the conference.",
+      "ids": [
+       "D5:13"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_6",
+  "entities": [
+   {
+    "name": "the museum",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Melanie took the kids to the museum.",
+      "ids": [
+       "D6:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "dinosaur exhibit",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "The kids were stoked for the dinosaur exhibit.",
+      "ids": [
+       "D6:6"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Charlotte's Web",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Melanie loved reading 'Charlotte's Web' as a kid.",
+      "ids": [
+       "D6:10"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "picnic",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline had a picnic last week.",
+      "ids": [
+       "D6:11"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the beach",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Melanie's family went camping at the beach.",
+      "ids": [
+       "D6:16"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_7",
+  "entities": [
+   {
+    "name": "LGBTQ conference",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline attended an LGBTQ conference two days ago.",
+      "ids": [
+       "D7:1"
+      ]
+     },
+     {
+      "fact": "The conference was a welcoming environment and helped Caroline feel accepted.",
+      "ids": [
+       "D7:1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Becoming Nicole",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Caroline loved 'Becoming Nicole' by Amy Ellis Nutt.",
+      "ids": [
+       "D7:11"
+      ]
+     },
+     {
+      "fact": "'Becoming Nicole' is an inspiring true story about a trans girl and her family.",
+      "ids": [
+       "D7:11"
+      ]
+     },
+     {
+      "fact": "The book made Caroline feel connected and gave her hope for her own path.",
+      "ids": [
+       "D7:11"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Luna",
+    "aliases": [],
+    "type": "pet",
+    "facts": [
+     {
+      "fact": "Melanie has a pet named Luna.",
+      "ids": [
+       "D7:18"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Oliver",
+    "aliases": [],
+    "type": "pet",
+    "facts": [
+     {
+      "fact": "Melanie has a pet named Oliver.",
+      "ids": [
+       "D7:18"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_8",
+  "entities": [
+   {
+    "name": "pottery workshop",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Melanie took her kids to a pottery workshop.",
+      "ids": [
+       "D8:2"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "council meeting for adoption",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline attended a council meeting for adoption.",
+      "ids": [
+       "D8:9"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "wedding",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Flowers were an important part of Melanie's wedding decor.",
+      "ids": [
+       "D8:12"
+      ]
+     },
+     {
+      "fact": "Melanie described her wedding day as full of love and joy.",
+      "ids": [
+       "D8:14"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pride parade",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline attended a pride parade a few weeks ago.",
+      "ids": [
+       "D8:17"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "forest",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Melanie went on a camping trip in the forest.",
+      "ids": [
+       "D8:32"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "mountains",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Melanie enjoys hiking in the mountains.",
+      "ids": [
+       "D8:34"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "flowers",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Flowers represent growth, beauty, and remind us to appreciate small moments.",
+      "ids": [
+       "D8:12"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "blue vase",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Caroline loves the blue vase in the picture.",
+      "ids": [
+       "D8:11"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_9",
+  "entities": [
+   {
+    "name": "LGBTQ youth mentorship program",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline joined a mentorship program for LGBTQ youth.",
+      "ids": [
+       "D9:2"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LGBT pride event",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline and her mentee attended the LGBT pride event last month.",
+      "ids": [
+       "D9:6"
+      ]
+     },
+     {
+      "fact": "The pride event was encouraging and filled with love and acceptance.",
+      "ids": [
+       "D9:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LGBTQ art show",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline is having an LGBTQ art show next month.",
+      "ids": [
+       "D9:12"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LGBTQ center",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Caroline visited an LGBTQ center which inspired her painting.",
+      "ids": [
+       "D9:16"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_10",
+  "entities": [
+   {
+    "name": "Connected LGBTQ Activists",
+    "aliases": [],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists'.",
+      "ids": [
+       "D10:3",
+       "D10:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pride parade",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Last weekend our city held a pride parade.",
+      "ids": [
+       "D10:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Perseid meteor shower",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Melanie remembers their camping trip last year when they saw the Perseid meteor shower.",
+      "ids": [
+       "D10:14"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_11",
+  "entities": [
+   {
+    "name": "Melanie's daughter",
+    "aliases": [
+     "Melanie's kids"
+    ],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Melanie celebrated her daughter's birthday.",
+      "ids": [
+       "D11:1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Matt Patterson",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Melanie attended a concert by Matt Patterson.",
+      "ids": [
+       "D11:3"
+      ]
+     },
+     {
+      "fact": "Melanie described Matt Patterson as talented with an amazing voice and songs.",
+      "ids": [
+       "D11:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pride parade",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline attended a pride parade last Friday.",
+      "ids": [
+       "D11:4"
+      ]
+     },
+     {
+      "fact": "Caroline described the pride parade as awesome with a lot of energy and love.",
+      "ids": [
+       "D11:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LGBTQ+ community",
+    "aliases": [],
+    "type": "org",
+    "facts": [
+     {
+      "fact": "Caroline uses her art to speak up for the LGBTQ+ community.",
+      "ids": [
+       "D11:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "'Embracing Identity'",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "'Embracing Identity' is a painting by Caroline about finding comfort and love in being yourself.",
+      "ids": [
+       "D11:12"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_12",
+  "entities": [
+   {
+    "name": "Pride fest",
+    "aliases": [
+     "Pride festival"
+    ],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline and Melanie had a blast at the Pride fest last year.",
+      "ids": [
+       "D12:15"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_13",
+  "entities": [
+   {
+    "name": "Oscar",
+    "aliases": [
+     "my guinea pig"
+    ],
+    "type": "pet",
+    "facts": [
+     {
+      "fact": "Oscar has been great.",
+      "ids": [
+       "D13:3"
+      ]
+     },
+     {
+      "fact": "Oscar's favorite food is parsley.",
+      "ids": [
+       "D13:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Bailey",
+    "aliases": [
+     "another cat"
+    ],
+    "type": "pet",
+    "facts": [
+     {
+      "fact": "Melanie got another cat named Bailey.",
+      "ids": [
+       "D13:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Oliver",
+    "aliases": [
+     "my cat"
+    ],
+    "type": "pet",
+    "facts": [
+     {
+      "fact": "Oliver hid his bone in Melanie's slipper.",
+      "ids": [
+       "D13:6"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "horse",
+    "aliases": [
+     "horse I fed"
+    ],
+    "type": "animal",
+    "facts": [
+     {
+      "fact": "Melanie fed a horse a carrot.",
+      "ids": [
+       "D13:6"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "horse painting",
+    "aliases": [
+     "painting I did recently"
+    ],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Melanie did a horse painting recently.",
+      "ids": [
+       "D13:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LGBTQ rights",
+    "aliases": [
+     "promoting LGBTQ rights"
+    ],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline promotes LGBTQ rights.",
+      "ids": [
+       "D13:15"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_14",
+  "entities": [
+   {
+    "name": "pottery class",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Melanie made a plate in pottery class yesterday.",
+      "ids": [
+       "D14:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the beach",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Caroline visited the beach last week.",
+      "ids": [
+       "D14:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "homeless shelter",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Melanie spent the day volunteering at a homeless shelter.",
+      "ids": [
+       "D14:10"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "rainbow flag mural",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "The rainbow flag mural is important to Caroline as it reflects the courage and strength of the trans community.",
+      "ids": [
+       "D14:15"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "stained glass window",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Caroline made a stained glass window for a local church.",
+      "ids": [
+       "D14:19"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "rainbow sidewalk",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Caroline came across a cool rainbow sidewalk for Pride Month.",
+      "ids": [
+       "D14:23"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LGBTQ art show",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline is putting together an LGBTQ art show next month.",
+      "ids": [
+       "D14:33"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_15",
+  "entities": [
+   {
+    "name": "LGBTQ+ youth center",
+    "aliases": [],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Caroline volunteered at the LGBTQ+ youth center.",
+      "ids": [
+       "D15:3",
+       "D15:9"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Summer Sounds",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Summer Sounds is the name of the band that Melanie saw perform.",
+      "ids": [
+       "D15:16"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Brave",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Brave is a song by Sara Bareilles that has deep meaning for Caroline.",
+      "ids": [
+       "D15:23"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Bach",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Melanie is a fan of classical music, including Bach.",
+      "ids": [
+       "D15:28"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Mozart",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Melanie is a fan of classical music, including Mozart.",
+      "ids": [
+       "D15:28"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Ed Sheeran's 'Perfect'",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Melanie is a fan of modern music, including Ed Sheeran's song 'Perfect'.",
+      "ids": [
+       "D15:28"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_16",
+  "entities": [
+   {
+    "name": "LGBTQ+ community",
+    "aliases": [],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Caroline is inspired seeing her work make a difference for the LGBTQ+ community.",
+      "ids": [
+       "D16:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the gang",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Caroline went biking with the gang last weekend.",
+      "ids": [
+       "D16:1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the kids",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Melanie went camping with the kids a few weeks ago.",
+      "ids": [
+       "D16:2"
+      ]
+     },
+     {
+      "fact": "Melanie enjoys seeing the kids get excited learning something new about nature.",
+      "ids": [
+       "D16:4"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the café",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Melanie had a good time at the café last weekend.",
+      "ids": [
+       "D16:16"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "the park",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Caroline is glad that Melanie had a good time at the park.",
+      "ids": [
+       "D16:19"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pottery",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Melanie has been into pottery for seven years.",
+      "ids": [
+       "D16:8"
+      ]
+     },
+     {
+      "fact": "Melanie shows her pottery creation in a picture.",
+      "ids": [
+       "D16:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "painting",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Caroline made a painting to show her path as a trans woman.",
+      "ids": [
+       "D16:13"
+      ]
+     },
+     {
+      "fact": "Caroline expresses her feelings and explores her gender identity through painting.",
+      "ids": [
+       "D16:9"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_17",
+  "entities": [
+   {
+    "name": "adoption",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline contacted her mentor for adoption advice.",
+      "ids": [
+       "D17:1"
+      ]
+     },
+     {
+      "fact": "Caroline is ready to be a mom and share her love and family through adoption.",
+      "ids": [
+       "D17:1"
+      ]
+     },
+     {
+      "fact": "Melanie's friend adopted last year.",
+      "ids": [
+       "D17:4"
+      ]
+     },
+     {
+      "fact": "Melanie feels inspired to consider adoption after hearing about her friend's experience.",
+      "ids": [
+       "D17:4"
+      ]
+     },
+     {
+      "fact": "Caroline gives tips for getting started on the adoption process.",
+      "ids": [
+       "D17:7"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "pottery",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Melanie uses pottery for self-expression and peace.",
+      "ids": [
+       "D17:8"
+      ]
+     },
+     {
+      "fact": "Melanie had to take a break from pottery due to an injury.",
+      "ids": [
+       "D17:8"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "book",
+    "aliases": [],
+    "type": "work",
+    "facts": [
+     {
+      "fact": "Melanie has been reading a book that Caroline recommended.",
+      "ids": [
+       "D17:10"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "poetry reading",
+    "aliases": [],
+    "type": "event",
+    "facts": [
+     {
+      "fact": "Caroline attended a poetry reading last Friday.",
+      "ids": [
+       "D17:17"
+      ]
+     },
+     {
+      "fact": "The poetry reading was a transgender poetry reading where transgender people shared their stories.",
+      "ids": [
+       "D17:19"
+      ]
+     },
+     {
+      "fact": "The event was empowering and a safe place for self-expression.",
+      "ids": [
+       "D17:19"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "posters",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "The posters at the poetry reading were amazing, showcasing pride and strength.",
+      "ids": [
+       "D17:21"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_18",
+  "entities": [
+   {
+    "name": "Melanie's son",
+    "aliases": [
+     "Melanie's child"
+    ],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Melanie's son got into an accident during the road trip.",
+      "ids": [
+       "D18:1"
+      ]
+     },
+     {
+      "fact": "Melanie's son was okay after the accident.",
+      "ids": [
+       "D18:1",
+       "D18:2",
+       "D18:3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Grand Canyon",
+    "aliases": [],
+    "type": "place",
+    "facts": [
+     {
+      "fact": "Melanie's family enjoyed the Grand Canyon a lot during their trip.",
+      "ids": [
+       "D18:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "nature",
+    "aliases": [],
+    "type": "object",
+    "facts": [
+     {
+      "fact": "Nature brings peace and serenity to Melanie.",
+      "ids": [
+       "D18:19"
+      ]
+     },
+     {
+      "fact": "Melanie loves camping trips with her family because of nature.",
+      "ids": [
+       "D18:19"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "session": "session_19",
+  "entities": [
+   {
+    "name": "adoption agency",
+    "aliases": [],
+    "type": "organization",
+    "facts": [
+     {
+      "fact": "Caroline passed the adoption agency interviews.",
+      "ids": [
+       "D19:1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "kids",
+    "aliases": [
+     "needy kids"
+    ],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Caroline hopes to build her own family and give a home to needy kids.",
+      "ids": [
+       "D19:3",
+       "D19:4"
+      ]
+     },
+     {
+      "fact": "Caroline wants these kids to experience love and acceptance.",
+      "ids": [
+       "D19:5"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "friends and family",
+    "aliases": [],
+    "type": "person",
+    "facts": [
+     {
+      "fact": "Caroline received help from friends, family, and people she looked up to during her transition.",
+      "ids": [
+       "D19:9"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

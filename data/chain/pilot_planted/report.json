@@ -1,0 +1,27 @@
+{
+ "conv-26": {
+  "planned": 10,
+  "kept": 7,
+  "first_failure": {
+   "full_context_correct": 2,
+   "hop1_alone_wrong": 1
+  }
+ },
+ "conv-44": {
+  "planned": 10,
+  "kept": 3,
+  "first_failure": {
+   "hop2_isolated": 3,
+   "full_context_correct": 2,
+   "gold_correct": 1,
+   "hop1_alone_wrong": 1
+  }
+ },
+ "cost_usd": {
+  "names": 0.0016,
+  "write": 0.0037,
+  "verify_reader": 0.0557,
+  "verify_judge": 0.003
+ },
+ "cost_total_usd": 0.064
+}

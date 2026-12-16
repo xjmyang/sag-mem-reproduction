@@ -1,0 +1,208 @@
+[
+ {
+  "name": "Melanie's kids",
+  "aliases": [
+   "melanie's daughter",
+   "melanie's kids"
+  ],
+  "facts": [
+   {
+    "session": "session_3",
+    "fact": "Melanie's kids keep her motivated.",
+    "ids": [
+     "D3:14"
+    ]
+   },
+   {
+    "session": "session_11",
+    "fact": "Melanie celebrated her daughter's birthday.",
+    "ids": [
+     "D11:1"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "pottery class",
+  "aliases": [
+   "pottery class"
+  ],
+  "facts": [
+   {
+    "session": "session_5",
+    "fact": "Melanie signed up for a pottery class yesterday.",
+    "ids": [
+     "D5:4"
+    ]
+   },
+   {
+    "session": "session_14",
+    "fact": "Melanie made a plate in pottery class yesterday.",
+    "ids": [
+     "D14:4"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "the beach",
+  "aliases": [
+   "the beach"
+  ],
+  "facts": [
+   {
+    "session": "session_6",
+    "fact": "Melanie's family went camping at the beach.",
+    "ids": [
+     "D6:16"
+    ]
+   },
+   {
+    "session": "session_14",
+    "fact": "Caroline visited the beach last week.",
+    "ids": [
+     "D14:7"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Oliver",
+  "aliases": [
+   "my cat",
+   "oliver"
+  ],
+  "facts": [
+   {
+    "session": "session_7",
+    "fact": "Melanie has a pet named Oliver.",
+    "ids": [
+     "D7:18"
+    ]
+   },
+   {
+    "session": "session_13",
+    "fact": "Oliver hid his bone in Melanie's slipper.",
+    "ids": [
+     "D13:6"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "pride parade",
+  "aliases": [
+   "pride parade"
+  ],
+  "facts": [
+   {
+    "session": "session_8",
+    "fact": "Caroline attended a pride parade a few weeks ago.",
+    "ids": [
+     "D8:17"
+    ]
+   },
+   {
+    "session": "session_10",
+    "fact": "Last weekend our city held a pride parade.",
+    "ids": [
+     "D10:7"
+    ]
+   },
+   {
+    "session": "session_11",
+    "fact": "Caroline attended a pride parade last Friday.",
+    "ids": [
+     "D11:4"
+    ]
+   },
+   {
+    "session": "session_11",
+    "fact": "Caroline described the pride parade as awesome with a lot of energy and love.",
+    "ids": [
+     "D11:4"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "LGBTQ art show",
+  "aliases": [
+   "lgbtq art show"
+  ],
+  "facts": [
+   {
+    "session": "session_9",
+    "fact": "Caroline is having an LGBTQ art show next month.",
+    "ids": [
+     "D9:12"
+    ]
+   },
+   {
+    "session": "session_14",
+    "fact": "Caroline is putting together an LGBTQ art show next month.",
+    "ids": [
+     "D14:33"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "LGBTQ+ community",
+  "aliases": [
+   "lgbtq+ community"
+  ],
+  "facts": [
+   {
+    "session": "session_11",
+    "fact": "Caroline uses her art to speak up for the LGBTQ+ community.",
+    "ids": [
+     "D11:8"
+    ]
+   },
+   {
+    "session": "session_16",
+    "fact": "Caroline is inspired seeing her work make a difference for the LGBTQ+ community.",
+    "ids": [
+     "D16:5"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "pottery",
+  "aliases": [
+   "pottery"
+  ],
+  "facts": [
+   {
+    "session": "session_16",
+    "fact": "Melanie has been into pottery for seven years.",
+    "ids": [
+     "D16:8"
+    ]
+   },
+   {
+    "session": "session_16",
+    "fact": "Melanie shows her pottery creation in a picture.",
+    "ids": [
+     "D16:8"
+    ]
+   },
+   {
+    "session": "session_17",
+    "fact": "Melanie uses pottery for self-expression and peace.",
+    "ids": [
+     "D17:8"
+    ]
+   },
+   {
+    "session": "session_17",
+    "fact": "Melanie had to take a break from pottery due to an injury.",
+    "ids": [
+     "D17:8"
+    ]
+   }
+  ]
+ }
+]

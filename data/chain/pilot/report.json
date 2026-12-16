@@ -1,0 +1,35 @@
+{
+ "conv-26": {
+  "sessions": 19,
+  "entities": 87,
+  "bridges": 8,
+  "candidates": 13,
+  "kept": 3,
+  "first_failure": {
+   "full_context_correct": 3,
+   "gold_correct": 1,
+   "hops_valid": 5,
+   "hop1_alone_wrong": 1
+  }
+ },
+ "conv-30": {
+  "sessions": 19,
+  "entities": 61,
+  "bridges": 6,
+  "candidates": 11,
+  "kept": 1,
+  "first_failure": {
+   "full_context_correct": 1,
+   "no_leak": 4,
+   "hop1_alone_wrong": 4,
+   "hops_valid": 1
+  }
+ },
+ "cost_usd": {
+  "extract": 0.0127,
+  "generate": 0.002,
+  "verify_reader": 0.0252,
+  "verify_judge": 0.0022
+ },
+ "cost_total_usd": 0.0421
+}

@@ -1,0 +1,288 @@
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:44: SyntaxWarning: invalid escape sequence '\.'
+  re_han_default = re.compile("([\u4E00-\u9FD5a-zA-Z0-9+#&\._%\-]+)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:46: SyntaxWarning: invalid escape sequence '\s'
+  re_skip_default = re.compile("(\r\n|\s)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/finalseg/__init__.py:78: SyntaxWarning: invalid escape sequence '\.'
+  re_skip = re.compile("([a-zA-Z0-9]+(?:\.\d+)?%?)")
+{"completed": 1, "total": 282, "question_id": "conv-26:24", "status": "succeeded", "error": null}
+{"completed": 2, "total": 282, "question_id": "conv-26:34", "status": "succeeded", "error": null}
+{"completed": 3, "total": 282, "question_id": "conv-26:15", "status": "succeeded", "error": null}
+{"completed": 4, "total": 282, "question_id": "conv-26:37", "status": "succeeded", "error": null}
+{"completed": 5, "total": 282, "question_id": "conv-26:19", "status": "succeeded", "error": null}
+{"completed": 6, "total": 282, "question_id": "conv-26:38", "status": "succeeded", "error": null}
+{"completed": 7, "total": 282, "question_id": "conv-26:11", "status": "succeeded", "error": null}
+{"completed": 8, "total": 282, "question_id": "conv-26:51", "status": "succeeded", "error": null}
+{"completed": 9, "total": 282, "question_id": "conv-26:7", "status": "succeeded", "error": null}
+{"completed": 10, "total": 282, "question_id": "conv-26:18", "status": "succeeded", "error": null}
+{"completed": 11, "total": 282, "question_id": "conv-26:3", "status": "succeeded", "error": null}
+{"completed": 12, "total": 282, "question_id": "conv-26:48", "status": "succeeded", "error": null}
+{"completed": 13, "total": 282, "question_id": "conv-26:13", "status": "succeeded", "error": null}
+{"completed": 14, "total": 282, "question_id": "conv-26:47", "status": "succeeded", "error": null}
+{"completed": 15, "total": 282, "question_id": "conv-26:23", "status": "succeeded", "error": null}
+{"completed": 16, "total": 282, "question_id": "conv-26:4", "status": "succeeded", "error": null}
+{"completed": 17, "total": 282, "question_id": "conv-26:39", "status": "succeeded", "error": null}
+{"completed": 18, "total": 282, "question_id": "conv-26:32", "status": "succeeded", "error": null}
+{"completed": 19, "total": 282, "question_id": "conv-26:43", "status": "succeeded", "error": null}
+{"completed": 20, "total": 282, "question_id": "conv-26:40", "status": "succeeded", "error": null}
+{"completed": 21, "total": 282, "question_id": "conv-30:3", "status": "succeeded", "error": null}
+{"completed": 22, "total": 282, "question_id": "conv-41:2", "status": "succeeded", "error": null}
+{"completed": 23, "total": 282, "question_id": "conv-30:9", "status": "succeeded", "error": null}
+{"completed": 24, "total": 282, "question_id": "conv-41:6", "status": "succeeded", "error": null}
+{"completed": 25, "total": 282, "question_id": "conv-30:23", "status": "succeeded", "error": null}
+{"completed": 26, "total": 282, "question_id": "conv-30:29", "status": "succeeded", "error": null}
+{"completed": 27, "total": 282, "question_id": "conv-30:18", "status": "succeeded", "error": null}
+{"completed": 28, "total": 282, "question_id": "conv-41:15", "status": "succeeded", "error": null}
+{"completed": 29, "total": 282, "question_id": "conv-30:5", "status": "succeeded", "error": null}
+{"completed": 30, "total": 282, "question_id": "conv-30:27", "status": "succeeded", "error": null}
+{"completed": 31, "total": 282, "question_id": "conv-41:7", "status": "succeeded", "error": null}
+{"completed": 32, "total": 282, "question_id": "conv-41:18", "status": "succeeded", "error": null}
+{"completed": 33, "total": 282, "question_id": "conv-30:24", "status": "succeeded", "error": null}
+{"completed": 34, "total": 282, "question_id": "conv-30:25", "status": "succeeded", "error": null}
+{"completed": 35, "total": 282, "question_id": "conv-30:31", "status": "succeeded", "error": null}
+{"completed": 36, "total": 282, "question_id": "conv-41:9", "status": "succeeded", "error": null}
+{"completed": 37, "total": 282, "question_id": "conv-30:17", "status": "succeeded", "error": null}
+{"completed": 38, "total": 282, "question_id": "conv-41:3", "status": "succeeded", "error": null}
+{"completed": 39, "total": 282, "question_id": "conv-41:11", "status": "succeeded", "error": null}
+{"completed": 40, "total": 282, "question_id": "conv-41:19", "status": "succeeded", "error": null}
+{"completed": 41, "total": 282, "question_id": "conv-41:12", "status": "succeeded", "error": null}
+{"completed": 42, "total": 282, "question_id": "conv-41:21", "status": "succeeded", "error": null}
+{"completed": 43, "total": 282, "question_id": "conv-41:23", "status": "succeeded", "error": null}
+{"completed": 44, "total": 282, "question_id": "conv-41:33", "status": "succeeded", "error": null}
+{"completed": 45, "total": 282, "question_id": "conv-41:32", "status": "succeeded", "error": null}
+{"completed": 46, "total": 282, "question_id": "conv-41:25", "status": "succeeded", "error": null}
+{"completed": 47, "total": 282, "question_id": "conv-41:35", "status": "succeeded", "error": null}
+{"completed": 48, "total": 282, "question_id": "conv-41:29", "status": "succeeded", "error": null}
+{"completed": 49, "total": 282, "question_id": "conv-42:5", "status": "succeeded", "error": null}
+{"completed": 50, "total": 282, "question_id": "conv-41:28", "status": "succeeded", "error": null}
+{"completed": 51, "total": 282, "question_id": "conv-42:10", "status": "succeeded", "error": null}
+{"completed": 52, "total": 282, "question_id": "conv-42:19", "status": "succeeded", "error": null}
+{"completed": 53, "total": 282, "question_id": "conv-41:26", "status": "succeeded", "error": null}
+{"completed": 54, "total": 282, "question_id": "conv-42:23", "status": "succeeded", "error": null}
+{"completed": 55, "total": 282, "question_id": "conv-42:1", "status": "succeeded", "error": null}
+{"completed": 56, "total": 282, "question_id": "conv-42:30", "status": "succeeded", "error": null}
+{"completed": 57, "total": 282, "question_id": "conv-42:27", "status": "succeeded", "error": null}
+{"completed": 58, "total": 282, "question_id": "conv-41:30", "status": "succeeded", "error": null}
+{"completed": 59, "total": 282, "question_id": "conv-42:42", "status": "succeeded", "error": null}
+{"completed": 60, "total": 282, "question_id": "conv-42:11", "status": "succeeded", "error": null}
+{"completed": 61, "total": 282, "question_id": "conv-42:34", "status": "succeeded", "error": null}
+{"completed": 62, "total": 282, "question_id": "conv-42:47", "status": "succeeded", "error": null}
+{"completed": 63, "total": 282, "question_id": "conv-42:50", "status": "succeeded", "error": null}
+{"completed": 64, "total": 282, "question_id": "conv-42:49", "status": "succeeded", "error": null}
+{"completed": 65, "total": 282, "question_id": "conv-42:51", "status": "succeeded", "error": null}
+{"completed": 66, "total": 282, "question_id": "conv-42:46", "status": "succeeded", "error": null}
+{"completed": 67, "total": 282, "question_id": "conv-42:53", "status": "succeeded", "error": null}
+{"completed": 68, "total": 282, "question_id": "conv-42:56", "status": "succeeded", "error": null}
+{"completed": 69, "total": 282, "question_id": "conv-42:55", "status": "succeeded", "error": null}
+{"completed": 70, "total": 282, "question_id": "conv-42:58", "status": "succeeded", "error": null}
+{"completed": 71, "total": 282, "question_id": "conv-26:55", "status": "succeeded", "error": null}
+{"completed": 72, "total": 282, "question_id": "conv-42:52", "status": "succeeded", "error": null}
+{"completed": 73, "total": 282, "question_id": "conv-26:52", "status": "succeeded", "error": null}
+{"completed": 74, "total": 282, "question_id": "conv-26:60", "status": "succeeded", "error": null}
+{"completed": 75, "total": 282, "question_id": "conv-26:61", "status": "succeeded", "error": null}
+{"completed": 76, "total": 282, "question_id": "conv-26:56", "status": "succeeded", "error": null}
+{"completed": 77, "total": 282, "question_id": "conv-26:66", "status": "succeeded", "error": null}
+{"completed": 78, "total": 282, "question_id": "conv-41:36", "status": "succeeded", "error": null}
+{"completed": 79, "total": 282, "question_id": "conv-26:70", "status": "succeeded", "error": null}
+{"completed": 80, "total": 282, "question_id": "conv-26:65", "status": "succeeded", "error": null}
+{"completed": 81, "total": 282, "question_id": "conv-26:75", "status": "succeeded", "error": null}
+{"completed": 82, "total": 282, "question_id": "conv-26:71", "status": "succeeded", "error": null}
+{"completed": 83, "total": 282, "question_id": "conv-26:76", "status": "succeeded", "error": null}
+{"completed": 84, "total": 282, "question_id": "conv-43:0", "status": "succeeded", "error": null}
+{"completed": 85, "total": 282, "question_id": "conv-26:78", "status": "succeeded", "error": null}
+{"completed": 86, "total": 282, "question_id": "conv-43:1", "status": "succeeded", "error": null}
+{"completed": 87, "total": 282, "question_id": "conv-43:2", "status": "succeeded", "error": null}
+{"completed": 88, "total": 282, "question_id": "conv-43:4", "status": "succeeded", "error": null}
+{"completed": 89, "total": 282, "question_id": "conv-43:14", "status": "succeeded", "error": null}
+{"completed": 90, "total": 282, "question_id": "conv-43:17", "status": "succeeded", "error": null}
+{"completed": 91, "total": 282, "question_id": "conv-43:21", "status": "succeeded", "error": null}
+{"completed": 92, "total": 282, "question_id": "conv-43:11", "status": "succeeded", "error": null}
+{"completed": 93, "total": 282, "question_id": "conv-43:35", "status": "succeeded", "error": null}
+{"completed": 94, "total": 282, "question_id": "conv-43:36", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 95, "total": 282, "question_id": "conv-43:41", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 96, "total": 282, "question_id": "conv-41:44", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 97, "total": 282, "question_id": "conv-43:25", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 98, "total": 282, "question_id": "conv-43:18", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 99, "total": 282, "question_id": "conv-43:9", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 100, "total": 282, "question_id": "conv-43:26", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 101, "total": 282, "question_id": "conv-43:7", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 102, "total": 282, "question_id": "conv-43:29", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 103, "total": 282, "question_id": "conv-43:30", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 104, "total": 282, "question_id": "conv-41:40", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 105, "total": 282, "question_id": "conv-41:47", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 106, "total": 282, "question_id": "conv-41:42", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 107, "total": 282, "question_id": "conv-41:37", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 108, "total": 282, "question_id": "conv-43:13", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 109, "total": 282, "question_id": "conv-43:38", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 110, "total": 282, "question_id": "conv-41:49", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 111, "total": 282, "question_id": "conv-41:57", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 112, "total": 282, "question_id": "conv-42:59", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 113, "total": 282, "question_id": "conv-42:70", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 114, "total": 282, "question_id": "conv-41:60", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 115, "total": 282, "question_id": "conv-41:52", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 116, "total": 282, "question_id": "conv-43:43", "status": "succeeded", "error": null}
+{"completed": 117, "total": 282, "question_id": "conv-42:79", "status": "succeeded", "error": null}
+{"completed": 118, "total": 282, "question_id": "conv-43:42", "status": "succeeded", "error": null}
+{"completed": 119, "total": 282, "question_id": "conv-41:62", "status": "succeeded", "error": null}
+{"completed": 120, "total": 282, "question_id": "conv-42:69", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 121, "total": 282, "question_id": "conv-42:83", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 122, "total": 282, "question_id": "conv-44:2", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 123, "total": 282, "question_id": "conv-42:67", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 124, "total": 282, "question_id": "conv-44:3", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 125, "total": 282, "question_id": "conv-42:62", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 126, "total": 282, "question_id": "conv-42:75", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 127, "total": 282, "question_id": "conv-42:78", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 128, "total": 282, "question_id": "conv-42:61", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 129, "total": 282, "question_id": "conv-42:81", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 130, "total": 282, "question_id": "conv-42:74", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 131, "total": 282, "question_id": "conv-42:80", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 132, "total": 282, "question_id": "conv-42:63", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 133, "total": 282, "question_id": "conv-42:76", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 134, "total": 282, "question_id": "conv-42:82", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 135, "total": 282, "question_id": "conv-42:71", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 136, "total": 282, "question_id": "conv-44:14", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 137, "total": 282, "question_id": "conv-44:12", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 138, "total": 282, "question_id": "conv-43:49", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 139, "total": 282, "question_id": "conv-43:48", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 140, "total": 282, "question_id": "conv-44:9", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 141, "total": 282, "question_id": "conv-44:15", "status": "failed", "error": "JevError: [sag2.jev] JEV retries exhausted"}
+{"completed": 142, "total": 282, "question_id": "conv-43:50", "status": "succeeded", "error": null}
+{"completed": 143, "total": 282, "question_id": "conv-43:52", "status": "succeeded", "error": null}
+{"completed": 144, "total": 282, "question_id": "conv-44:24", "status": "succeeded", "error": null}
+{"completed": 145, "total": 282, "question_id": "conv-44:35", "status": "succeeded", "error": null}
+{"completed": 146, "total": 282, "question_id": "conv-44:18", "status": "succeeded", "error": null}
+{"completed": 147, "total": 282, "question_id": "conv-44:26", "status": "succeeded", "error": null}
+{"completed": 148, "total": 282, "question_id": "conv-44:21", "status": "succeeded", "error": null}
+{"completed": 149, "total": 282, "question_id": "conv-44:36", "status": "succeeded", "error": null}
+{"completed": 150, "total": 282, "question_id": "conv-43:57", "status": "succeeded", "error": null}
+{"completed": 151, "total": 282, "question_id": "conv-44:23", "status": "succeeded", "error": null}
+{"completed": 152, "total": 282, "question_id": "conv-44:31", "status": "succeeded", "error": null}
+{"completed": 153, "total": 282, "question_id": "conv-44:17", "status": "succeeded", "error": null}
+{"completed": 154, "total": 282, "question_id": "conv-44:39", "status": "succeeded", "error": null}
+{"completed": 155, "total": 282, "question_id": "conv-43:61", "status": "succeeded", "error": null}
+{"completed": 156, "total": 282, "question_id": "conv-43:59", "status": "succeeded", "error": null}
+{"completed": 157, "total": 282, "question_id": "conv-44:32", "status": "succeeded", "error": null}
+{"completed": 158, "total": 282, "question_id": "conv-43:62", "status": "succeeded", "error": null}
+{"completed": 159, "total": 282, "question_id": "conv-44:29", "status": "succeeded", "error": null}
+{"completed": 160, "total": 282, "question_id": "conv-44:27", "status": "succeeded", "error": null}
+{"completed": 161, "total": 282, "question_id": "conv-44:28", "status": "succeeded", "error": null}
+{"completed": 162, "total": 282, "question_id": "conv-43:65", "status": "succeeded", "error": null}
+{"completed": 163, "total": 282, "question_id": "conv-47:5", "status": "succeeded", "error": null}
+{"completed": 164, "total": 282, "question_id": "conv-47:3", "status": "succeeded", "error": null}
+{"completed": 165, "total": 282, "question_id": "conv-47:8", "status": "succeeded", "error": null}
+{"completed": 166, "total": 282, "question_id": "conv-47:20", "status": "succeeded", "error": null}
+{"completed": 167, "total": 282, "question_id": "conv-47:38", "status": "succeeded", "error": null}
+{"completed": 168, "total": 282, "question_id": "conv-47:22", "status": "succeeded", "error": null}
+{"completed": 169, "total": 282, "question_id": "conv-47:9", "status": "succeeded", "error": null}
+{"completed": 170, "total": 282, "question_id": "conv-47:18", "status": "succeeded", "error": null}
+{"completed": 171, "total": 282, "question_id": "conv-47:49", "status": "succeeded", "error": null}
+{"completed": 172, "total": 282, "question_id": "conv-47:2", "status": "succeeded", "error": null}
+{"completed": 173, "total": 282, "question_id": "conv-47:56", "status": "succeeded", "error": null}
+{"completed": 174, "total": 282, "question_id": "conv-47:45", "status": "succeeded", "error": null}
+{"completed": 175, "total": 282, "question_id": "conv-47:24", "status": "succeeded", "error": null}
+{"completed": 176, "total": 282, "question_id": "conv-47:26", "status": "succeeded", "error": null}
+{"completed": 177, "total": 282, "question_id": "conv-47:51", "status": "succeeded", "error": null}
+{"completed": 178, "total": 282, "question_id": "conv-47:60", "status": "succeeded", "error": null}
+{"completed": 179, "total": 282, "question_id": "conv-47:54", "status": "succeeded", "error": null}
+{"completed": 180, "total": 282, "question_id": "conv-47:27", "status": "succeeded", "error": null}
+{"completed": 181, "total": 282, "question_id": "conv-47:40", "status": "succeeded", "error": null}
+{"completed": 182, "total": 282, "question_id": "conv-47:34", "status": "succeeded", "error": null}
+{"completed": 183, "total": 282, "question_id": "conv-44:40", "status": "succeeded", "error": null}
+{"completed": 184, "total": 282, "question_id": "conv-44:41", "status": "succeeded", "error": null}
+{"completed": 185, "total": 282, "question_id": "conv-48:14", "status": "succeeded", "error": null}
+{"completed": 186, "total": 282, "question_id": "conv-48:24", "status": "succeeded", "error": null}
+{"completed": 187, "total": 282, "question_id": "conv-48:39", "status": "succeeded", "error": null}
+{"completed": 188, "total": 282, "question_id": "conv-48:73", "status": "succeeded", "error": null}
+{"completed": 189, "total": 282, "question_id": "conv-48:13", "status": "succeeded", "error": null}
+{"completed": 190, "total": 282, "question_id": "conv-48:6", "status": "succeeded", "error": null}
+{"completed": 191, "total": 282, "question_id": "conv-48:1", "status": "succeeded", "error": null}
+{"completed": 192, "total": 282, "question_id": "conv-48:8", "status": "succeeded", "error": null}
+{"completed": 193, "total": 282, "question_id": "conv-48:77", "status": "succeeded", "error": null}
+{"completed": 194, "total": 282, "question_id": "conv-48:80", "status": "succeeded", "error": null}
+{"completed": 195, "total": 282, "question_id": "conv-48:19", "status": "succeeded", "error": null}
+{"completed": 196, "total": 282, "question_id": "conv-48:82", "status": "succeeded", "error": null}
+{"completed": 197, "total": 282, "question_id": "conv-48:20", "status": "succeeded", "error": null}
+{"completed": 198, "total": 282, "question_id": "conv-48:83", "status": "succeeded", "error": null}
+{"completed": 199, "total": 282, "question_id": "conv-48:84", "status": "succeeded", "error": null}
+{"completed": 200, "total": 282, "question_id": "conv-48:85", "status": "succeeded", "error": null}
+{"completed": 201, "total": 282, "question_id": "conv-48:41", "status": "failed", "error": "APIConnectionError: Connection error."}
+{"completed": 202, "total": 282, "question_id": "conv-48:79", "status": "succeeded", "error": null}
+{"completed": 203, "total": 282, "question_id": "conv-48:86", "status": "succeeded", "error": null}
+{"completed": 204, "total": 282, "question_id": "conv-48:87", "status": "succeeded", "error": null}
+{"completed": 205, "total": 282, "question_id": "conv-44:48", "status": "succeeded", "error": null}
+{"completed": 206, "total": 282, "question_id": "conv-44:42", "status": "succeeded", "error": null}
+{"completed": 207, "total": 282, "question_id": "conv-44:49", "status": "succeeded", "error": null}
+{"completed": 208, "total": 282, "question_id": "conv-44:51", "status": "succeeded", "error": null}
+{"completed": 209, "total": 282, "question_id": "conv-44:54", "status": "succeeded", "error": null}
+{"completed": 210, "total": 282, "question_id": "conv-44:56", "status": "succeeded", "error": null}
+{"completed": 211, "total": 282, "question_id": "conv-44:60", "status": "succeeded", "error": null}
+{"completed": 212, "total": 282, "question_id": "conv-44:50", "status": "succeeded", "error": null}
+{"completed": 213, "total": 282, "question_id": "conv-49:1", "status": "succeeded", "error": null}
+{"completed": 214, "total": 282, "question_id": "conv-49:2", "status": "succeeded", "error": null}
+{"completed": 215, "total": 282, "question_id": "conv-49:3", "status": "succeeded", "error": null}
+{"completed": 216, "total": 282, "question_id": "conv-49:6", "status": "succeeded", "error": null}
+{"completed": 217, "total": 282, "question_id": "conv-49:7", "status": "succeeded", "error": null}
+{"completed": 218, "total": 282, "question_id": "conv-49:0", "status": "succeeded", "error": null}
+{"completed": 219, "total": 282, "question_id": "conv-49:8", "status": "succeeded", "error": null}
+{"completed": 220, "total": 282, "question_id": "conv-49:14", "status": "succeeded", "error": null}
+{"completed": 221, "total": 282, "question_id": "conv-49:16", "status": "succeeded", "error": null}
+{"completed": 222, "total": 282, "question_id": "conv-49:18", "status": "succeeded", "error": null}
+{"completed": 223, "total": 282, "question_id": "conv-49:21", "status": "succeeded", "error": null}
+{"completed": 224, "total": 282, "question_id": "conv-50:3", "status": "succeeded", "error": null}
+{"completed": 225, "total": 282, "question_id": "conv-49:11", "status": "succeeded", "error": null}
+{"completed": 226, "total": 282, "question_id": "conv-49:15", "status": "succeeded", "error": null}
+{"completed": 227, "total": 282, "question_id": "conv-49:32", "status": "succeeded", "error": null}
+{"completed": 228, "total": 282, "question_id": "conv-50:6", "status": "succeeded", "error": null}
+{"completed": 229, "total": 282, "question_id": "conv-49:34", "status": "succeeded", "error": null}
+{"completed": 230, "total": 282, "question_id": "conv-49:26", "status": "succeeded", "error": null}
+{"completed": 231, "total": 282, "question_id": "conv-49:29", "status": "succeeded", "error": null}
+{"completed": 232, "total": 282, "question_id": "conv-49:28", "status": "succeeded", "error": null}
+{"completed": 233, "total": 282, "question_id": "conv-50:18", "status": "succeeded", "error": null}
+{"completed": 234, "total": 282, "question_id": "conv-50:1", "status": "succeeded", "error": null}
+{"completed": 235, "total": 282, "question_id": "conv-50:19", "status": "succeeded", "error": null}
+{"completed": 236, "total": 282, "question_id": "conv-49:33", "status": "succeeded", "error": null}
+{"completed": 237, "total": 282, "question_id": "conv-50:11", "status": "succeeded", "error": null}
+{"completed": 238, "total": 282, "question_id": "conv-50:20", "status": "succeeded", "error": null}
+{"completed": 239, "total": 282, "question_id": "conv-50:5", "status": "succeeded", "error": null}
+{"completed": 240, "total": 282, "question_id": "conv-50:22", "status": "succeeded", "error": null}
+{"completed": 241, "total": 282, "question_id": "conv-49:36", "status": "succeeded", "error": null}
+{"completed": 242, "total": 282, "question_id": "conv-50:23", "status": "succeeded", "error": null}
+{"completed": 243, "total": 282, "question_id": "conv-50:15", "status": "succeeded", "error": null}
+{"completed": 244, "total": 282, "question_id": "conv-50:24", "status": "succeeded", "error": null}
+{"completed": 245, "total": 282, "question_id": "conv-50:28", "status": "succeeded", "error": null}
+{"completed": 246, "total": 282, "question_id": "conv-50:29", "status": "succeeded", "error": null}
+{"completed": 247, "total": 282, "question_id": "conv-50:30", "status": "succeeded", "error": null}
+{"completed": 248, "total": 282, "question_id": "conv-50:40", "status": "succeeded", "error": null}
+{"completed": 249, "total": 282, "question_id": "conv-49:42", "status": "succeeded", "error": null}
+{"completed": 250, "total": 282, "question_id": "conv-49:44", "status": "succeeded", "error": null}
+{"completed": 251, "total": 282, "question_id": "conv-50:45", "status": "succeeded", "error": null}
+{"completed": 252, "total": 282, "question_id": "conv-50:32", "status": "succeeded", "error": null}
+{"completed": 253, "total": 282, "question_id": "conv-50:33", "status": "succeeded", "error": null}
+{"completed": 254, "total": 282, "question_id": "conv-48:88", "status": "succeeded", "error": null}
+{"completed": 255, "total": 282, "question_id": "conv-49:48", "status": "succeeded", "error": null}
+{"completed": 256, "total": 282, "question_id": "conv-50:41", "status": "succeeded", "error": null}
+{"completed": 257, "total": 282, "question_id": "conv-50:46", "status": "succeeded", "error": null}
+{"completed": 258, "total": 282, "question_id": "conv-49:54", "status": "succeeded", "error": null}
+{"completed": 259, "total": 282, "question_id": "conv-49:49", "status": "succeeded", "error": null}
+{"completed": 260, "total": 282, "question_id": "conv-49:37", "status": "succeeded", "error": null}
+{"completed": 261, "total": 282, "question_id": "conv-50:49", "status": "succeeded", "error": null}
+{"completed": 262, "total": 282, "question_id": "conv-49:50", "status": "succeeded", "error": null}
+{"completed": 263, "total": 282, "question_id": "conv-49:69", "status": "succeeded", "error": null}
+{"completed": 264, "total": 282, "question_id": "conv-49:64", "status": "succeeded", "error": null}
+{"completed": 265, "total": 282, "question_id": "conv-50:53", "status": "succeeded", "error": null}
+{"completed": 266, "total": 282, "question_id": "conv-49:56", "status": "succeeded", "error": null}
+{"completed": 267, "total": 282, "question_id": "conv-49:72", "status": "succeeded", "error": null}
+{"completed": 268, "total": 282, "question_id": "conv-50:54", "status": "succeeded", "error": null}
+{"completed": 269, "total": 282, "question_id": "conv-49:62", "status": "succeeded", "error": null}
+{"completed": 270, "total": 282, "question_id": "conv-50:56", "status": "succeeded", "error": null}
+{"completed": 271, "total": 282, "question_id": "conv-49:55", "status": "succeeded", "error": null}
+{"completed": 272, "total": 282, "question_id": "conv-49:77", "status": "succeeded", "error": null}
+{"completed": 273, "total": 282, "question_id": "conv-50:58", "status": "succeeded", "error": null}
+{"completed": 274, "total": 282, "question_id": "conv-50:59", "status": "succeeded", "error": null}
+{"completed": 275, "total": 282, "question_id": "conv-49:78", "status": "succeeded", "error": null}
+{"completed": 276, "total": 282, "question_id": "conv-49:82", "status": "succeeded", "error": null}
+{"completed": 277, "total": 282, "question_id": "conv-50:47", "status": "succeeded", "error": null}
+{"completed": 278, "total": 282, "question_id": "conv-50:60", "status": "succeeded", "error": null}
+{"completed": 279, "total": 282, "question_id": "conv-50:63", "status": "succeeded", "error": null}
+{"completed": 280, "total": 282, "question_id": "conv-50:64", "status": "succeeded", "error": null}
+{"completed": 281, "total": 282, "question_id": "conv-50:66", "status": "succeeded", "error": null}
+{"completed": 282, "total": 282, "question_id": "conv-49:81", "status": "succeeded", "error": null}

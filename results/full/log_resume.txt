@@ -1,0 +1,11 @@
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:44: SyntaxWarning: invalid escape sequence '\.'
+  re_han_default = re.compile("([\u4E00-\u9FD5a-zA-Z0-9+#&\._%\-]+)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:46: SyntaxWarning: invalid escape sequence '\s'
+  re_skip_default = re.compile("(\r\n|\s)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/finalseg/__init__.py:78: SyntaxWarning: invalid escape sequence '\.'
+  re_skip = re.compile("([a-zA-Z0-9]+(?:\.\d+)?%?)")
+{"completed": 603, "total": 603, "question_id": "conv-48:77", "status": "succeeded", "error": null}
+{"completed": 603, "total": 603, "question_id": "conv-48:83", "status": "succeeded", "error": null}
+{"completed": 603, "total": 603, "question_id": "conv-47:9", "status": "succeeded", "error": null}
+{"completed": 603, "total": 603, "question_id": "conv-30:28", "status": "succeeded", "error": null}
+{"completed": 603, "total": 603, "question_id": "conv-43:58", "status": "succeeded", "error": null}

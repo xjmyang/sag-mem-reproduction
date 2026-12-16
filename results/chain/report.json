@@ -1,0 +1,2918 @@
+{
+ "summary": {
+  "n0/direct/all": {
+   "n": 46,
+   "J": 43,
+   "gJ": 43,
+   "hop2_ctx": 46,
+   "via_round0": 46,
+   "via_round1": 0,
+   "via_never": 0,
+   "name_term": 0
+  },
+  "n0/chain/all": {
+   "n": 46,
+   "J": 36,
+   "gJ": 36,
+   "hop2_ctx": 46,
+   "via_round0": 28,
+   "via_round1": 18,
+   "via_never": 0,
+   "name_term": 46
+  },
+  "n0/chain/easy": {
+   "n": 28,
+   "J": 22,
+   "gJ": 22,
+   "hop2_ctx": 28,
+   "via_round0": 28,
+   "via_round1": 0,
+   "via_never": 0,
+   "name_term": 28
+  },
+  "n0/chain/hard": {
+   "n": 18,
+   "J": 14,
+   "gJ": 14,
+   "hop2_ctx": 18,
+   "via_round0": 0,
+   "via_round1": 18,
+   "via_never": 0,
+   "name_term": 18
+  },
+  "n0/paired": {
+   "direct_only": 8,
+   "chain_only": 1,
+   "p": 0.0390625
+  },
+  "n3/direct/all": {
+   "n": 46,
+   "J": 43,
+   "gJ": 43,
+   "hop2_ctx": 46,
+   "via_round0": 46,
+   "via_round1": 0,
+   "via_never": 0,
+   "name_term": 0
+  },
+  "n3/chain/all": {
+   "n": 46,
+   "J": 35,
+   "gJ": 35,
+   "hop2_ctx": 46,
+   "via_round0": 22,
+   "via_round1": 24,
+   "via_never": 0,
+   "name_term": 46
+  },
+  "n3/chain/easy": {
+   "n": 28,
+   "J": 22,
+   "gJ": 22,
+   "hop2_ctx": 28,
+   "via_round0": 22,
+   "via_round1": 6,
+   "via_never": 0,
+   "name_term": 28
+  },
+  "n3/chain/hard": {
+   "n": 18,
+   "J": 13,
+   "gJ": 13,
+   "hop2_ctx": 18,
+   "via_round0": 0,
+   "via_round1": 18,
+   "via_never": 0,
+   "name_term": 18
+  },
+  "n3/paired": {
+   "direct_only": 9,
+   "chain_only": 1,
+   "p": 0.021484375
+  },
+  "n9/direct/all": {
+   "n": 46,
+   "J": 44,
+   "gJ": 44,
+   "hop2_ctx": 46,
+   "via_round0": 46,
+   "via_round1": 0,
+   "via_never": 0,
+   "name_term": 0
+  },
+  "n9/chain/all": {
+   "n": 46,
+   "J": 32,
+   "gJ": 32,
+   "hop2_ctx": 46,
+   "via_round0": 20,
+   "via_round1": 26,
+   "via_never": 0,
+   "name_term": 46
+  },
+  "n9/chain/easy": {
+   "n": 28,
+   "J": 21,
+   "gJ": 21,
+   "hop2_ctx": 28,
+   "via_round0": 20,
+   "via_round1": 8,
+   "via_never": 0,
+   "name_term": 28
+  },
+  "n9/chain/hard": {
+   "n": 18,
+   "J": 11,
+   "gJ": 11,
+   "hop2_ctx": 18,
+   "via_round0": 0,
+   "via_round1": 18,
+   "via_never": 0,
+   "name_term": 18
+  },
+  "n9/paired": {
+   "direct_only": 13,
+   "chain_only": 1,
+   "p": 0.0018310546875
+  },
+  "chain_n0_to_n3": {
+   "rw": 2,
+   "wr": 1,
+   "p": 1.0
+  },
+  "chain_n0_to_n9": {
+   "rw": 4,
+   "wr": 0,
+   "p": 0.125
+  },
+  "run_cost_usd": 0.447
+ },
+ "rows": {
+  "n0": {
+   "conv-26:203": {
+    "kind": "chain",
+    "item": "conv-26#P3",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:202": {
+    "kind": "direct",
+    "item": "conv-26#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:204": {
+    "kind": "direct",
+    "item": "conv-26#P3",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:200": {
+    "kind": "direct",
+    "item": "conv-26#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:210": {
+    "kind": "direct",
+    "item": "conv-26#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:209": {
+    "kind": "chain",
+    "item": "conv-26#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:207": {
+    "kind": "chain",
+    "item": "conv-26#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:205": {
+    "kind": "chain",
+    "item": "conv-26#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:208": {
+    "kind": "direct",
+    "item": "conv-26#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:212": {
+    "kind": "direct",
+    "item": "conv-26#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-26:206": {
+    "kind": "direct",
+    "item": "conv-26#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:199": {
+    "kind": "chain",
+    "item": "conv-26#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:201": {
+    "kind": "chain",
+    "item": "conv-26#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:211": {
+    "kind": "chain",
+    "item": "conv-26#P12",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:108": {
+    "kind": "direct",
+    "item": "conv-30#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:109": {
+    "kind": "chain",
+    "item": "conv-30#P7",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:105": {
+    "kind": "chain",
+    "item": "conv-30#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-30:106": {
+    "kind": "direct",
+    "item": "conv-30#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:110": {
+    "kind": "direct",
+    "item": "conv-30#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-30:107": {
+    "kind": "chain",
+    "item": "conv-30#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-30:112": {
+    "kind": "direct",
+    "item": "conv-30#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-30:114": {
+    "kind": "direct",
+    "item": "conv-30#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-30:116": {
+    "kind": "direct",
+    "item": "conv-30#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:113": {
+    "kind": "chain",
+    "item": "conv-30#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:111": {
+    "kind": "chain",
+    "item": "conv-30#P10",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:115": {
+    "kind": "chain",
+    "item": "conv-30#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-41:194": {
+    "kind": "direct",
+    "item": "conv-41#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:197": {
+    "kind": "chain",
+    "item": "conv-41#P3",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-41:199": {
+    "kind": "chain",
+    "item": "conv-41#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:202": {
+    "kind": "direct",
+    "item": "conv-41#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:193": {
+    "kind": "chain",
+    "item": "conv-41#P1",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:196": {
+    "kind": "direct",
+    "item": "conv-41#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:195": {
+    "kind": "chain",
+    "item": "conv-41#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:198": {
+    "kind": "direct",
+    "item": "conv-41#P3",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-41:201": {
+    "kind": "chain",
+    "item": "conv-41#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:200": {
+    "kind": "direct",
+    "item": "conv-41#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-42:262": {
+    "kind": "chain",
+    "item": "conv-42#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-42:265": {
+    "kind": "direct",
+    "item": "conv-42#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:261": {
+    "kind": "direct",
+    "item": "conv-42#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-42:260": {
+    "kind": "chain",
+    "item": "conv-42#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-42:264": {
+    "kind": "chain",
+    "item": "conv-42#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-42:267": {
+    "kind": "direct",
+    "item": "conv-42#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-42:263": {
+    "kind": "direct",
+    "item": "conv-42#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:268": {
+    "kind": "chain",
+    "item": "conv-42#P14",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-42:269": {
+    "kind": "direct",
+    "item": "conv-42#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:266": {
+    "kind": "chain",
+    "item": "conv-42#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-43:243": {
+    "kind": "direct",
+    "item": "conv-43#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:242": {
+    "kind": "chain",
+    "item": "conv-43#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-43:245": {
+    "kind": "direct",
+    "item": "conv-43#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:247": {
+    "kind": "direct",
+    "item": "conv-43#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:244": {
+    "kind": "chain",
+    "item": "conv-43#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-43:246": {
+    "kind": "chain",
+    "item": "conv-43#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:161": {
+    "kind": "direct",
+    "item": "conv-44#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-44:159": {
+    "kind": "direct",
+    "item": "conv-44#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-44:162": {
+    "kind": "chain",
+    "item": "conv-44#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:158": {
+    "kind": "chain",
+    "item": "conv-44#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:164": {
+    "kind": "chain",
+    "item": "conv-44#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:160": {
+    "kind": "chain",
+    "item": "conv-44#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-44:165": {
+    "kind": "direct",
+    "item": "conv-44#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-44:163": {
+    "kind": "direct",
+    "item": "conv-44#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-47:192": {
+    "kind": "chain",
+    "item": "conv-47#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-47:194": {
+    "kind": "chain",
+    "item": "conv-47#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-47:190": {
+    "kind": "chain",
+    "item": "conv-47#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-47:193": {
+    "kind": "direct",
+    "item": "conv-47#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-47:191": {
+    "kind": "direct",
+    "item": "conv-47#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-47:195": {
+    "kind": "direct",
+    "item": "conv-47#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-48:244": {
+    "kind": "direct",
+    "item": "conv-48#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:248": {
+    "kind": "direct",
+    "item": "conv-48#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:247": {
+    "kind": "chain",
+    "item": "conv-48#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:240": {
+    "kind": "direct",
+    "item": "conv-48#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:241": {
+    "kind": "chain",
+    "item": "conv-48#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-48:243": {
+    "kind": "chain",
+    "item": "conv-48#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:245": {
+    "kind": "chain",
+    "item": "conv-48#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:242": {
+    "kind": "direct",
+    "item": "conv-48#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-48:246": {
+    "kind": "direct",
+    "item": "conv-48#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:239": {
+    "kind": "chain",
+    "item": "conv-48#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:196": {
+    "kind": "chain",
+    "item": "conv-49#P2",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:197": {
+    "kind": "direct",
+    "item": "conv-49#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:202": {
+    "kind": "chain",
+    "item": "conv-49#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-49:205": {
+    "kind": "direct",
+    "item": "conv-49#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-49:198": {
+    "kind": "chain",
+    "item": "conv-49#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:201": {
+    "kind": "direct",
+    "item": "conv-49#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:204": {
+    "kind": "chain",
+    "item": "conv-49#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-49:199": {
+    "kind": "direct",
+    "item": "conv-49#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:203": {
+    "kind": "direct",
+    "item": "conv-49#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-49:200": {
+    "kind": "chain",
+    "item": "conv-49#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-50:204": {
+    "kind": "chain",
+    "item": "conv-50#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-50:205": {
+    "kind": "direct",
+    "item": "conv-50#P4",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-50:208": {
+    "kind": "chain",
+    "item": "conv-50#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-50:207": {
+    "kind": "direct",
+    "item": "conv-50#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-50:206": {
+    "kind": "chain",
+    "item": "conv-50#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-50:209": {
+    "kind": "direct",
+    "item": "conv-50#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   }
+  },
+  "n3": {
+   "conv-26:203": {
+    "kind": "chain",
+    "item": "conv-26#P3",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:204": {
+    "kind": "direct",
+    "item": "conv-26#P3",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:208": {
+    "kind": "direct",
+    "item": "conv-26#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:202": {
+    "kind": "direct",
+    "item": "conv-26#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:210": {
+    "kind": "direct",
+    "item": "conv-26#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:200": {
+    "kind": "direct",
+    "item": "conv-26#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:212": {
+    "kind": "direct",
+    "item": "conv-26#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-26:207": {
+    "kind": "chain",
+    "item": "conv-26#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:206": {
+    "kind": "direct",
+    "item": "conv-26#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:199": {
+    "kind": "chain",
+    "item": "conv-26#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:201": {
+    "kind": "chain",
+    "item": "conv-26#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:209": {
+    "kind": "chain",
+    "item": "conv-26#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:205": {
+    "kind": "chain",
+    "item": "conv-26#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:211": {
+    "kind": "chain",
+    "item": "conv-26#P12",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:106": {
+    "kind": "direct",
+    "item": "conv-30#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:108": {
+    "kind": "direct",
+    "item": "conv-30#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:105": {
+    "kind": "chain",
+    "item": "conv-30#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-30:109": {
+    "kind": "chain",
+    "item": "conv-30#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:110": {
+    "kind": "direct",
+    "item": "conv-30#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-30:107": {
+    "kind": "chain",
+    "item": "conv-30#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-30:111": {
+    "kind": "chain",
+    "item": "conv-30#P10",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:112": {
+    "kind": "direct",
+    "item": "conv-30#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-30:115": {
+    "kind": "chain",
+    "item": "conv-30#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-30:113": {
+    "kind": "chain",
+    "item": "conv-30#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:116": {
+    "kind": "direct",
+    "item": "conv-30#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:114": {
+    "kind": "direct",
+    "item": "conv-30#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:196": {
+    "kind": "direct",
+    "item": "conv-41#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:193": {
+    "kind": "chain",
+    "item": "conv-41#P1",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:198": {
+    "kind": "direct",
+    "item": "conv-41#P3",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-41:200": {
+    "kind": "direct",
+    "item": "conv-41#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:195": {
+    "kind": "chain",
+    "item": "conv-41#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:194": {
+    "kind": "direct",
+    "item": "conv-41#P1",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:197": {
+    "kind": "chain",
+    "item": "conv-41#P3",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-41:201": {
+    "kind": "chain",
+    "item": "conv-41#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:202": {
+    "kind": "direct",
+    "item": "conv-41#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:199": {
+    "kind": "chain",
+    "item": "conv-41#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-42:260": {
+    "kind": "chain",
+    "item": "conv-42#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-42:265": {
+    "kind": "direct",
+    "item": "conv-42#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:264": {
+    "kind": "chain",
+    "item": "conv-42#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-42:269": {
+    "kind": "direct",
+    "item": "conv-42#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:266": {
+    "kind": "chain",
+    "item": "conv-42#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-42:263": {
+    "kind": "direct",
+    "item": "conv-42#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:262": {
+    "kind": "chain",
+    "item": "conv-42#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-42:261": {
+    "kind": "direct",
+    "item": "conv-42#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-42:267": {
+    "kind": "direct",
+    "item": "conv-42#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-42:268": {
+    "kind": "chain",
+    "item": "conv-42#P14",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-43:247": {
+    "kind": "direct",
+    "item": "conv-43#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:242": {
+    "kind": "chain",
+    "item": "conv-43#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-43:243": {
+    "kind": "direct",
+    "item": "conv-43#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:244": {
+    "kind": "chain",
+    "item": "conv-43#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-43:245": {
+    "kind": "direct",
+    "item": "conv-43#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:246": {
+    "kind": "chain",
+    "item": "conv-43#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:158": {
+    "kind": "chain",
+    "item": "conv-44#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:159": {
+    "kind": "direct",
+    "item": "conv-44#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-44:165": {
+    "kind": "direct",
+    "item": "conv-44#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-44:164": {
+    "kind": "chain",
+    "item": "conv-44#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:160": {
+    "kind": "chain",
+    "item": "conv-44#P5",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-44:161": {
+    "kind": "direct",
+    "item": "conv-44#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-44:162": {
+    "kind": "chain",
+    "item": "conv-44#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:163": {
+    "kind": "direct",
+    "item": "conv-44#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-47:194": {
+    "kind": "chain",
+    "item": "conv-47#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-47:195": {
+    "kind": "direct",
+    "item": "conv-47#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-47:191": {
+    "kind": "direct",
+    "item": "conv-47#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-47:190": {
+    "kind": "chain",
+    "item": "conv-47#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-47:192": {
+    "kind": "chain",
+    "item": "conv-47#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-47:193": {
+    "kind": "direct",
+    "item": "conv-47#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-48:242": {
+    "kind": "direct",
+    "item": "conv-48#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-48:245": {
+    "kind": "chain",
+    "item": "conv-48#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:246": {
+    "kind": "direct",
+    "item": "conv-48#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:240": {
+    "kind": "direct",
+    "item": "conv-48#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:241": {
+    "kind": "chain",
+    "item": "conv-48#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-48:248": {
+    "kind": "direct",
+    "item": "conv-48#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:244": {
+    "kind": "direct",
+    "item": "conv-48#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:247": {
+    "kind": "chain",
+    "item": "conv-48#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:239": {
+    "kind": "chain",
+    "item": "conv-48#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:243": {
+    "kind": "chain",
+    "item": "conv-48#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:197": {
+    "kind": "direct",
+    "item": "conv-49#P2",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:196": {
+    "kind": "chain",
+    "item": "conv-49#P2",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:198": {
+    "kind": "chain",
+    "item": "conv-49#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:199": {
+    "kind": "direct",
+    "item": "conv-49#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:200": {
+    "kind": "chain",
+    "item": "conv-49#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:201": {
+    "kind": "direct",
+    "item": "conv-49#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:202": {
+    "kind": "chain",
+    "item": "conv-49#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-49:204": {
+    "kind": "chain",
+    "item": "conv-49#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-49:205": {
+    "kind": "direct",
+    "item": "conv-49#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-49:203": {
+    "kind": "direct",
+    "item": "conv-49#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-50:204": {
+    "kind": "chain",
+    "item": "conv-50#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-50:205": {
+    "kind": "direct",
+    "item": "conv-50#P4",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-50:207": {
+    "kind": "direct",
+    "item": "conv-50#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-50:206": {
+    "kind": "chain",
+    "item": "conv-50#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-50:209": {
+    "kind": "direct",
+    "item": "conv-50#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-50:208": {
+    "kind": "chain",
+    "item": "conv-50#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   }
+  },
+  "n9": {
+   "conv-26:199": {
+    "kind": "chain",
+    "item": "conv-26#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:207": {
+    "kind": "chain",
+    "item": "conv-26#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:201": {
+    "kind": "chain",
+    "item": "conv-26#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:205": {
+    "kind": "chain",
+    "item": "conv-26#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:204": {
+    "kind": "direct",
+    "item": "conv-26#P3",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:206": {
+    "kind": "direct",
+    "item": "conv-26#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:203": {
+    "kind": "chain",
+    "item": "conv-26#P3",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:200": {
+    "kind": "direct",
+    "item": "conv-26#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:202": {
+    "kind": "direct",
+    "item": "conv-26#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:208": {
+    "kind": "direct",
+    "item": "conv-26#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-26:211": {
+    "kind": "chain",
+    "item": "conv-26#P12",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-26:212": {
+    "kind": "direct",
+    "item": "conv-26#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-26:209": {
+    "kind": "chain",
+    "item": "conv-26#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-26:210": {
+    "kind": "direct",
+    "item": "conv-26#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:106": {
+    "kind": "direct",
+    "item": "conv-30#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:108": {
+    "kind": "direct",
+    "item": "conv-30#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:110": {
+    "kind": "direct",
+    "item": "conv-30#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-30:107": {
+    "kind": "chain",
+    "item": "conv-30#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-30:105": {
+    "kind": "chain",
+    "item": "conv-30#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-30:109": {
+    "kind": "chain",
+    "item": "conv-30#P7",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:112": {
+    "kind": "direct",
+    "item": "conv-30#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-30:116": {
+    "kind": "direct",
+    "item": "conv-30#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-30:115": {
+    "kind": "chain",
+    "item": "conv-30#P13",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-30:113": {
+    "kind": "chain",
+    "item": "conv-30#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-30:114": {
+    "kind": "direct",
+    "item": "conv-30#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-30:111": {
+    "kind": "chain",
+    "item": "conv-30#P10",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:195": {
+    "kind": "chain",
+    "item": "conv-41#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:196": {
+    "kind": "direct",
+    "item": "conv-41#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:202": {
+    "kind": "direct",
+    "item": "conv-41#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:197": {
+    "kind": "chain",
+    "item": "conv-41#P3",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-41:194": {
+    "kind": "direct",
+    "item": "conv-41#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-41:199": {
+    "kind": "chain",
+    "item": "conv-41#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:193": {
+    "kind": "chain",
+    "item": "conv-41#P1",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:201": {
+    "kind": "chain",
+    "item": "conv-41#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-41:198": {
+    "kind": "direct",
+    "item": "conv-41#P3",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-41:200": {
+    "kind": "direct",
+    "item": "conv-41#P9",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-42:263": {
+    "kind": "direct",
+    "item": "conv-42#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:261": {
+    "kind": "direct",
+    "item": "conv-42#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-42:260": {
+    "kind": "chain",
+    "item": "conv-42#P1",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-42:262": {
+    "kind": "chain",
+    "item": "conv-42#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-42:265": {
+    "kind": "direct",
+    "item": "conv-42#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:264": {
+    "kind": "chain",
+    "item": "conv-42#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-42:267": {
+    "kind": "direct",
+    "item": "conv-42#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-42:266": {
+    "kind": "chain",
+    "item": "conv-42#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-42:269": {
+    "kind": "direct",
+    "item": "conv-42#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-42:268": {
+    "kind": "chain",
+    "item": "conv-42#P14",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-43:247": {
+    "kind": "direct",
+    "item": "conv-43#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:244": {
+    "kind": "chain",
+    "item": "conv-43#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-43:243": {
+    "kind": "direct",
+    "item": "conv-43#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:245": {
+    "kind": "direct",
+    "item": "conv-43#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-43:246": {
+    "kind": "chain",
+    "item": "conv-43#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-43:242": {
+    "kind": "chain",
+    "item": "conv-43#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:165": {
+    "kind": "direct",
+    "item": "conv-44#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-44:162": {
+    "kind": "chain",
+    "item": "conv-44#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:160": {
+    "kind": "chain",
+    "item": "conv-44#P5",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-44:158": {
+    "kind": "chain",
+    "item": "conv-44#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:163": {
+    "kind": "direct",
+    "item": "conv-44#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-44:161": {
+    "kind": "direct",
+    "item": "conv-44#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-44:164": {
+    "kind": "chain",
+    "item": "conv-44#P11",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-44:159": {
+    "kind": "direct",
+    "item": "conv-44#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-47:192": {
+    "kind": "chain",
+    "item": "conv-47#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-47:190": {
+    "kind": "chain",
+    "item": "conv-47#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-47:194": {
+    "kind": "chain",
+    "item": "conv-47#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-47:195": {
+    "kind": "direct",
+    "item": "conv-47#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-47:193": {
+    "kind": "direct",
+    "item": "conv-47#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-47:191": {
+    "kind": "direct",
+    "item": "conv-47#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:241": {
+    "kind": "chain",
+    "item": "conv-48#P2",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-48:242": {
+    "kind": "direct",
+    "item": "conv-48#P2",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-48:239": {
+    "kind": "chain",
+    "item": "conv-48#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:244": {
+    "kind": "direct",
+    "item": "conv-48#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:243": {
+    "kind": "chain",
+    "item": "conv-48#P5",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:248": {
+    "kind": "direct",
+    "item": "conv-48#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:246": {
+    "kind": "direct",
+    "item": "conv-48#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:245": {
+    "kind": "chain",
+    "item": "conv-48#P7",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-48:240": {
+    "kind": "direct",
+    "item": "conv-48#P0",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-48:247": {
+    "kind": "chain",
+    "item": "conv-48#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:199": {
+    "kind": "direct",
+    "item": "conv-49#P6",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:197": {
+    "kind": "direct",
+    "item": "conv-49#P2",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:205": {
+    "kind": "direct",
+    "item": "conv-49#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-49:203": {
+    "kind": "direct",
+    "item": "conv-49#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-49:200": {
+    "kind": "chain",
+    "item": "conv-49#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:204": {
+    "kind": "chain",
+    "item": "conv-49#P13",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-49:198": {
+    "kind": "chain",
+    "item": "conv-49#P6",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:201": {
+    "kind": "direct",
+    "item": "conv-49#P8",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-49:196": {
+    "kind": "chain",
+    "item": "conv-49#P2",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-49:202": {
+    "kind": "chain",
+    "item": "conv-49#P10",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-50:205": {
+    "kind": "direct",
+    "item": "conv-50#P4",
+    "J": false,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-50:206": {
+    "kind": "chain",
+    "item": "conv-50#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": true,
+    "hard": false
+   },
+   "conv-50:204": {
+    "kind": "chain",
+    "item": "conv-50#P4",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   },
+   "conv-50:209": {
+    "kind": "direct",
+    "item": "conv-50#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": true
+   },
+   "conv-50:207": {
+    "kind": "direct",
+    "item": "conv-50#P12",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round0",
+    "name_term": false,
+    "hard": false
+   },
+   "conv-50:208": {
+    "kind": "chain",
+    "item": "conv-50#P14",
+    "J": true,
+    "hop2_ctx": true,
+    "hop1_ctx": true,
+    "via": "round1",
+    "name_term": true,
+    "hard": true
+   }
+  }
+ }
+}
