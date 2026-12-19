@@ -1,0 +1,102 @@
+{
+ "conv-26_409b42fe881e_chunks.f16.npy": {
+  "tokens": 20994,
+  "requests": 1,
+  "cost_usd": 0.00042
+ },
+ "conv-26_q.f16.npy": {
+  "tokens": 620,
+  "requests": 1,
+  "cost_usd": 1.2e-05
+ },
+ "conv-30_838863e9b083_chunks.f16.npy": {
+  "tokens": 16978,
+  "requests": 1,
+  "cost_usd": 0.00034
+ },
+ "conv-30_q.f16.npy": {
+  "tokens": 383,
+  "requests": 1,
+  "cost_usd": 8e-06
+ },
+ "conv-41_91b2be299283_chunks.f16.npy": {
+  "tokens": 31979,
+  "requests": 2,
+  "cost_usd": 0.00064
+ },
+ "conv-41_q.f16.npy": {
+  "tokens": 552,
+  "requests": 1,
+  "cost_usd": 1.1e-05
+ },
+ "conv-42_81c617d2dec0_chunks.f16.npy": {
+  "tokens": 28526,
+  "requests": 1,
+  "cost_usd": 0.000571
+ },
+ "conv-42_q.f16.npy": {
+  "tokens": 771,
+  "requests": 1,
+  "cost_usd": 1.5e-05
+ },
+ "conv-43_bd65dfc20190_chunks.f16.npy": {
+  "tokens": 31652,
+  "requests": 2,
+  "cost_usd": 0.000633
+ },
+ "conv-43_q.f16.npy": {
+  "tokens": 572,
+  "requests": 1,
+  "cost_usd": 1.1e-05
+ },
+ "conv-44_a8fa910385fa_chunks.f16.npy": {
+  "tokens": 31273,
+  "requests": 2,
+  "cost_usd": 0.000625
+ },
+ "conv-44_q.f16.npy": {
+  "tokens": 616,
+  "requests": 1,
+  "cost_usd": 1.2e-05
+ },
+ "conv-47_32ef2a0c91cb_chunks.f16.npy": {
+  "tokens": 30824,
+  "requests": 2,
+  "cost_usd": 0.000616
+ },
+ "conv-47_q.f16.npy": {
+  "tokens": 591,
+  "requests": 1,
+  "cost_usd": 1.2e-05
+ },
+ "conv-48_5a2e99ea19a8_chunks.f16.npy": {
+  "tokens": 29953,
+  "requests": 2,
+  "cost_usd": 0.000599
+ },
+ "conv-48_q.f16.npy": {
+  "tokens": 743,
+  "requests": 1,
+  "cost_usd": 1.5e-05
+ },
+ "conv-49_00252fce6e63_chunks.f16.npy": {
+  "tokens": 23993,
+  "requests": 1,
+  "cost_usd": 0.00048
+ },
+ "conv-49_q.f16.npy": {
+  "tokens": 795,
+  "requests": 1,
+  "cost_usd": 1.6e-05
+ },
+ "conv-50_55706de6033f_chunks.f16.npy": {
+  "tokens": 29031,
+  "requests": 2,
+  "cost_usd": 0.000581
+ },
+ "conv-50_q.f16.npy": {
+  "tokens": 662,
+  "requests": 1,
+  "cost_usd": 1.3e-05
+ }
+}

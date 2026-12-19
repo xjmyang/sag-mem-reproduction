@@ -1,0 +1,270 @@
+{
+ "ALL": {
+  "n": 1000,
+  "sag2_oracle": [
+   {
+    "ae": 0.433,
+    "reached": 99.9
+   },
+   {
+    "ae": 0.781,
+    "reached": 198.0
+   },
+   {
+    "ae": 0.81,
+    "reached": 296.3
+   }
+  ],
+  "sag2_oracle_vs_rrf300": {
+   "variant_only": 122,
+   "rrf300_only": 98,
+   "p": 0.12078552644297025
+  },
+  "fus_sag_oracle": [
+   {
+    "ae": 0.669,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.888,
+    "reached": 197.6
+   },
+   {
+    "ae": 0.898,
+    "reached": 295.9
+   }
+  ],
+  "fus_sag_oracle_vs_rrf300": {
+   "variant_only": 138,
+   "rrf300_only": 26,
+   "p": 1.2367359679945e-19
+  },
+  "fus_sag_nojudge": [
+   {
+    "ae": 0.669,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.842,
+    "reached": 196.0
+   },
+   {
+    "ae": 0.851,
+    "reached": 294.2
+   }
+  ],
+  "fus_sag_nojudge_vs_rrf300": {
+   "variant_only": 100,
+   "rrf300_only": 35,
+   "p": 1.940951479556693e-08
+  },
+  "rrf@100": 0.669,
+  "rrf@200": 0.748,
+  "rrf@300": 0.786,
+  "dense@100": 0.681,
+  "dense@200": 0.758,
+  "dense@300": 0.792,
+  "sag2_real_ae10": 0.695
+ },
+ "2hop": {
+  "n": 518,
+  "sag2_oracle": [
+   {
+    "ae": 0.5734,
+    "reached": 99.9
+   },
+   {
+    "ae": 0.8958,
+    "reached": 197.7
+   },
+   {
+    "ae": 0.9035,
+    "reached": 294.9
+   }
+  ],
+  "sag2_oracle_vs_rrf300": {
+   "variant_only": 56,
+   "rrf300_only": 29,
+   "p": 0.004511640408355218
+  },
+  "fus_sag_oracle": [
+   {
+    "ae": 0.7722,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.9537,
+    "reached": 197.1
+   },
+   {
+    "ae": 0.9537,
+    "reached": 295.1
+   }
+  ],
+  "fus_sag_oracle_vs_rrf300": {
+   "variant_only": 59,
+   "rrf300_only": 6,
+   "p": 4.964650327128617e-12
+  },
+  "fus_sag_nojudge": [
+   {
+    "ae": 0.7722,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.9228,
+    "reached": 194.0
+   },
+   {
+    "ae": 0.9228,
+    "reached": 291.8
+   }
+  ],
+  "fus_sag_nojudge_vs_rrf300": {
+   "variant_only": 48,
+   "rrf300_only": 11,
+   "p": 1.2416282261784595e-06
+  },
+  "rrf@100": 0.7722,
+  "rrf@200": 0.8282,
+  "rrf@300": 0.8514,
+  "dense@100": 0.7992,
+  "dense@200": 0.8494,
+  "dense@300": 0.8726,
+  "sag2_real_ae10": 0.8707
+ },
+ "3hop": {
+  "n": 316,
+  "sag2_oracle": [
+   {
+    "ae": 0.3734,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.7563,
+    "reached": 197.8
+   },
+   {
+    "ae": 0.7848,
+    "reached": 297.4
+   }
+  ],
+  "sag2_oracle_vs_rrf300": {
+   "variant_only": 35,
+   "rrf300_only": 40,
+   "p": 0.644463913894226
+  },
+  "fus_sag_oracle": [
+   {
+    "ae": 0.6772,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.9114,
+    "reached": 197.3
+   },
+   {
+    "ae": 0.9146,
+    "reached": 295.9
+   }
+  ],
+  "fus_sag_oracle_vs_rrf300": {
+   "variant_only": 43,
+   "rrf300_only": 7,
+   "p": 2.098677427397888e-07
+  },
+  "fus_sag_nojudge": [
+   {
+    "ae": 0.6772,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.8513,
+    "reached": 197.9
+   },
+   {
+    "ae": 0.8639,
+    "reached": 296.0
+   }
+  ],
+  "fus_sag_nojudge_vs_rrf300": {
+   "variant_only": 31,
+   "rrf300_only": 11,
+   "p": 0.002887247974285856
+  },
+  "rrf@100": 0.6772,
+  "rrf@200": 0.7627,
+  "rrf@300": 0.8006,
+  "dense@100": 0.6867,
+  "dense@200": 0.7658,
+  "dense@300": 0.8133,
+  "sag2_real_ae10": 0.6234
+ },
+ "4hop": {
+  "n": 166,
+  "sag2_oracle": [
+   {
+    "ae": 0.1084,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.4699,
+    "reached": 199.0
+   },
+   {
+    "ae": 0.5663,
+    "reached": 298.4
+   }
+  ],
+  "sag2_oracle_vs_rrf300": {
+   "variant_only": 31,
+   "rrf300_only": 29,
+   "p": 0.8974218269914305
+  },
+  "fus_sag_oracle": [
+   {
+    "ae": 0.3313,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.6386,
+    "reached": 199.5
+   },
+   {
+    "ae": 0.6928,
+    "reached": 298.1
+   }
+  ],
+  "fus_sag_oracle_vs_rrf300": {
+   "variant_only": 36,
+   "rrf300_only": 13,
+   "p": 0.001402688503695515
+  },
+  "fus_sag_nojudge": [
+   {
+    "ae": 0.3313,
+    "reached": 100.0
+   },
+   {
+    "ae": 0.5723,
+    "reached": 198.9
+   },
+   {
+    "ae": 0.6024,
+    "reached": 298.1
+   }
+  ],
+  "fus_sag_nojudge_vs_rrf300": {
+   "variant_only": 21,
+   "rrf300_only": 13,
+   "p": 0.22948101302608848
+  },
+  "rrf@100": 0.3313,
+  "rrf@200": 0.4699,
+  "rrf@300": 0.5542,
+  "dense@100": 0.3012,
+  "dense@200": 0.4578,
+  "dense@300": 0.5,
+  "sag2_real_ae10": 0.2831
+ }
+}

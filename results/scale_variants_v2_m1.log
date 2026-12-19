@@ -1,0 +1,55 @@
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:44: SyntaxWarning: invalid escape sequence '\.'
+  re_han_default = re.compile("([\u4E00-\u9FD5a-zA-Z0-9+#&\._%\-]+)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:46: SyntaxWarning: invalid escape sequence '\s'
+  re_skip_default = re.compile("(\r\n|\s)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/finalseg/__init__.py:78: SyntaxWarning: invalid escape sequence '\.'
+  re_skip = re.compile("([a-zA-Z0-9]+(?:\.\d+)?%?)")
+1 00ca467f chunks=3440 elapsed=135s
+2 031748ae chunks=3251 elapsed=210s
+3 08e075c7 chunks=3220 elapsed=279s
+4 15745da0 chunks=3106 elapsed=337s
+5 1a1907b4 chunks=3256 elapsed=397s
+6 1d4da289 chunks=3365 elapsed=460s
+7 2318644b chunks=3283 elapsed=518s
+8 2c63a862 chunks=3291 elapsed=574s
+9 2ebe6c90 chunks=3206 elapsed=630s
+10 3e321797 chunks=3299 elapsed=691s
+11 4dfccbf7 chunks=3242 elapsed=747s
+12 51c32626 chunks=3172 elapsed=800s
+13 6aeb4375 chunks=3404 elapsed=859s
+14 6c49646a chunks=3218 elapsed=914s
+15 6e984301 chunks=3311 elapsed=971s
+16 7024f17c chunks=3224 elapsed=1024s
+17 71017277 chunks=3170 elapsed=1073s
+18 71a3fd6b chunks=3209 elapsed=1126s
+19 86b68151 chunks=3302 elapsed=1176s
+20 8979f9ec chunks=3363 elapsed=1229s
+21 8a137a7f chunks=3205 elapsed=1279s
+22 8b9d4367 chunks=3388 elapsed=1341s
+23 92a0aa75 chunks=3392 elapsed=1395s
+24 9aaed6a3 chunks=3456 elapsed=1448s
+25 a08a253f chunks=3068 elapsed=1496s
+26 a89d7624 chunks=3264 elapsed=1548s
+27 b29f3365 chunks=3191 elapsed=1597s
+28 ba61f0b9 chunks=3186 elapsed=1644s
+29 c6853660 chunks=3143 elapsed=1697s
+30 cc5ded98 chunks=3234 elapsed=1750s
+31 d3ab962e chunks=3352 elapsed=1805s
+32 dccbc061 chunks=3088 elapsed=1851s
+33 e3038f8c chunks=3418 elapsed=1909s
+34 e66b632c chunks=3263 elapsed=1962s
+35 e9327a54 chunks=3268 elapsed=2019s
+36 eeda8a6d chunks=3380 elapsed=2076s
+37 efc3f7c2 chunks=3258 elapsed=2125s
+38 f35224e0 chunks=3267 elapsed=2176s
+39 faba32e5 chunks=3445 elapsed=2226s
+40 gpt4_15e38248 chunks=3256 elapsed=2280s
+41 gpt4_194be4b3 chunks=3127 elapsed=2330s
+42 gpt4_1d80365e chunks=3274 elapsed=2384s
+43 gpt4_2f584639 chunks=3400 elapsed=2436s
+44 gpt4_68e94287 chunks=3159 elapsed=2485s
+45 gpt4_8279ba03 chunks=3315 elapsed=2538s
+46 gpt4_c27434e8 chunks=3217 elapsed=2589s
+47 gpt4_d84a3211 chunks=3293 elapsed=2641s
+48 gpt4_f49edff3 chunks=3233 elapsed=2695s
+finished: 48 questions written, 0 skipped (embeddings not ready)

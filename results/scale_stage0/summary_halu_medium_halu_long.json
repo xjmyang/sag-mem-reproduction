@@ -1,0 +1,242 @@
+{
+ "ALL": {
+  "halu_medium": {
+   "n": 2639,
+   "chunks": 977,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.978,
+   "ssO": 0.991,
+   "sall0": 0.977,
+   "sallO": 0.99,
+   ">20": 0.0,
+   "gold_sess_mean": 1.1
+  },
+  "halu_long": {
+   "n": 2639,
+   "chunks": 2583,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.976,
+   "ssO": 0.992,
+   "sall0": 0.975,
+   "sallO": 0.992,
+   ">20": 0.0,
+   "gold_sess_mean": 1.1
+  },
+  "p_sall0": {
+   "lost": 17,
+   "gained": 10,
+   "p": 0.24778856337070465
+  },
+  "p_sallO": {
+   "lost": 9,
+   "gained": 14,
+   "p": 0.4048728942871094
+  }
+ },
+ "Basic Fact Recall": {
+  "halu_medium": {
+   "n": 746,
+   "chunks": 975,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.991,
+   "ssO": 0.996,
+   "sall0": 0.992,
+   "sallO": 0.996,
+   ">20": 0.0,
+   "gold_sess_mean": 1.01
+  },
+  "halu_long": {
+   "n": 746,
+   "chunks": 2583,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.992,
+   "ssO": 0.996,
+   "sall0": 0.992,
+   "sallO": 0.996,
+   ">20": 0.0,
+   "gold_sess_mean": 1.01
+  },
+  "p_sall0": {
+   "lost": 1,
+   "gained": 1,
+   "p": 1.0
+  },
+  "p_sallO": {
+   "lost": 1,
+   "gained": 1,
+   "p": 1.0
+  }
+ },
+ "Dynamic Update": {
+  "halu_medium": {
+   "n": 180,
+   "chunks": 998,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.899,
+   "ssO": 0.954,
+   "sall0": 0.883,
+   "sallO": 0.944,
+   ">20": 0.0,
+   "gold_sess_mean": 1.21
+  },
+  "halu_long": {
+   "n": 180,
+   "chunks": 2593,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.894,
+   "ssO": 0.977,
+   "sall0": 0.878,
+   "sallO": 0.972,
+   ">20": 0.0,
+   "gold_sess_mean": 1.21
+  },
+  "p_sall0": {
+   "lost": 4,
+   "gained": 3,
+   "p": 1.0
+  },
+  "p_sallO": {
+   "lost": 1,
+   "gained": 6,
+   "p": 0.125
+  }
+ },
+ "Generalization & Application": {
+  "halu_medium": {
+   "n": 746,
+   "chunks": 973,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.975,
+   "ssO": 0.988,
+   "sall0": 0.973,
+   "sallO": 0.987,
+   ">20": 0.0,
+   "gold_sess_mean": 1.13
+  },
+  "halu_long": {
+   "n": 746,
+   "chunks": 2582,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.978,
+   "ssO": 0.993,
+   "sall0": 0.975,
+   "sallO": 0.992,
+   ">20": 0.0,
+   "gold_sess_mean": 1.13
+  },
+  "p_sall0": {
+   "lost": 4,
+   "gained": 5,
+   "p": 1.0
+  },
+  "p_sallO": {
+   "lost": 2,
+   "gained": 6,
+   "p": 0.2890625
+  }
+ },
+ "Memory Conflict": {
+  "halu_medium": {
+   "n": 769,
+   "chunks": 976,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.992,
+   "ssO": 0.996,
+   "sall0": 0.992,
+   "sallO": 0.996,
+   ">20": 0.0,
+   "gold_sess_mean": 1.03
+  },
+  "halu_long": {
+   "n": 769,
+   "chunks": 2582,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.992,
+   "ssO": 0.997,
+   "sall0": 0.992,
+   "sallO": 0.997,
+   ">20": 0.0,
+   "gold_sess_mean": 1.03
+  },
+  "p_sall0": {
+   "lost": 1,
+   "gained": 1,
+   "p": 1.0
+  },
+  "p_sallO": {
+   "lost": 0,
+   "gained": 1,
+   "p": 1.0
+  }
+ },
+ "Multi-hop Inference": {
+  "halu_medium": {
+   "n": 198,
+   "chunks": 976,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.977,
+   "ssO": 0.997,
+   "sall0": 0.965,
+   "sallO": 0.995,
+   ">20": 0.0,
+   "gold_sess_mean": 1.56
+  },
+  "halu_long": {
+   "n": 198,
+   "chunks": 2588,
+   "ch0": null,
+   "chO": null,
+   "all0": null,
+   "allO": null,
+   "ss0": 0.951,
+   "ssO": 0.981,
+   "sall0": 0.929,
+   "sallO": 0.97,
+   ">20": 0.0,
+   "gold_sess_mean": 1.56
+  },
+  "p_sall0": {
+   "lost": 7,
+   "gained": 0,
+   "p": 0.015625
+  },
+  "p_sallO": {
+   "lost": 5,
+   "gained": 0,
+   "p": 0.0625
+  }
+ }
+}

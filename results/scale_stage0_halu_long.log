@@ -1,0 +1,26 @@
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:44: SyntaxWarning: invalid escape sequence '\.'
+  re_han_default = re.compile("([\u4E00-\u9FD5a-zA-Z0-9+#&\._%\-]+)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:46: SyntaxWarning: invalid escape sequence '\s'
+  re_skip_default = re.compile("(\r\n|\s)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/finalseg/__init__.py:78: SyntaxWarning: invalid escape sequence '\.'
+  re_skip = re.compile("([a-zA-Z0-9]+(?:\.\d+)?%?)")
+1 2f1f897e-d67f-dbc5-6a7b-b7634a9e294f chunks=2519 build=41.6s q=125 elapsed=347s
+2 8ece194a-885c-8e0c-359e-93a97220252c chunks=2633 build=42.4s q=147 elapsed=814s
+3 6106afc1-6ad6-c821-3f0f-b491e3e0b833 chunks=2520 build=42.7s q=126 elapsed=1174s
+4 5c005ed8-0d18-99f8-a20e-6a776a7ea30a chunks=2593 build=45.5s q=145 elapsed=1607s
+5 ed9b924b-6bc0-67f9-67a1-a36401dd1782 chunks=2615 build=46.3s q=145 elapsed=2044s
+6 2f4b4206-20bc-19a5-a5ed-4d110f91f4db chunks=2508 build=44.4s q=115 elapsed=2379s
+7 ffccb278-6ad3-7c1b-e682-44543d5a12cb chunks=2645 build=44.4s q=155 elapsed=2813s
+8 dd27d8ab-7d2d-acbe-de11-9bc249ea3829 chunks=2575 build=40.9s q=141 elapsed=3202s
+9 d850d98b-ba45-3fd5-e3fa-2104b6724e10 chunks=2441 build=40.6s q=109 elapsed=3508s
+10 2e36c193-a605-8cc7-70ff-80b2336d4980 chunks=2598 build=42.3s q=136 elapsed=3899s
+11 91b283d7-7236-3b83-abeb-f0a159564f45 chunks=2503 build=41.1s q=102 elapsed=4189s
+12 d96baf54-00e3-afee-239c-1f3ef9054095 chunks=2645 build=41.7s q=143 elapsed=4594s
+13 4fd09df4-d0df-ff7e-bb39-5f4faedfac2c chunks=2522 build=40.9s q=118 elapsed=4922s
+14 1b846c59-456e-9550-dffd-4d23f1eca81f chunks=2642 build=42.3s q=149 elapsed=5351s
+15 bde53a03-5db5-ec95-ed7a-37b16b358336 chunks=2538 build=39.4s q=123 elapsed=5691s
+16 52e6d9cd-f63e-4065-cbaf-a20347590e07 chunks=2517 build=40.8s q=113 elapsed=6004s
+17 348492a7-cfe4-ee1d-73c3-c276d6ba8277 chunks=2618 build=41.2s q=140 elapsed=6400s
+18 42f702e3-750c-1acc-9101-051f1f75991e chunks=2612 build=41.4s q=121 elapsed=6750s
+19 6b005479-e3b6-02fc-e52d-3a41eb0cf288 chunks=2716 build=42.2s q=155 elapsed=7193s
+20 9ca7c5ff-487c-ba5d-04f6-05f27d35ba2a chunks=2574 build=39.9s q=131 elapsed=7563s

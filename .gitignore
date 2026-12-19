@@ -19,3 +19,5 @@ __pycache__/
 
 # large per-question run files are committed gzipped as run.jsonl.gz
 results/**/run.jsonl
+data/lme/
+data/halumem/

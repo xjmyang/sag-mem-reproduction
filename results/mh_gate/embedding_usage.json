@@ -1,0 +1,22 @@
+{
+ "musique_06c5bbece8dd_docs.f16.npy": {
+  "tokens": 1348035,
+  "requests": 59,
+  "cost_usd": 0.02696
+ },
+ "musique_06c5bbece8dd_q.f16.npy": {
+  "tokens": 21282,
+  "requests": 2,
+  "cost_usd": 0.00043
+ },
+ "2wikimultihopqa_9e1b555b9f45_docs.f16.npy": {
+  "tokens": 682480,
+  "requests": 28,
+  "cost_usd": 0.01365
+ },
+ "2wikimultihopqa_9e1b555b9f45_q.f16.npy": {
+  "tokens": 16873,
+  "requests": 2,
+  "cost_usd": 0.00034
+ }
+}

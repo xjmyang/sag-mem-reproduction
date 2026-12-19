@@ -1,0 +1,6 @@
+{
+ "model": "text-embedding-3-small",
+ "tokens": 98790792,
+ "requests": 4796,
+ "cost_usd": 1.9758
+}

@@ -1,0 +1,26 @@
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:44: SyntaxWarning: invalid escape sequence '\.'
+  re_han_default = re.compile("([\u4E00-\u9FD5a-zA-Z0-9+#&\._%\-]+)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/__init__.py:46: SyntaxWarning: invalid escape sequence '\s'
+  re_skip_default = re.compile("(\r\n|\s)", re.U)
+/home/claude/Work/SAG/.venv/lib/python3.12/site-packages/jieba/finalseg/__init__.py:78: SyntaxWarning: invalid escape sequence '\.'
+  re_skip = re.compile("([a-zA-Z0-9]+(?:\.\d+)?%?)")
+1 2f1f897e-d67f-dbc5-6a7b-b7634a9e294f chunks=894 build=10.4s q=125 elapsed=112s
+2 8ece194a-885c-8e0c-359e-93a97220252c chunks=1042 build=10.9s q=147 elapsed=260s
+3 6106afc1-6ad6-c821-3f0f-b491e3e0b833 chunks=841 build=9.1s q=126 elapsed=359s
+4 5c005ed8-0d18-99f8-a20e-6a776a7ea30a chunks=1034 build=12.2s q=145 elapsed=504s
+5 ed9b924b-6bc0-67f9-67a1-a36401dd1782 chunks=951 build=10.2s q=145 elapsed=632s
+6 2f4b4206-20bc-19a5-a5ed-4d110f91f4db chunks=921 build=10.9s q=115 elapsed=736s
+7 ffccb278-6ad3-7c1b-e682-44543d5a12cb chunks=1119 build=12.5s q=155 elapsed=914s
+8 dd27d8ab-7d2d-acbe-de11-9bc249ea3829 chunks=965 build=14.5s q=141 elapsed=1059s
+9 d850d98b-ba45-3fd5-e3fa-2104b6724e10 chunks=765 build=9.2s q=109 elapsed=1146s
+10 2e36c193-a605-8cc7-70ff-80b2336d4980 chunks=1000 build=11.5s q=136 elapsed=1282s
+11 91b283d7-7236-3b83-abeb-f0a159564f45 chunks=853 build=9.9s q=102 elapsed=1371s
+12 d96baf54-00e3-afee-239c-1f3ef9054095 chunks=1070 build=12.9s q=143 elapsed=1527s
+13 4fd09df4-d0df-ff7e-bb39-5f4faedfac2c chunks=897 build=10.6s q=118 elapsed=1640s
+14 1b846c59-456e-9550-dffd-4d23f1eca81f chunks=1017 build=12.4s q=149 elapsed=1794s
+15 bde53a03-5db5-ec95-ed7a-37b16b358336 chunks=899 build=10.9s q=123 elapsed=1911s
+16 52e6d9cd-f63e-4065-cbaf-a20347590e07 chunks=831 build=10.0s q=113 elapsed=2007s
+17 348492a7-cfe4-ee1d-73c3-c276d6ba8277 chunks=1080 build=12.6s q=140 elapsed=2165s
+18 42f702e3-750c-1acc-9101-051f1f75991e chunks=1026 build=13.2s q=121 elapsed=2298s
+19 6b005479-e3b6-02fc-e52d-3a41eb0cf288 chunks=1167 build=14.8s q=155 elapsed=2485s
+20 9ca7c5ff-487c-ba5d-04f6-05f27d35ba2a chunks=957 build=11.7s q=131 elapsed=2614s

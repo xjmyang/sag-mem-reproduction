@@ -7,7 +7,9 @@
 
 所有实验记录都在仓库里，包括每题的检索证据、回答、判分、API 用量和日志。
 
-> 时间：2026-12-14 至 2026-12-17。
+> **最新进展（2026-12-19）**：结论是要训练一个小模型替代 JEV 做证据挑选，交接文档见 [docs/SELECTOR_HANDOFF.md](docs/SELECTOR_HANDOFF.md)，下文第 3.7 节是摘要。
+>
+> 时间：2026-12-14 至 2026-12-19。
 > 模型：Reader 和 Judge 都用 gpt-4o-mini，JEV 用 `jev-1.14.0`（经 relayrouter）。
 > 总花费：约 \$4.66（按列表价折算）。
 
@@ -185,6 +187,16 @@ SAG-Mem 的思路是不建图：
 - **单跳题也受影响：** 在 +9 语料、k=100 时，问题里直接写出名字的直接题，候选池召回降到 58.7%。
 - **下一步：** 付费阶段用同类型的干扰事实，跑真实 JEV、SAG + dense 混合召回、图基线和 Full Context。要回答的问题是：图能否靠关系感知的选边，在高扇出节点上选中正确的边。
 
+### 3.7 后续（2026-12-17 至 12-19）：规模、维基多跳、和融合检索对比、换掉 JEV → [docs/SELECTOR_HANDOFF.md](docs/SELECTOR_HANDOFF.md)
+
+方向调整为：我们自己的记忆系统已经是 BM25 + 向量融合检索，只有先找到融合检索明显吃亏的题型，才值得引入 SAG 式模块。
+
+- **LongMemEval M（约 3,260 块 / 题）**：交 20 条时，纯向量检索 83.4，不低于原版 SAG 的理想上限 82.2。这类题不需要图（[docs/SCALE_VARIANTS.md](docs/SCALE_VARIANTS.md)）。
+- **维基多跳（2Wiki、MuSiQue）**：2Wiki 上融合检索明显不如 SAG2；在融合检索后加 SAG 实体扩展（不用模型挑种子），候选覆盖从 71.1 / 78.6 升到 93.0 / 85.1（[docs/MH_GATE.md](docs/MH_GATE.md)）。
+- **LoCoMo 对齐对比**：交 20 条、token 对齐时，真实 SAG-Mem 79.2，显著高于融合 65.7 和纯向量 70.0。但优势来自 JEV 挑选：同样约 97 条候选，SAG 池覆盖 83.5，融合池 92.3（[docs/LOCOMO_FUSION.md](docs/LOCOMO_FUSION.md)）。
+- **换掉 JEV**：gpt-4o-mini 在同一个候选池上比 JEV 低约 9 个百分点；现成重排器在多跳题上低 20 多个百分点。
+- **下一步**：训练一个小模型替代 JEV 做证据挑选。任务定义、可直接使用的数据（`results/selector_data/`）、评测脚本（`scripts/eval_selector.py`）和 SFT / RL 建议见 [docs/SELECTOR_HANDOFF.md](docs/SELECTOR_HANDOFF.md)。
+
 ---
 
 ## 4. 结论
@@ -228,7 +240,11 @@ SAG-Mem 的思路是不建图：
 | 阶段 1 | 282×3 + 321 + 20 | \$2.05 | 每题成本不随语料增大：约 \$0.17/100 题 |
 | 链式题（植入、校验、运行、回放） | 92×3 + 92×3 | \$1.11 | |
 | 高扇出免费阶段 | 46 实体 × 2 种语料 | \$0 | 只做检索，不调 API |
-| **合计** | | **约 \$4.66** | |
+| **小计（3.1–3.6）** | | **约 \$4.66** | |
+| 3.7：LongMemEval 向量（text-embedding-3-small） | 32.7 万段文本 | 约 \$3.0 | 含一次中断造成的约 \$1 浪费 |
+| 3.7：维基多跳向量、LoCoMo 向量 | | \$0.046 | |
+| 3.7：gpt-4o-mini 挑选器试跑 | 68 题 × 2 个候选池 | \$0.53 | |
+| **合计** | | **约 \$8.2** | |
 
 构建 / 检索 / 回答三个阶段与 Mem0、Zep、E2-Mem 的成本对比见 [docs/COST_COMPARISON.md](docs/COST_COMPARISON.md)。
 

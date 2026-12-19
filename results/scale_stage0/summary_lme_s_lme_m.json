@@ -1,0 +1,282 @@
+{
+ "ALL": {
+  "lme_s": {
+   "n": 157,
+   "chunks": 331,
+   "ch0": 0.873,
+   "chO": 0.938,
+   "all0": 0.854,
+   "allO": 0.924,
+   "ss0": 0.986,
+   "ssO": 0.997,
+   "sall0": 0.975,
+   "sallO": 0.994,
+   ">20": 0.0,
+   "gold_sess_mean": 1.87
+  },
+  "lme_m": {
+   "n": 157,
+   "chunks": 3262,
+   "ch0": 0.815,
+   "chO": 0.866,
+   "all0": 0.777,
+   "allO": 0.822,
+   "ss0": 0.932,
+   "ssO": 0.959,
+   "sall0": 0.892,
+   "sallO": 0.93,
+   ">20": 0.0,
+   "gold_sess_mean": 1.87
+  },
+  "p_sall0": {
+   "lost": 13,
+   "gained": 0,
+   "p": 0.000244140625
+  },
+  "p_sallO": {
+   "lost": 10,
+   "gained": 0,
+   "p": 0.001953125
+  }
+ },
+ "knowledge-update": {
+  "lme_s": {
+   "n": 24,
+   "chunks": 330,
+   "ch0": 1.0,
+   "chO": 1.0,
+   "all0": 1.0,
+   "allO": 1.0,
+   "ss0": 1.0,
+   "ssO": 1.0,
+   "sall0": 1.0,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 2.0
+  },
+  "lme_m": {
+   "n": 24,
+   "chunks": 3270,
+   "ch0": 0.938,
+   "chO": 0.938,
+   "all0": 0.875,
+   "allO": 0.875,
+   "ss0": 1.0,
+   "ssO": 1.0,
+   "sall0": 1.0,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 2.0
+  },
+  "p_sall0": {
+   "lost": 0,
+   "gained": 0,
+   "p": 1.0
+  },
+  "p_sallO": {
+   "lost": 0,
+   "gained": 0,
+   "p": 1.0
+  }
+ },
+ "multi-session": {
+  "lme_s": {
+   "n": 41,
+   "chunks": 331,
+   "ch0": 0.777,
+   "chO": 0.883,
+   "all0": 0.683,
+   "allO": 0.854,
+   "ss0": 0.971,
+   "ssO": 0.99,
+   "sall0": 0.927,
+   "sallO": 0.976,
+   ">20": 0.0,
+   "gold_sess_mean": 2.56
+  },
+  "lme_m": {
+   "n": 41,
+   "chunks": 3262,
+   "ch0": 0.689,
+   "chO": 0.786,
+   "all0": 0.537,
+   "allO": 0.659,
+   "ss0": 0.867,
+   "ssO": 0.933,
+   "sall0": 0.732,
+   "sallO": 0.854,
+   ">20": 0.0,
+   "gold_sess_mean": 2.56
+  },
+  "p_sall0": {
+   "lost": 8,
+   "gained": 0,
+   "p": 0.0078125
+  },
+  "p_sallO": {
+   "lost": 5,
+   "gained": 0,
+   "p": 0.0625
+  }
+ },
+ "single-session-assistant": {
+  "lme_s": {
+   "n": 19,
+   "chunks": 332,
+   "ch0": 1.0,
+   "chO": 1.0,
+   "all0": 1.0,
+   "allO": 1.0,
+   "ss0": 1.0,
+   "ssO": 1.0,
+   "sall0": 1.0,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 1.0
+  },
+  "lme_m": {
+   "n": 19,
+   "chunks": 3314,
+   "ch0": 1.0,
+   "chO": 1.0,
+   "all0": 1.0,
+   "allO": 1.0,
+   "ss0": 1.0,
+   "ssO": 1.0,
+   "sall0": 1.0,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 1.0
+  },
+  "p_sall0": {
+   "lost": 0,
+   "gained": 0,
+   "p": 1.0
+  },
+  "p_sallO": {
+   "lost": 0,
+   "gained": 0,
+   "p": 1.0
+  }
+ },
+ "single-session-preference": {
+  "lme_s": {
+   "n": 10,
+   "chunks": 333,
+   "ch0": 0.769,
+   "chO": 0.846,
+   "all0": 0.7,
+   "allO": 0.8,
+   "ss0": 1.0,
+   "ssO": 1.0,
+   "sall0": 1.0,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 1.0
+  },
+  "lme_m": {
+   "n": 10,
+   "chunks": 3207,
+   "ch0": 0.692,
+   "chO": 0.692,
+   "all0": 0.6,
+   "allO": 0.6,
+   "ss0": 1.0,
+   "ssO": 1.0,
+   "sall0": 1.0,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 1.0
+  },
+  "p_sall0": {
+   "lost": 0,
+   "gained": 0,
+   "p": 1.0
+  },
+  "p_sallO": {
+   "lost": 0,
+   "gained": 0,
+   "p": 1.0
+  }
+ },
+ "single-session-user": {
+  "lme_s": {
+   "n": 21,
+   "chunks": 328,
+   "ch0": 1.0,
+   "chO": 1.0,
+   "all0": 1.0,
+   "allO": 1.0,
+   "ss0": 1.0,
+   "ssO": 1.0,
+   "sall0": 1.0,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 1.0
+  },
+  "lme_m": {
+   "n": 21,
+   "chunks": 3234,
+   "ch0": 1.0,
+   "chO": 1.0,
+   "all0": 1.0,
+   "allO": 1.0,
+   "ss0": 1.0,
+   "ssO": 1.0,
+   "sall0": 1.0,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 1.0
+  },
+  "p_sall0": {
+   "lost": 0,
+   "gained": 0,
+   "p": 1.0
+  },
+  "p_sallO": {
+   "lost": 0,
+   "gained": 0,
+   "p": 1.0
+  }
+ },
+ "temporal-reasoning": {
+  "lme_s": {
+   "n": 42,
+   "chunks": 333,
+   "ch0": 0.874,
+   "chO": 0.954,
+   "all0": 0.833,
+   "allO": 0.905,
+   "ss0": 0.989,
+   "ssO": 1.0,
+   "sall0": 0.976,
+   "sallO": 1.0,
+   ">20": 0.0,
+   "gold_sess_mean": 2.17
+  },
+  "lme_m": {
+   "n": 42,
+   "chunks": 3259,
+   "ch0": 0.828,
+   "chO": 0.885,
+   "all0": 0.786,
+   "allO": 0.833,
+   "ss0": 0.934,
+   "ssO": 0.945,
+   "sall0": 0.857,
+   "sallO": 0.881,
+   ">20": 0.0,
+   "gold_sess_mean": 2.17
+  },
+  "p_sall0": {
+   "lost": 5,
+   "gained": 0,
+   "p": 0.0625
+  },
+  "p_sallO": {
+   "lost": 5,
+   "gained": 0,
+   "p": 0.0625
+  }
+ }
+}
